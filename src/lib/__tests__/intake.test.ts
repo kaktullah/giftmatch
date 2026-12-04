@@ -28,6 +28,14 @@ describe("extractKeywords", () => {
   it("keeps meaningful words and drops filler", () => {
     expect(extractKeywords("Into padel lately, drinks black coffee")).toEqual(["padel", "black", "black coffee", "coffee"]);
   });
+
+  it("drops vague words and turns plurals into singular", () => {
+    expect(extractKeywords("likes pokemon cards, games, all sorts")).toEqual(["pokemon", "pokemon card", "card", "game"]);
+  });
+
+  it("removes accents", () => {
+    expect(extractKeywords("Pokémon")).toEqual(["pokemon"]);
+  });
 });
 
 describe("buildProfile", () => {

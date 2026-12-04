@@ -1,5 +1,5 @@
 import type { RecipientProfile } from "@/lib/intake";
-import { applyHardFilters } from "@/lib/filters";
+import { applyHardFilters, buyOptions } from "@/lib/filters";
 import { diversify, pickWildcard, type ScoredProduct } from "@/lib/ranking";
 import type { ProductProvider } from "@/lib/providers";
 import { keywordScore } from "@/lib/providers/CatalogProvider";
@@ -54,6 +54,34 @@ function demoReason(p: Product, matched: string[], profile: RecipientProfile): s
 }
 
 /**
+ * Makes sure at least `min` items of each kind (e.g. in-shop vs online-only)
+ * are in the list when such items exist, by swapping out the weakest items
+ * of the other kind. The best matches are never touched.
+ */
+export function ensureMix(
+  top: ScoredProduct[],
+  all: ScoredProduct[],
+  isA: (s: ScoredProduct) => boolean,
+  min: number,
+): ScoredProduct[] {
+  let out = [...top];
+  for (const want of [true, false]) {
+    const have = out.filter((s) => isA(s) === want).length;
+    if (have >= min) continue;
+    // Drop the weakest items of the other kind, then add the best of the missing kind.
+    const others = out.filter((s) => isA(s) !== want).sort((a, b) => b.fitScore - a.fitScore);
+    const room = Math.min(min - have, Math.max(0, others.length - min));
+    if (room === 0) continue;
+    const kept = [...out.filter((s) => isA(s) === want), ...others.slice(0, others.length - room)];
+    const extra = diversify(all.filter((s) => isA(s) === want), { limit: room + have, alreadyChosen: kept })
+      .filter((s) => !kept.some((k) => k.product.id === s.product.id))
+      .slice(0, room);
+    out = [...kept, ...extra, ...others.slice(others.length - room).slice(extra.length)];
+  }
+  return out.sort((a, b) => b.fitScore - a.fitScore || a.product.priceEur - b.product.priceEur);
+}
+
+/**
  * Demo pipeline used when no AI key is configured. Rule-based, but follows
  * the same rules as the real one: only provider products, hard filters in
  * code, max 2 per category, one wildcard.
@@ -76,7 +104,11 @@ export async function demoRecommend(
   const byId = new Map<string, Product>();
   for (const p of found.flat()) byId.set(p.id, p);
   const disliked = new Set(feedback.disliked);
-  const candidates = [...byId.values()].filter((p) => !disliked.has(p.id));
+  // Gift cards are the "easy" answer; only suggest them when the user asks for one.
+  const wantsGiftCard = profile.keywords.some((k) => /gift card|voucher|cadeaukaart/.test(k));
+  const candidates = [...byId.values()].filter(
+    (p) => !disliked.has(p.id) && (wantsGiftCard || !p.tags.includes("gift card")),
+  );
 
   // 2. Hard filters, in code.
   const { kept, rejected } = applyHardFilters(candidates, {
@@ -102,8 +134,15 @@ export async function demoRecommend(
   });
 
   // 4. Diversity + wildcard.
-  const top = diversify(scored, { limit: 10, maxPerCategory: 2 });
-  const wild = pickWildcard(scored, top);
+  // Drop weak side matches: when "pokemon card" matches strongly, a gift card that only
+  // shares the word "card" is not a good idea. Keep items scoring at least 30% of the best.
+  const best = Math.max(0, ...scored.map((s) => s.fitScore));
+  const relevant = best > 0 ? scored.filter((s) => s.fitScore >= best * 0.3) : scored;
+
+  // Best fits first, then make sure both "buy in a shop" and "order online" get a few ideas.
+  const inShop = (s: ScoredProduct) => buyOptions(s.product, profile.country, profile.neededBy, today).inStore;
+  const top = ensureMix(diversify(relevant, { limit: 10 }), relevant, inShop, 3);
+  const wild = pickWildcard(relevant, top);
   const toRec = (s: ScoredProduct, wildcard: boolean): Recommendation => ({
     product: s.product,
     fitScore: s.fitScore,

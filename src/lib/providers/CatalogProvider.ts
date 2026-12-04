@@ -1,9 +1,19 @@
 import catalogJson from "../../../data/catalog.json";
 import { ProductSchema, type Product } from "@/lib/types";
+import { singular } from "@/lib/intake";
 import type { ProductProvider, ProductQuery } from "./ProductProvider";
 
+/** Lowercase, no accents ("Pokémon" → "pokemon"), no punctuation, plurals → singular. */
 function normalize(s: string): string {
-  return s.toLowerCase().normalize("NFKD").replace(/[^\p{L}\p{N}\s]/gu, " ").replace(/\s+/g, " ").trim();
+  return s
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/\p{M}/gu, "")
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .split(/\s+/)
+    .filter(Boolean)
+    .map(singular)
+    .join(" ");
 }
 
 /** Whole-word containment: "black coffee" contains "coffee", but "documentaries" does not contain "men". */

@@ -44,11 +44,39 @@ describe("demoRecommend", () => {
     for (const rec of r.items) expect(rec.product.tags.join(" ")).not.toContain("coffee");
   });
 
-  it("returns nothing when the deadline is impossible", async () => {
-    const profile = buildProfile({ ...sampleIntake, neededBy: "2026-12-01" });
+  it("returns nothing when the date has already passed", async () => {
+    const profile = buildProfile({ ...sampleIntake, neededBy: "2026-11-30" });
     const r = await demoRecommend(profile, catalog, undefined, today);
     expect(r.items).toEqual([]);
     expect(r.filteredOut).toBeGreaterThan(0);
+  });
+
+  it("only suggests shops you can walk into when the gift is needed today", async () => {
+    const profile = buildProfile({ ...sampleIntake, neededBy: "2026-12-01" });
+    const r = await demoRecommend(profile, catalog, undefined, today);
+    expect(r.items.length).toBeGreaterThan(0);
+    for (const i of r.items) expect(i.product.inStoreCountries).toContain(profile.country);
+  });
+
+  it("mixes shops you can walk into with online shops", async () => {
+    const r = await demoRecommend(buildProfile({ ...sampleIntake, budgetMaxEur: 200 }), catalog, undefined, today);
+    const inShop = r.items.filter((i) => i.product.inStoreCountries.includes("NL"));
+    expect(inShop.length).toBeGreaterThan(0);
+    expect(inShop.length).toBeLessThan(r.items.length);
+  });
+
+  it("understands free text without matching filler words", async () => {
+    const profile = buildProfile({
+      ...sampleIntake,
+      interestTags: [],
+      interestText: "my brother likes pokemon cards games all sorts",
+      budgetMaxEur: 100,
+    });
+    expect(profile.keywords).not.toContain("all");
+    expect(profile.keywords).not.toContain("sort");
+    const r = await demoRecommend(profile, catalog, undefined, today);
+    expect(r.items[0].product.tags).toContain("pokemon");
+    expect(r.items.some((i) => /all-in-one/i.test(i.product.title))).toBe(false);
   });
 
   it("puts the wildcard in a category not already shown", async () => {

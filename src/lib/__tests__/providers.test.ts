@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import { CatalogProvider } from "@/lib/providers/CatalogProvider";
 import { MultiProvider } from "@/lib/providers/MultiProvider";
 import { getProductProvider, type ProductProvider } from "@/lib/providers";
-import { CATALOG_STORES, CATEGORIES } from "@/lib/types";
+import { CATEGORIES } from "@/lib/types";
+import { STORES } from "@/lib/stores";
 import { makeProduct } from "./fixtures";
 
 describe("built-in catalog", () => {
@@ -15,11 +16,9 @@ describe("built-in catalog", () => {
   });
 
   it("links only to real store websites", () => {
-    const hosts = new Set(all.map((p) => new URL(p.url).hostname));
-    expect([...hosts].sort()).toEqual([
-      "www.amazon.nl", "www.bol.com", "www.coolblue.nl", "www.decathlon.nl", "www.douglas.nl", "www.mediamarkt.nl",
-    ]);
-    for (const p of all) expect(CATALOG_STORES).toContain(p.store);
+    const allowed = new Set(Object.values(STORES).map((s) => new URL(s.searchUrl("x")).hostname));
+    for (const p of all) expect(allowed, p.url).toContain(new URL(p.url).hostname);
+    for (const p of all) expect(Object.keys(STORES)).toContain(p.store);
   });
 
   it("covers every category", () => {

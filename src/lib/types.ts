@@ -1,7 +1,6 @@
 import { z } from "zod";
 
 /** Stores used by the built-in catalog. Live providers may return any store name. */
-export const CATALOG_STORES = ["bol.com", "Coolblue", "Amazon.nl", "MediaMarkt", "Decathlon", "Douglas"] as const;
 
 export const CATEGORIES = [
   "coffee-tea",
@@ -46,6 +45,8 @@ export const ProductSchema = z.object({
   deliveryDays: z.number().int().min(0),
   /** ISO country codes the store ships to. */
   shipsTo: z.array(z.string().length(2)),
+  /** ISO country codes where the shop has physical stores, so it can be bought in person. */
+  inStoreCountries: z.array(z.string().length(2)).default([]),
   /** Whether the item is clothing (needs sizes). */
   isClothing: z.boolean(),
 });

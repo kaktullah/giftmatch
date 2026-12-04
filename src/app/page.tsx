@@ -10,7 +10,7 @@ import { CATEGORY_EMOJI, CATEGORY_LABELS, CATEGORY_TINT, RELATIONSHIP_ICONS, REL
 
 const STEPS = [
   { icon: "📝", title: "Tell us about them", text: "Who they are, what they love, your budget and when you need it. Takes about 2 minutes." },
-  { icon: "🔎", title: "We search real shops", text: "We look through real products from Dutch shops and drop anything over budget or too late." },
+  { icon: "🔎", title: "We search real shops", text: "We look through real products from web shops and brand stores like Nike, LEGO and IKEA, and drop anything over budget." },
   { icon: "🎁", title: "Pick from your shortlist", text: "Get up to 10 ideas, each with a price, a shop link and why it fits this person." },
 ];
 
@@ -129,7 +129,7 @@ export default function Home() {
             {[
               { icon: "🏷️", title: "Real products, real prices", text: `Only items from real shops like ${stores.slice(0, 3).join(", ")}. Nothing made up.` },
               { icon: "💬", title: "Picked for this person", text: "Every idea comes with a short reason based on what you told us." },
-              { icon: "🚚", title: "On budget and on time", text: "We hide gifts that cost too much or won't arrive before your date." },
+              { icon: "🏬", title: "Online or in a shop", text: "See what you can order in time, and what you can pick up in a shop near you." },
             ].map((f) => (
               <div key={f.title} className="flex gap-3">
                 <span className="text-3xl" aria-hidden>{f.icon}</span>

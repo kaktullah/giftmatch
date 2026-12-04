@@ -27,13 +27,24 @@ export function diversify(
     limit = 10,
     maxPerCategory = 2,
     maxPerStore = 4,
-  }: { limit?: number; maxPerCategory?: number; maxPerStore?: number } = {},
+    alreadyChosen = [],
+  }: {
+    limit?: number;
+    maxPerCategory?: number;
+    maxPerStore?: number;
+    /** Items picked elsewhere that count toward the category and store limits (they are not returned). */
+    alreadyChosen?: ScoredProduct[];
+  } = {},
 ): ScoredProduct[] {
   const sorted = dedupe(items).sort(
     (a, b) => b.fitScore - a.fitScore || a.product.priceEur - b.product.priceEur,
   );
   const perCategory = new Map<string, number>();
   const perStore = new Map<string, number>();
+  for (const c of alreadyChosen) {
+    perCategory.set(c.product.category, (perCategory.get(c.product.category) ?? 0) + 1);
+    perStore.set(c.product.store, (perStore.get(c.product.store) ?? 0) + 1);
+  }
   const out: ScoredProduct[] = [];
   const skipped: ScoredProduct[] = [];
   for (const item of sorted) {

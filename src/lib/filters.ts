@@ -55,6 +55,16 @@ export function arrivesInTime(p: Product, neededBy: string | Date, today?: Date)
   return p.deliveryDays <= daysUntil(neededBy, today);
 }
 
+/** How the giver can get this gift: delivered in time, and/or bought in a physical shop in their country. */
+export function buyOptions(p: Product, country: string, neededBy: string | Date, today?: Date): { online: boolean; inStore: boolean } {
+  const c = country.toUpperCase();
+  return {
+    online: p.shipsTo.includes(c) && arrivesInTime(p, neededBy, today),
+    // Walking into a shop works up to and including the day itself.
+    inStore: (p.inStoreCountries ?? []).includes(c) && daysUntil(neededBy, today) >= 0,
+  };
+}
+
 function norm(s: string): string {
   return s.toLowerCase().trim();
 }
@@ -73,12 +83,13 @@ export function applyHardFilters(products: Product[], c: HardFilterCriteria): Fi
   const result: FilterResult = { kept: [], rejected: [] };
   const country = c.country.toUpperCase();
   for (const product of products) {
+    // A gift is fine if it arrives in time OR can be bought in a shop in the recipient's country.
+    const how = buyOptions(product, country, c.neededBy, c.today);
     let reason: RejectionReason | null = null;
     if (product.priceEur > c.budgetMaxEur) reason = "over_budget";
     else if (product.priceEur < c.budgetMinEur) reason = "under_budget";
     else if (!product.inStock) reason = "out_of_stock";
-    else if (!product.shipsTo.includes(country)) reason = "no_shipping";
-    else if (!arrivesInTime(product, c.neededBy, c.today)) reason = "too_late";
+    else if (!how.online && !how.inStore) reason = product.shipsTo.includes(country) ? "too_late" : "no_shipping";
     else if (product.isClothing && !c.allowClothing) reason = "clothing_not_allowed";
     else if (matchesAvoidList(product, c.avoid)) reason = "avoid_list";
 

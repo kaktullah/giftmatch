@@ -8,15 +8,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { ProductSchema, type Product } from "../src/lib/types";
-
-const STORE_INFO: Record<string, { searchUrl: (q: string) => string; deliveryDays: number; shipsTo: string[] }> = {
-  "bol.com": { searchUrl: (q) => `https://www.bol.com/nl/nl/s/?searchtext=${q}`, deliveryDays: 2, shipsTo: ["NL", "BE"] },
-  Coolblue: { searchUrl: (q) => `https://www.coolblue.nl/zoeken?query=${q}`, deliveryDays: 2, shipsTo: ["NL", "BE"] },
-  "Amazon.nl": { searchUrl: (q) => `https://www.amazon.nl/s?k=${q}`, deliveryDays: 3, shipsTo: ["NL", "BE"] },
-  MediaMarkt: { searchUrl: (q) => `https://www.mediamarkt.nl/nl/search.html?query=${q}`, deliveryDays: 2, shipsTo: ["NL"] },
-  Decathlon: { searchUrl: (q) => `https://www.decathlon.nl/search?Ntt=${q}`, deliveryDays: 3, shipsTo: ["NL", "BE"] },
-  Douglas: { searchUrl: (q) => `https://www.douglas.nl/nl/search?q=${q}`, deliveryDays: 2, shipsTo: ["NL", "BE"] },
-};
+import { STORES } from "../src/lib/stores";
 
 function slug(s: string): string {
   return s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
@@ -33,7 +25,7 @@ const products: Product[] = lines.map((line, i) => {
   const parts = line.split("|").map((s) => s.trim());
   if (parts.length !== 7) throw new Error(`Line ${i + 1}: expected 7 fields, got ${parts.length}: ${line}`);
   const [title, brand, category, tags, price, store, clothing] = parts;
-  const info = STORE_INFO[store];
+  const info = STORES[store];
   if (!info) throw new Error(`Line ${i + 1}: unknown store "${store}"`);
   const id = `catalog-${slug(title)}`;
   if (seen.has(id)) throw new Error(`Duplicate product: ${title}`);
@@ -53,6 +45,7 @@ const products: Product[] = lines.map((line, i) => {
     inStock: true,
     deliveryDays: info.deliveryDays,
     shipsTo: info.shipsTo,
+    inStoreCountries: info.shopCountries,
     isClothing: clothing === "y",
   });
 });

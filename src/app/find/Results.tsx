@@ -5,8 +5,10 @@ import type { Recommendation } from "@/lib/demoRecommend";
 import type { Product } from "@/lib/types";
 import type { Intake } from "@/lib/intake";
 import { SiteHeader } from "@/components/ui";
+import { buyOptions } from "@/lib/filters";
+import { findStoreUrl } from "@/lib/stores";
 import type { ApiResult } from "./Wizard";
-import { CATEGORY_EMOJI, CATEGORY_LABELS, CATEGORY_TINT, OCCASION_ICONS, OCCASION_LABELS, RELATIONSHIP_LABELS } from "./labels";
+import { CATEGORY_EMOJI, CATEGORY_LABELS, TAG_EMOJI, CATEGORY_TINT, OCCASION_ICONS, OCCASION_LABELS, RELATIONSHIP_LABELS } from "./labels";
 
 function sendFeedback(requestId: string | null, productId: string, type: "click" | "more_like_this" | "not_this") {
   if (!requestId) return;
@@ -45,6 +47,12 @@ function Price({ p, large, className = "" }: { p: Product; large?: boolean; clas
   );
 }
 
+/** Picture for a product without a photo: a specific icon from its tags, else its category icon. */
+function productEmoji(p: Product): string {
+  for (const t of p.tags) if (TAG_EMOJI[t]) return TAG_EMOJI[t];
+  return CATEGORY_EMOJI[p.category] ?? "🎁";
+}
+
 function ProductImage({ rec, size }: { rec: Recommendation; size: "large" | "card" | "thumb" }) {
   const p = rec.product;
   const large = size === "large";
@@ -62,7 +70,7 @@ function ProductImage({ rec, size }: { rec: Recommendation; size: "large" | "car
         // eslint-disable-next-line @next/next/no-img-element
         <img src={p.imageUrl} alt="" className="h-full w-full object-cover" />
       ) : (
-        <span className={`drop-shadow-md ${large ? "text-8xl" : size === "thumb" ? "text-5xl" : "text-6xl"}`}>{CATEGORY_EMOJI[p.category] ?? "🎁"}</span>
+        <span className={`drop-shadow-md ${large ? "text-8xl" : size === "thumb" ? "text-5xl" : "text-6xl"}`}>{productEmoji(p)}</span>
       )}
     </div>
   );
@@ -76,7 +84,9 @@ function ProductCard({
   disabled,
   badge,
   large,
+  how,
 }: {
+  how: { online: boolean; inStore: boolean };
   rec: Recommendation;
   requestId: string | null;
   onMore: () => void;
@@ -116,17 +126,41 @@ function ProductCard({
           {rec.reason}
         </p>
 
-        <p className="text-sm font-medium text-success">🚚 Arrives around {expectedArrival(p.deliveryDays)}</p>
+        <div className="flex flex-col gap-1 text-sm font-medium">
+          {how.inStore && <p className="text-success">🏬 Available in {p.store} shops</p>}
+          {how.online ? (
+            <p className="text-success">🚚 Delivered around {expectedArrival(p.deliveryDays)}</p>
+          ) : (
+            <p className="text-muted">🚚 Delivery would be too late, so buy it in a shop</p>
+          )}
+        </div>
 
         <div className="mt-auto flex flex-col gap-2 pt-1">
+          {how.inStore && (
+            <a
+              href={findStoreUrl(p.store)}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => sendFeedback(requestId, p.id, "click")}
+              className={`rounded-full px-4 py-3 text-center font-semibold transition ${
+                how.online ? "border border-brand text-brand hover:bg-brand-soft" : "bg-brand text-brand-ink hover:bg-brand-hover"
+              }`}
+            >
+              📍 Find a shop nearby
+            </a>
+          )}
           <a
             href={p.url}
             target="_blank"
             rel="noopener noreferrer sponsored"
             onClick={() => sendFeedback(requestId, p.id, "click")}
-            className="rounded-full bg-brand px-4 py-3 text-center font-semibold text-brand-ink transition hover:bg-brand-hover"
+            className={
+              how.online
+                ? "rounded-full bg-brand px-4 py-3 text-center font-semibold text-brand-ink transition hover:bg-brand-hover"
+                : "text-center text-sm font-medium text-muted underline underline-offset-4"
+            }
           >
-            View at {p.store} →
+            {how.online ? `Order at ${p.store} →` : `See it on ${p.store}'s website`}
           </a>
           <div className="flex gap-2 text-sm">
             <button
@@ -182,6 +216,9 @@ export function Results({
   };
 
   const [top, ...rest] = result.items;
+  const how = (rec: Recommendation) => buyOptions(rec.product, intake.country, intake.neededBy);
+  const inShops = rest.filter((rec) => how(rec).inStore);
+  const onlineOnly = rest.filter((rec) => !how(rec).inStore);
   const who = (RELATIONSHIP_LABELS[intake.relationship] ?? "them").toLowerCase();
   const neededBy = new Date(intake.neededBy).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
   const count = result.items.length + (result.wildcard ? 1 : 0);
@@ -194,6 +231,7 @@ export function Results({
       disabled={loading}
       onMore={() => more(rec.product.id)}
       onNot={() => not(rec.product.id)}
+      how={how(rec)}
       {...extra}
     />
   );
@@ -240,10 +278,23 @@ export function Results({
           <div className={`flex flex-col gap-6 transition-opacity ${loading ? "opacity-60" : ""}`} aria-busy={loading}>
             {card(top, { large: true, badge: { text: "★ Top pick", className: "bg-brand text-brand-ink" } })}
 
-            {rest.length > 0 && (
+            {inShops.length > 0 && (
               <section className="flex flex-col gap-3">
-                <h2 className="text-xl font-bold">More great matches</h2>
-                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{rest.map((rec) => card(rec))}</div>
+                <div>
+                  <h2 className="text-xl font-bold">🏬 Buy it in a shop</h2>
+                  <p className="text-sm text-muted">See it in person and take it home the same day. Most can be ordered online too.</p>
+                </div>
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{inShops.map((rec) => card(rec))}</div>
+              </section>
+            )}
+
+            {onlineOnly.length > 0 && (
+              <section className="flex flex-col gap-3">
+                <div>
+                  <h2 className="text-xl font-bold">📦 Order online</h2>
+                  <p className="text-sm text-muted">Only sold online. Delivered before your date.</p>
+                </div>
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{onlineOnly.map((rec) => card(rec))}</div>
               </section>
             )}
 
