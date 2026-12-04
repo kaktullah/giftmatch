@@ -1,10 +1,12 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import type { Recommendation } from "@/lib/demoRecommend";
+import type { Product } from "@/lib/types";
+import type { Intake } from "@/lib/intake";
+import { SiteHeader } from "@/components/ui";
 import type { ApiResult } from "./Wizard";
-import { CATEGORY_EMOJI } from "./labels";
+import { CATEGORY_EMOJI, CATEGORY_LABELS, CATEGORY_TINT, OCCASION_ICONS, OCCASION_LABELS, RELATIONSHIP_LABELS } from "./labels";
 
 function sendFeedback(requestId: string | null, productId: string, type: "click" | "more_like_this" | "not_this") {
   if (!requestId) return;
@@ -25,57 +27,126 @@ function expectedArrival(deliveryDays: number): string {
   return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
 }
 
+function formatPrice(eur: number): { whole: string; cents: string } {
+  const [whole, cents] = eur.toFixed(2).split(".");
+  return { whole, cents };
+}
+
+function Price({ p, large, className = "" }: { p: Product; large?: boolean; className?: string }) {
+  const price = formatPrice(p.priceEur);
+  return (
+    <div className={`flex items-baseline gap-2 ${className}`}>
+      <span className={`font-extrabold tracking-tight ${large ? "text-3xl" : "text-2xl"}`}>
+        {p.priceIsApproximate && <span className="mr-0.5 text-base font-semibold text-muted">≈</span>}€{price.whole}
+        <sup className="text-xs font-bold">{price.cents === "00" ? "" : `,${price.cents}`}</sup>
+      </span>
+      <span className="text-sm text-muted">at {p.store}</span>
+    </div>
+  );
+}
+
+function ProductImage({ rec, size }: { rec: Recommendation; size: "large" | "card" | "thumb" }) {
+  const p = rec.product;
+  const large = size === "large";
+  const box = {
+    large: "aspect-[4/3] md:aspect-auto md:h-full md:min-h-64",
+    card: "hidden aspect-[4/3] sm:flex",
+    thumb: "h-24 w-24 shrink-0 rounded-xl sm:hidden",
+  }[size];
+  return (
+    <div
+      className={`relative flex items-center justify-center overflow-hidden bg-gradient-to-br ${CATEGORY_TINT[p.category] ?? "from-neutral-100 to-neutral-200"} ${box}`}
+      aria-hidden
+    >
+      {p.imageUrl ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={p.imageUrl} alt="" className="h-full w-full object-cover" />
+      ) : (
+        <span className={`drop-shadow-md ${large ? "text-8xl" : size === "thumb" ? "text-5xl" : "text-6xl"}`}>{CATEGORY_EMOJI[p.category] ?? "🎁"}</span>
+      )}
+    </div>
+  );
+}
+
 function ProductCard({
   rec,
   requestId,
   onMore,
   onNot,
   disabled,
+  badge,
+  large,
 }: {
   rec: Recommendation;
   requestId: string | null;
   onMore: () => void;
   onNot: () => void;
   disabled: boolean;
+  badge?: { text: string; className: string };
+  large?: boolean;
 }) {
   const p = rec.product;
   return (
-    <article className={`flex flex-col gap-3 rounded-2xl border p-4 ${rec.wildcard ? "border-amber-400" : "border-neutral-200 dark:border-neutral-800"}`}>
-      {rec.wildcard && <span className="text-xs font-semibold uppercase tracking-wide text-amber-600">Surprise pick</span>}
-      <div className="flex gap-3">
-        <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-neutral-100 text-3xl dark:bg-neutral-900" aria-hidden>
-          {p.imageUrl ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={p.imageUrl} alt="" className="h-full w-full rounded-xl object-cover" />
-          ) : (
-            CATEGORY_EMOJI[p.category] ?? "🎁"
-          )}
+    <article
+      className={`relative flex overflow-hidden rounded-2xl border bg-surface shadow-sm transition hover:shadow-md ${
+        large ? "flex-col border-2 border-brand md:grid md:grid-cols-2" : "flex-col border-line"
+      }`}
+    >
+      {badge && (
+        <span className={`absolute left-3 top-3 z-10 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wide shadow ${badge.className}`}>
+          {badge.text}
+        </span>
+      )}
+      <ProductImage rec={rec} size={large ? "large" : "card"} />
+      <div className="flex flex-1 flex-col gap-3 p-4">
+        <div className="flex gap-3">
+          {!large && <ProductImage rec={rec} size="thumb" />}
+          <div className="flex min-w-0 flex-col gap-1">
+            <span className="text-xs font-medium uppercase tracking-wide text-muted">
+              {CATEGORY_LABELS[p.category] ?? p.category} · {p.brand}
+            </span>
+            <h3 className={`font-bold leading-snug ${large ? "text-xl" : "line-clamp-2"}`}>{p.title}</h3>
+            {!large && <Price p={p} className="sm:hidden" />}
+          </div>
         </div>
-        <div className="flex min-w-0 flex-col">
-          <h3 className="font-semibold leading-snug">{p.title}</h3>
-          <p className="text-sm text-neutral-500">
-            {p.priceIsApproximate ? "≈ " : ""}€{p.priceEur.toFixed(2).replace(".00", "")} · {p.store}
-          </p>
+
+        <Price p={p} large={large} className={large ? "" : "hidden sm:flex"} />
+        <p className="rounded-xl bg-brand-soft px-3 py-2 text-sm">
+          <span className="font-semibold text-brand">Why it fits: </span>
+          {rec.reason}
+        </p>
+
+        <p className="text-sm font-medium text-success">🚚 Arrives around {expectedArrival(p.deliveryDays)}</p>
+
+        <div className="mt-auto flex flex-col gap-2 pt-1">
+          <a
+            href={p.url}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            onClick={() => sendFeedback(requestId, p.id, "click")}
+            className="rounded-full bg-brand px-4 py-3 text-center font-semibold text-brand-ink transition hover:bg-brand-hover"
+          >
+            View at {p.store} →
+          </a>
+          <div className="flex gap-2 text-sm">
+            <button
+              type="button"
+              disabled={disabled}
+              onClick={onMore}
+              className="flex-1 rounded-full border border-line px-3 py-2 font-medium transition hover:border-muted disabled:opacity-50"
+            >
+              👍 More like this
+            </button>
+            <button
+              type="button"
+              disabled={disabled}
+              onClick={onNot}
+              className="flex-1 rounded-full border border-line px-3 py-2 font-medium transition hover:border-muted disabled:opacity-50"
+            >
+              👎 Not this
+            </button>
+          </div>
         </div>
-      </div>
-      <p className="text-sm">{rec.reason}</p>
-      <p className="text-xs text-neutral-500">🚚 Expected to arrive around {expectedArrival(p.deliveryDays)} (estimate)</p>
-      <a
-        href={p.url}
-        target="_blank"
-        rel="noopener noreferrer sponsored"
-        onClick={() => sendFeedback(requestId, p.id, "click")}
-        className="rounded-full bg-neutral-900 px-4 py-2 text-center text-sm font-medium text-white dark:bg-white dark:text-neutral-900"
-      >
-        View at {p.store}
-      </a>
-      <div className="flex gap-2 text-sm">
-        <button type="button" disabled={disabled} onClick={onMore} className="flex-1 rounded-full border border-neutral-300 px-3 py-2 disabled:opacity-50 dark:border-neutral-700">
-          More like this
-        </button>
-        <button type="button" disabled={disabled} onClick={onNot} className="flex-1 rounded-full border border-neutral-300 px-3 py-2 disabled:opacity-50 dark:border-neutral-700">
-          Not this
-        </button>
       </div>
     </article>
   );
@@ -83,11 +154,13 @@ function ProductCard({
 
 export function Results({
   result,
+  intake,
   loading,
   onFeedback,
   onRestart,
 }: {
   result: ApiResult;
+  intake: Intake;
   loading: boolean;
   onFeedback: (f: { liked: string[]; disliked: string[] }) => void;
   onRestart: () => void;
@@ -108,37 +181,83 @@ export function Results({
     onFeedback({ liked: liked.filter((x) => x !== id), disliked: next });
   };
 
-  const all = [...result.items, ...(result.wildcard ? [result.wildcard] : [])];
+  const [top, ...rest] = result.items;
+  const who = (RELATIONSHIP_LABELS[intake.relationship] ?? "them").toLowerCase();
+  const neededBy = new Date(intake.neededBy).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+  const count = result.items.length + (result.wildcard ? 1 : 0);
+
+  const card = (rec: Recommendation, extra?: { badge?: { text: string; className: string }; large?: boolean }) => (
+    <ProductCard
+      key={rec.product.id}
+      rec={rec}
+      requestId={result.requestId}
+      disabled={loading}
+      onMore={() => more(rec.product.id)}
+      onNot={() => not(rec.product.id)}
+      {...extra}
+    />
+  );
 
   return (
-    <main className="mx-auto flex min-h-screen max-w-md flex-col gap-5 px-4 py-8">
-      <header className="flex items-center justify-between">
-        <Link href="/" className="text-sm font-semibold tracking-tight">GiftMatch</Link>
-        <button type="button" onClick={onRestart} className="text-sm underline">Start over</button>
-      </header>
-      <h1 className="text-2xl font-bold">Your gift ideas</h1>
-      <p className="rounded-xl bg-amber-50 p-3 text-sm text-amber-800 dark:bg-amber-950 dark:text-amber-200">
-        {result.mode === "ai" ? "" : "Demo mode: ideas are matched by simple rules, without AI. "}
-        Prices are approximate, check the price at the store.
-      </p>
-      {all.length === 0 ? (
-        <p className="text-neutral-600">
-          No gifts match all your answers yet. Try a wider budget, a later date or fewer things to avoid.
-        </p>
-      ) : (
-        <div className={`flex flex-col gap-4 ${loading ? "opacity-60" : ""}`} aria-busy={loading}>
-          {all.map((rec) => (
-            <ProductCard
-              key={rec.product.id}
-              rec={rec}
-              requestId={result.requestId}
-              disabled={loading}
-              onMore={() => more(rec.product.id)}
-              onNot={() => not(rec.product.id)}
-            />
-          ))}
+    <div className="flex min-h-screen flex-col">
+      <SiteHeader
+        right={
+          <button type="button" onClick={onRestart} className="rounded-full border border-line px-4 py-1.5 text-sm font-medium hover:border-muted">
+            ↺ Start over
+          </button>
+        }
+      />
+      <main className="mx-auto flex w-full max-w-5xl flex-col gap-6 px-4 py-6">
+        <div className="flex flex-col gap-3">
+          <h1 className="text-3xl font-extrabold tracking-tight md:text-4xl">
+            {count} gift ideas for your {who}
+          </h1>
+          <div className="flex flex-wrap gap-2 text-sm">
+            <span className="rounded-full border border-line bg-surface px-3 py-1">
+              {OCCASION_ICONS[intake.occasion]} {OCCASION_LABELS[intake.occasion]}
+            </span>
+            <span className="rounded-full border border-line bg-surface px-3 py-1">
+              💶 {intake.budgetMinEur > 0 ? `€${intake.budgetMinEur} – ` : "up to "}€{intake.budgetMaxEur}
+            </span>
+            <span className="rounded-full border border-line bg-surface px-3 py-1">📅 needed by {neededBy}</span>
+          </div>
+          <p className="text-xs text-muted">
+            {result.mode === "ai" ? "" : "Demo mode: ideas are matched by simple rules, without AI. "}
+            Prices are approximate, check the price at the store.
+          </p>
         </div>
-      )}
-    </main>
+
+        {!top ? (
+          <div className="flex flex-col items-center gap-3 rounded-2xl border border-line bg-surface p-8 text-center">
+            <span className="text-5xl" aria-hidden>🤔</span>
+            <p className="font-semibold">No gifts match all your answers yet.</p>
+            <p className="text-sm text-muted">Try a wider budget, a later date or fewer things to avoid.</p>
+            <button type="button" onClick={onRestart} className="rounded-full bg-brand px-6 py-3 font-semibold text-brand-ink">
+              Change my answers
+            </button>
+          </div>
+        ) : (
+          <div className={`flex flex-col gap-6 transition-opacity ${loading ? "opacity-60" : ""}`} aria-busy={loading}>
+            {card(top, { large: true, badge: { text: "★ Top pick", className: "bg-brand text-brand-ink" } })}
+
+            {rest.length > 0 && (
+              <section className="flex flex-col gap-3">
+                <h2 className="text-xl font-bold">More great matches</h2>
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{rest.map((rec) => card(rec))}</div>
+              </section>
+            )}
+
+            {result.wildcard && (
+              <section className="flex flex-col gap-3">
+                <h2 className="text-xl font-bold">🎲 Feeling adventurous?</h2>
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {card(result.wildcard, { badge: { text: "Surprise pick", className: "bg-amber-400 text-amber-950" } })}
+                </div>
+              </section>
+            )}
+          </div>
+        )}
+      </main>
+    </div>
   );
 }
