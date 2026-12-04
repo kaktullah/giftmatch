@@ -1,26 +1,60 @@
 @import "tailwindcss";
 
+/*
+ * Design tokens. Use them through Tailwind classes such as
+ * bg-page, bg-surface, text-ink, text-muted, bg-brand, text-brand, border-line.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --page: #faf6ef;
+  --surface: #ffffff;
+  --surface-2: #f4eee4;
+  --ink: #1f1a16;
+  --muted: #6e665c;
+  --line: #e9e1d4;
+  --brand: #e8492f;
+  --brand-hover: #cc3a22;
+  --brand-ink: #ffffff;
+  --brand-soft: #fff0eb;
+  --success: #15803d;
+  --success-soft: #ecfdf3;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --page: #0c0c0e;
+    --surface: #18181b;
+    --surface-2: #222226;
+    --ink: #f4f4f5;
+    --muted: #a1a1aa;
+    --line: #2e2e33;
+    --brand: #ff6a4d;
+    --brand-hover: #ff8468;
+    --brand-ink: #1a0b07;
+    --brand-soft: #2a1410;
+    --success: #4ade80;
+    --success-soft: #0f2418;
   }
 }
 
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
 }
