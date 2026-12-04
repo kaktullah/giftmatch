@@ -17,6 +17,7 @@ export function makeProduct(overrides: Partial<Product> = {}): Product {
     inStock: true,
     deliveryDays: 2,
     shipsTo: ["NL", "BE"],
+    inStoreCountries: [],
     isClothing: false,
     ...overrides,
   };

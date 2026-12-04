@@ -4,7 +4,7 @@ import { z } from "zod";
 export const RELATIONSHIPS = ["partner", "parent", "sibling", "child", "grandparent", "friend", "colleague", "other"] as const;
 export const AGE_RANGES = ["0-4", "5-12", "13-17", "18-25", "26-40", "41-60", "60+"] as const;
 export const GENDERS = ["female", "male", "other"] as const;
-export const COUNTRIES = ["NL", "BE"] as const;
+export const COUNTRIES = ["NL", "BE", "DE", "FR", "LU", "AT"] as const;
 export const OCCASIONS = ["birthday", "christmas", "sinterklaas", "anniversary", "valentines", "thank-you", "secret-santa", "graduation", "housewarming", "just-because"] as const;
 
 export const INTEREST_TAGS = [
@@ -61,18 +61,51 @@ export const IntakeSchema = z
 
 export type Intake = z.infer<typeof IntakeSchema>;
 
+/**
+ * Words that say nothing about what the person likes. Without this list,
+ * "pokemon cards, games, all sorts" would search for "all" and "sorts".
+ */
 const STOPWORDS = new Set(
-  "a an and are as at be but by for from has have he her him his i in into is it its just lately like likes love loves me my not of on or our she so the their them they this to too very was we with you your really always never drinks drink hates hate likes enjoys enjoy lot lots fan favorite favourite big huge".split(" "),
+  [
+    // grammar words
+    "a an and are as at be been but by can could did do does for from had has have he her hers him his how i if in into is it its just me my not of on or our she so than that the their them then there these they this those to too us very was we were what when which who will with would you your",
+    // filler and vague words
+    "all any anything both each every everything few kind kinds lot lots many more most much other others own same several some something sort sorts stuff such thing things type types various whatever etc also really always never often sometimes usually lately recently currently especially mostly mainly quite pretty super bit little lil maybe probably",
+    // verbs and adjectives about liking, not the interest itself
+    "like likes liked liking love loves loved loving enjoy enjoys enjoyed into fan fans favorite favourite favourites favorites big huge obsessed crazy keen passionate want wants wanted need needs get gets got make makes made use uses used drink drinks hate hates hated dislike dislikes play plays playing collect collects collecting watching new old good great nice cool best",
+    // people
+    "brother sister mom mum mother dad father parent parents friend friends partner wife husband girlfriend boyfriend son daughter kid kids child children grandma grandpa colleague boss person guy girl man woman he's she's they're",
+    // Dutch filler, for people who type in Dutch
+    "en de het een van voor met op is zijn hij zij ze houdt hou alles allerlei soort soorten graag ook",
+  ]
+    .join(" ")
+    .split(" "),
 );
+
+/** Very simple English plural → singular, so "cards" matches "card" and "games" matches "game". */
+export function singular(word: string): string {
+  if (word.length <= 3 || /(ss|us|is)$/.test(word)) return word;
+  if (word.endsWith("ies") && word.length > 4) return `${word.slice(0, -3)}y`;
+  if (/(ches|shes|xes|zes)$/.test(word)) return word.slice(0, -2);
+  if (word.endsWith("s")) return word.slice(0, -1);
+  return word;
+}
 
 /** Words (and two-word phrases like "black coffee") from the free text worth searching for. */
 export function extractKeywords(text: string): string[] {
   const out: string[] = [];
   for (const chunk of text.toLowerCase().split(/[,.;:!?\n]+/)) {
-    const words = chunk.split(/[^\p{L}\p{N}-]+/u).filter((w) => w.length >= 3 && !STOPWORDS.has(w));
-    for (let i = 0; i < words.length; i++) {
-      if (i > 0) out.push(`${words[i - 1]} ${words[i]}`);
-      out.push(words[i]);
+    // A filler word ends a phrase, so "games all sorts" never becomes the phrase "game sort".
+    let prev: string | null = null;
+    for (const raw of chunk.normalize("NFKD").replace(/\p{M}/gu, "").split(/[^\p{L}\p{N}-]+/u)) {
+      if (raw.length < 3 || STOPWORDS.has(raw)) {
+        prev = null;
+        continue;
+      }
+      const w = singular(raw);
+      if (prev) out.push(`${prev} ${w}`);
+      out.push(w);
+      prev = w;
     }
   }
   return [...new Set(out)];

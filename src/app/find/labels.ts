@@ -3,7 +3,9 @@ export const RELATIONSHIP_LABELS: Record<string, string> = {
   grandparent: "Grandparent", friend: "Friend", colleague: "Colleague", other: "Someone else",
 };
 export const GENDER_LABELS: Record<string, string> = { female: "Woman", male: "Man", other: "Other" };
-export const COUNTRY_LABELS: Record<string, string> = { NL: "Netherlands", BE: "Belgium" };
+export const COUNTRY_LABELS: Record<string, string> = {
+  NL: "Netherlands", BE: "Belgium", DE: "Germany", FR: "France", LU: "Luxembourg", AT: "Austria",
+};
 export const OCCASION_LABELS: Record<string, string> = {
   birthday: "Birthday", christmas: "Christmas", sinterklaas: "Sinterklaas", anniversary: "Anniversary",
   valentines: "Valentine's Day", "thank-you": "Thank you", "secret-santa": "Secret Santa",
@@ -60,4 +62,11 @@ export const CATEGORY_TINT: Record<string, string> = {
   "creative-hobby": "from-orange-100 to-yellow-200 dark:from-orange-950 dark:to-yellow-950",
   "kids-toys": "from-sky-100 to-yellow-100 dark:from-sky-950 dark:to-yellow-950",
   experiences: "from-purple-100 to-sky-200 dark:from-purple-950 dark:to-sky-950",
+};
+/** More specific icons for some product tags, used before the category icon. */
+export const TAG_EMOJI: Record<string, string> = {
+  pokemon: "⚡", "trading card": "🃏", sneakers: "👟", shoes: "👟", slides: "🩴", sandals: "🩴", lego: "🧱",
+  backpack: "🎒", lamp: "💡", lighting: "💡", football: "⚽", padel: "🎾", plush: "🦈", beanie: "🧢",
+  sunglasses: "🕶️", perfume: "🌸", tea: "🍵", wine: "🍷", vinyl: "💿", camera: "📷", keyboard: "⌨️",
+  space: "🌙", personalised: "✍️", pets: "🐾", "board game": "🎲", puzzle: "🧩", plants: "🪴", running: "🏃",
 };

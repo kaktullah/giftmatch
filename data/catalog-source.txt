@@ -238,3 +238,52 @@ Hugo Boss Bottled Eau de Toilette 100 ml | Hugo Boss | grooming-beauty | perfume
 Yves Saint Laurent Libre Eau de Parfum 50 ml | Yves Saint Laurent | grooming-beauty | perfume,women,premium | 110 | Douglas | n
 Sol de Janeiro Brazilian Bum Bum Cream 240 ml | Sol de Janeiro | grooming-beauty | skincare,body,trendy | 48 | Douglas | n
 Lush Sleepy Body Lotion | Lush | wellness-selfcare | sleep,relax,self care,scent | 30 | Douglas | n
+# --- Trading cards and Pokémon ---
+Pokémon TCG Scarlet & Violet 151 Elite Trainer Box | Pokémon | games-puzzles | pokemon,trading card,card game,collector,tcg | 60 | bol.com | n
+Pokémon TCG Prismatic Evolutions Booster Bundle | Pokémon | games-puzzles | pokemon,trading card,card game,collector,tcg | 40 | MediaMarkt | n
+Pokémon TCG Battle Academy | Pokémon | games-puzzles | pokemon,card game,trading card,beginner,family | 25 | bol.com | n
+Ultra PRO Pokémon 9-Pocket Portfolio Binder | Ultra PRO | games-puzzles | pokemon,trading card,collector,binder,tcg | 25 | Amazon.nl | n
+Vault X Premium Exo-Tec Zip Binder 9-Pocket | Vault X | games-puzzles | trading card,collector,binder,pokemon,tcg | 30 | Amazon.nl | n
+Magic: The Gathering Foundations Starter Collection | Wizards of the Coast | games-puzzles | magic,trading card,card game,tcg,fantasy | 30 | bol.com | n
+MEGA Pokémon Jumbo Pikachu Building Set | MEGA | creative-hobby | pokemon,building,collector,nintendo,decor | 100 | bol.com | n
+Pokémon Legends: Z-A (Nintendo Switch) | Nintendo | gaming | pokemon,nintendo,switch,video game,adventure | 60 | MediaMarkt | n
+Acrylic Display Case for Graded Trading Cards | Generic | games-puzzles | trading card,pokemon,collector,display,cheap | 10 | AliExpress | n
+# --- Nike ---
+Nike Air Force 1 '07 | Nike | accessories | sneakers,shoes,streetwear,fashion,classic | 120 | Nike | y
+Nike Pegasus 41 Road Running Shoes | Nike | sports-fitness | running,shoes,training,marathon | 140 | Nike | y
+Nike Brasilia Training Duffel Bag (Medium) | Nike | sports-fitness | gym,sports bag,training,practical | 40 | Nike | n
+Nike Heritage Crossbody Bag | Nike | accessories | streetwear,fashion,bag,trendy,festival | 25 | Nike | n
+Nike Peak Beanie | Nike | accessories | beanie,winter,streetwear,fashion | 25 | Nike | n
+# --- adidas ---
+adidas Samba OG | adidas | accessories | sneakers,shoes,fashion,trendy,retro,football | 120 | Adidas | y
+adidas Adicolor Classics Firebird Track Jacket | adidas | accessories | fashion,retro,streetwear,classic | 90 | Adidas | y
+adidas Adilette Comfort Slides | adidas | accessories | slides,pool,comfort,gym,swimming | 35 | Adidas | y
+adidas Tiro League Football | adidas | sports-fitness | football,soccer,ball,outdoor | 25 | Adidas | n
+# --- LEGO ---
+LEGO Icons Wildflower Bouquet 10313 | LEGO | creative-hobby | lego,flowers,plants,decor,adult hobby | 60 | LEGO | n
+LEGO Botanicals Tiny Plants 10329 | LEGO | creative-hobby | lego,plants,decor,adult hobby,gardening | 50 | LEGO | n
+LEGO Ideas The Office 21336 | LEGO | creative-hobby | lego,tv series,the office,fan,comedy | 120 | LEGO | n
+LEGO Ideas Vincent van Gogh The Starry Night 21333 | LEGO | creative-hobby | lego,art,van gogh,painting,museum,decor | 170 | LEGO | n
+# --- IKEA ---
+IKEA FADO Table Lamp | IKEA | home-decor | lamp,lighting,cosy,design,classic,student | 25 | IKEA | n
+IKEA SKÅDIS Pegboard | IKEA | home-decor | diy,organizing,desk,practical,tools | 25 | IKEA | n
+IKEA BLÅHAJ Soft Toy Shark 100 cm | IKEA | kids-toys | plush,shark,cute,trendy,student,kids | 30 | IKEA | n
+IKEA RÅSKOG Trolley | IKEA | home-decor | storage,practical,plants,student,design | 35 | IKEA | n
+# --- Zalando ---
+Eastpak Padded Pak'r Backpack | Eastpak | accessories | backpack,school,student,travel,practical | 50 | Zalando | n
+Carhartt WIP Acrylic Watch Hat | Carhartt WIP | accessories | beanie,streetwear,winter,fashion | 25 | Zalando | n
+Birkenstock Arizona Sandals | Birkenstock | accessories | sandals,shoes,comfort,summer,classic | 110 | Zalando | y
+# --- Etsy (handmade and personalised, many makers; link opens the matching listings) ---
+Custom Star Map Print of a Special Date | Etsy makers | home-decor | personalised,sentimental,memories,anniversary,couple,space | 30 | Etsy | n
+Personalised Engraved Wooden Cutting Board | Etsy makers | kitchen | personalised,cooking,sentimental,wedding,housewarming | 40 | Etsy | n
+Custom Pet Portrait Illustration | Etsy makers | home-decor | pets,dog,cat,personalised,sentimental,art | 35 | Etsy | n
+Personalised Leather Keychain with Initials | Etsy makers | accessories | personalised,sentimental,small,leather | 15 | Etsy | n
+Custom Song Lyrics Vinyl Record Print | Etsy makers | home-decor | music,vinyl,personalised,sentimental,couple,memories | 30 | Etsy | n
+# --- AliExpress (cheap, slow delivery from abroad) ---
+Retro Handheld Game Console with 400 Built-in Games | Generic | gaming | retro gaming,video game,gadget,student,cheap | 15 | AliExpress | n
+Galaxy Star Projector Night Light | Generic | home-decor | space,stars,cosy,trendy,student,room | 20 | AliExpress | n
+Sunset Lamp Projector | Generic | home-decor | trendy,photography,room,cosy,lighting | 10 | AliExpress | n
+PBT Mechanical Keyboard Keycap Set | Generic | tech-gadgets | keyboard,tech,gaming,pc,custom | 20 | AliExpress | n
+Pokémon Pikachu Plush 30 cm | Jazwares | kids-toys | pokemon,plush,cute,collector,kids | 25 | bol.com | n
+Pokémon Super Extra Deluxe Essential Handbook | Scholastic | books | pokemon,collector,kids,reference,fan | 15 | bol.com | n
+Pokémon Scarlet (Nintendo Switch) | Nintendo | gaming | pokemon,nintendo,switch,video game,adventure | 50 | bol.com | n
