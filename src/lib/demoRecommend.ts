@@ -1,5 +1,5 @@
 import type { RecipientProfile } from "@/lib/intake";
-import { applyHardFilters, buyOptions } from "@/lib/filters";
+import { applyHardFilters, buyOptions, isMinorAgeRange } from "@/lib/filters";
 import { diversify, pickWildcard, type ScoredProduct } from "@/lib/ranking";
 import type { ProductProvider } from "@/lib/providers";
 import { keywordScore } from "@/lib/providers/CatalogProvider";
@@ -29,6 +29,21 @@ export interface RecommendResult {
 /** Which of the user's own words this product matches. */
 function matchedKeywords(product: Product, keywords: string[]): string[] {
   return keywords.filter((k) => keywordScore(product, [k]) > 0);
+}
+
+const LITTLE_KID_TAGS = ["baby", "newborn", "toddler", "kids"];
+
+/**
+ * Gifts made for small children rarely suit adults or teens, and the other
+ * way round. With thousands of products a shared word ("garden", "classic")
+ * is not enough, so mismatched ages count for less.
+ */
+function ageFit(p: Product, ageRange: RecipientProfile["ageRange"]): number {
+  const forLittleKids = p.tags.some((t) => LITTLE_KID_TAGS.includes(t));
+  const recipientIsLittle = ageRange === "0-4" || ageRange === "5-12";
+  if (forLittleKids && !recipientIsLittle) return 0.4;
+  if (recipientIsLittle && !forLittleKids && p.category !== "kids-toys" && p.category !== "books" && p.category !== "games-puzzles") return 0.6;
+  return 1;
 }
 
 function styleBonus(p: Product, style: RecipientProfile["style"]): number {
@@ -119,16 +134,19 @@ export async function demoRecommend(
     country: profile.country,
     avoid: profile.avoid,
     allowClothing: profile.allowClothing,
+    recipientIsMinor: isMinorAgeRange(profile.ageRange),
   });
 
   // 3. Score: the user's own words count most, liked tags a bit.
   const scored: (ScoredProduct & { matched: string[] })[] = kept.map((product) => {
     const own = keywordScore(product, profile.keywords);
     const fromLikes = keywordScore(product, likedTags) * 0.3;
-    const raw = own * 8 + fromLikes * 8 + styleBonus(product, profile.style);
+    const raw = (own * 8 + fromLikes * 8 + styleBonus(product, profile.style)) * ageFit(product, profile.ageRange);
     return {
       product,
-      fitScore: Math.max(0, Math.min(100, Math.round(raw))),
+      // Soft curve instead of a hard cap at 100, so strong matches still rank
+      // above slightly weaker ones in a large catalog.
+      fitScore: Math.round(100 * (1 - Math.exp(-Math.max(0, raw) / 50))),
       matched: matchedKeywords(product, profile.keywords),
     };
   });

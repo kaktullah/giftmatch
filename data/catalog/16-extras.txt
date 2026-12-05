@@ -1,0 +1,80 @@
+# Extra coverage: big tech, small stocking fillers under 15 EUR, seniors, students and new parents.
+# --- Phones, laptops and big tech ---
+Apple iPhone 16 128 GB | Apple | tech-gadgets | tech,apple,iphone,phone,premium | 969 | Coolblue | n
+Apple iPhone 16e 128 GB | Apple | tech-gadgets | tech,apple,iphone,phone | 699 | Coolblue | n
+Samsung Galaxy A56 5G 128 GB | Samsung | tech-gadgets | tech,samsung,android,phone,student | 449 | Coolblue | n
+Samsung Galaxy S25 128 GB | Samsung | tech-gadgets | tech,samsung,android,phone,premium | 899 | Coolblue | n
+Google Pixel 9a 128 GB | Google | tech-gadgets | tech,android,phone,camera | 549 | Coolblue | n
+Fairphone 5 256 GB | Fairphone | tech-gadgets | tech,android,phone,eco,dutch,sustainable | 649 | Coolblue | n
+Nokia 3210 4G | Nokia | tech-gadgets | phone,retro,digital detox,cheap | 79 | Coolblue | n
+Apple MacBook Air 13 inch M4 | Apple | tech-gadgets | tech,apple,laptop,student,premium | 1199 | Coolblue | n
+Lenovo IdeaPad Slim 3 15 inch | Lenovo | tech-gadgets | tech,laptop,student,windows | 549 | Coolblue | n
+Acer Chromebook Plus 515 | Acer | tech-gadgets | tech,laptop,student,cheap,chromebook | 399 | Coolblue | n
+Kindle Paperwhite Signature Edition | Amazon | books | reading,e-reader,wireless charging,premium | 209 | Amazon.nl | n
+Samsung Galaxy Watch FE | Samsung | tech-gadgets | tech,samsung,smartwatch,cheap | 199 | Coolblue | n
+Apple Watch SE 2nd Gen 44 mm | Apple | tech-gadgets | tech,apple,smartwatch,fitness | 279 | Coolblue | n
+Apple Watch Ultra 2 | Apple | tech-gadgets | tech,apple,smartwatch,outdoor,premium | 899 | Coolblue | n
+Sony Bravia 55 inch 4K TV | Sony | tech-gadgets | tv,movies,home,premium | 899 | Coolblue | n
+LG OLED evo C4 48 inch | LG | tech-gadgets | tv,gaming,movies,oled,premium | 1099 | Coolblue | n
+Samsung The Frame 43 inch | Samsung | home-decor | tv,art,design,premium | 899 | Coolblue | n
+Apple iPad Air 11 inch M3 | Apple | tech-gadgets | tech,apple,tablet,drawing,premium | 699 | Coolblue | n
+Apple Magic Keyboard for iPad | Apple | tech-gadgets | tech,apple,ipad,keyboard | 349 | Coolblue | n
+Logitech Combo Touch for iPad | Logitech | tech-gadgets | tech,ipad,keyboard,case | 179 | Coolblue | n
+# --- Small gifts under 15 EUR ---
+Burt's Bees Lip Balm Gift Set | Burt's Bees | grooming-beauty | lip balm,small,cheap,secret santa | 12 | bol.com | n
+Carmex Lip Balm Tin 3-pack | Carmex | grooming-beauty | lip balm,small,cheap,winter | 8 | bol.com | n
+Bath & Body Works PocketBac Hand Sanitizer 5-pack | Bath & Body Works | grooming-beauty | small,cheap,scent,secret santa | 15 | Amazon.nl | n
+L'Occitane Mini Hand Cream Trio | L'Occitane | grooming-beauty | hand cream,small,cheap | 15 | Douglas | n
+Phone Grip Ring Holder | Generic | tech-gadgets | phone,small,cheap | 5 | AliExpress | n
+Cable Organizer Clips Silicone | Generic | tech-gadgets | desk,cables,organizing,cheap | 8 | bol.com | n
+Nite Ize DoohicKey Keychain Multitool | Nite Ize | accessories | keychain,edc,small,cheap | 10 | Amazon.nl | n
+Bottle Opener Keychain | Generic | accessories | beer,keychain,small,cheap | 5 | bol.com | n
+Olight i3T Keychain Flashlight | Olight | accessories | flashlight,edc,keychain | 15 | Amazon.nl | n
+Enamel Pin Set | Etsy makers | accessories | pins,enamel,small,cheap,fun | 12 | Etsy | n
+Sticker Pack Laptop 50 Pieces | Generic | creative-hobby | stickers,laptop,teen,cheap | 8 | bol.com | n
+Mini Notebook Set Kraft 3 | Generic | books | notebook,small,cheap,student | 8 | bol.com | n
+Moleskine Cahier Pocket Notebooks 3-pack | Moleskine | books | notebook,small,cheap,writing | 12 | bol.com | n
+Bic 4-Colour Pen Pack | BIC | creative-hobby | pens,student,cheap,classic | 6 | bol.com | n
+Stabilo Boss Pastel Highlighters 6-pack | Stabilo | creative-hobby | highlighters,student,pastel,cheap | 8 | bol.com | n
+Mini Rubik's Cube Keychain | Rubik's | games-puzzles | puzzle,keychain,small,cheap | 8 | bol.com | n
+Bicycle Standard Playing Cards | Bicycle | games-puzzles | cards,magic,classic,cheap | 5 | bol.com | n
+Pocket Travel Games Set | Generic | games-puzzles | travel,games,small,cheap | 10 | bol.com | n
+Hot Chocolate Spoon Set | Generic | kitchen | hot chocolate,winter,small,cheap | 10 | bol.com | n
+Tea Infuser Fun Shape | Generic | coffee-tea | tea,infuser,funny,small,cheap | 8 | bol.com | n
+Reusable Coffee Cup Bamboo | Generic | coffee-tea | coffee,eco,commute,cheap | 12 | bol.com | n
+Fuzzy Socks Gift Set | Generic | accessories | socks,cosy,winter,cheap | 12 | bol.com | n
+Mini Plant in Ceramic Pot | Generic | garden-plants | plants,small,cheap,desk | 10 | bol.com | n
+Mini Bluetooth Tracker Card | Generic | tech-gadgets | tracker,wallet,small,cheap | 15 | AliExpress | n
+Mini Fan Handheld | Generic | tech-gadgets | summer,fan,small,cheap | 10 | bol.com | n
+Philips Lint Remover GC026 | Philips | home-decor | clothes,practical,cheap | 15 | Coolblue | n
+Ice Roller for Face | Generic | grooming-beauty | skincare,ice roller,cheap,self care | 10 | bol.com | n
+Hair Scrunchies Velvet 6-pack | Generic | accessories | hair,scrunchies,small,cheap | 8 | bol.com | n
+Lush Bath Bomb | Lush | wellness-selfcare | bath,bath bomb,small,cheap | 7 | Amazon.nl | n
+Funny Bookmark Set | Etsy makers | books | reading,bookmark,funny,cheap | 8 | Etsy | n
+# --- Seniors and grandparents ---
+Doro 1880 Senior Mobile Phone | Doro | tech-gadgets | phone,senior,grandparent,simple | 99 | Coolblue | n
+Doro 8100 Senior Smartphone | Doro | tech-gadgets | phone,senior,grandparent,smartphone | 199 | Coolblue | n
+Digital Day Clock with Date for Seniors | Generic | home-decor | clock,senior,grandparent,dementia | 40 | bol.com | n
+Magnifying Glass with LED | Generic | home-decor | reading,senior,grandparent,practical | 15 | bol.com | n
+Large Print Crossword Book | Generic | games-puzzles | crossword,senior,grandparent,puzzle | 10 | bol.com | n
+Heated Slippers | Generic | accessories | slippers,heated,senior,winter,cosy | 30 | bol.com | y
+Reading Glasses Set +2.0 | Generic | accessories | reading glasses,senior,grandparent | 15 | bol.com | n
+Pill Organizer Weekly | Generic | wellness-selfcare | health,senior,grandparent,practical | 10 | bol.com | n
+Beurer BM 27 Blood Pressure Monitor | Beurer | wellness-selfcare | health,blood pressure,senior | 40 | Coolblue | n
+Aura Aspen Digital Photo Frame | Aura | home-decor | photos,grandparent,family,digital frame | 179 | Amazon.nl | n
+Family Tree Wall Frame | Etsy makers | home-decor | family tree,grandparent,personalised | 40 | Etsy | n
+Grandma's Recipe Book to Fill In | Generic | books | recipes,grandparent,family,journal | 20 | bol.com | n
+Jigsaw Puzzle 500 Large Pieces | Ravensburger | games-puzzles | puzzle,senior,grandparent,large pieces | 15 | bol.com | n
+Walking Stick Foldable | Generic | outdoor-travel | walking,senior,practical | 25 | bol.com | n
+Bird Song Clock | Generic | home-decor | birds,clock,nature,grandparent | 30 | bol.com | n
+# --- Students and first home ---
+Nosh for Students Cookbook | Nosh | books | student,cooking,cookbook,cheap | 15 | bol.com | n
+Mini Fridge 4 L | Generic | home-decor | student,dorm,fridge,drinks | 50 | bol.com | n
+Desk Organizer Set | Generic | home-decor | student,desk,organizing,cheap | 20 | bol.com | n
+3M Peltor Optime I Earmuffs | 3M Peltor | wellness-selfcare | study,focus,noise,student | 30 | bol.com | n
+Pomodoro Timer Cube | Generic | home-decor | study,focus,productivity,student | 15 | bol.com | n
+Laptop Backpack Anti-Theft | Generic | accessories | student,backpack,laptop,cheap | 30 | bol.com | n
+Tefal Mini Rice Cooker | Tefal | kitchen | student,cooking,rice | 40 | Coolblue | n
+Electric Lunch Box Heater | Generic | kitchen | student,lunch,work,heated | 25 | bol.com | n
+Bike Light Set USB Rechargeable | Generic | sports-fitness | cycling,student,dutch,lights,cheap | 15 | bol.com | n
+Dorm Room String Lights Photo | Generic | home-decor | student,dorm,lights,photos | 15 | bol.com | n

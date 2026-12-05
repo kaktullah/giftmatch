@@ -1,0 +1,226 @@
+# Fashion, shoes, bags, wallets, watches and jewellery.
+# --- Sneakers ---
+Nike Air Max 90 | Nike | accessories | sneakers,shoes,classic,streetwear,fashion | 150 | Nike | y
+Nike Air Max 1 | Nike | accessories | sneakers,shoes,classic,streetwear | 150 | Nike | y
+Nike Dunk Low Retro | Nike | accessories | sneakers,shoes,streetwear,trendy,teen | 120 | Nike | y
+Nike Air Jordan 1 Low | Jordan | accessories | sneakers,shoes,basketball,streetwear,teen | 120 | Nike | y
+Nike Cortez | Nike | accessories | sneakers,shoes,retro,classic | 100 | Nike | y
+Nike Killshot 2 Leather | Nike | accessories | sneakers,shoes,classic,minimalist | 100 | Nike | y
+Nike Tech Fleece Full-Zip Hoodie | Nike | accessories | hoodie,streetwear,teen,trendy,men | 130 | Nike | y
+Nike Sportswear Club Fleece Hoodie | Nike | accessories | hoodie,streetwear,basic,comfort | 60 | Nike | y
+Nike Sportswear Phoenix Fleece Sweatpants | Nike | accessories | sweatpants,comfort,women,trendy | 65 | Nike | y
+Nike Everyday Cushioned Socks 3-pack | Nike | accessories | socks,basic,gym | 18 | Nike | n
+Nike Elemental Backpack | Nike | accessories | backpack,school,student,teen | 35 | Nike | n
+Nike Sportswear Futura Wash Cap | Nike | accessories | cap,streetwear,summer | 25 | Nike | n
+adidas Gazelle | adidas | accessories | sneakers,shoes,retro,trendy,fashion | 110 | Adidas | y
+adidas Campus 00s | adidas | accessories | sneakers,shoes,trendy,skate,teen | 120 | Adidas | y
+adidas Stan Smith | adidas | accessories | sneakers,shoes,classic,minimalist,tennis | 110 | Adidas | y
+adidas Superstar | adidas | accessories | sneakers,shoes,classic,streetwear | 110 | Adidas | y
+adidas Handball Spezial | adidas | accessories | sneakers,shoes,retro,trendy | 110 | Adidas | y
+adidas SL 72 OG | adidas | accessories | sneakers,shoes,retro,trendy | 100 | Adidas | y
+adidas Adicolor Trefoil Hoodie | adidas | accessories | hoodie,streetwear,classic | 70 | Adidas | y
+adidas Adicolor Classics 3-Stripes Track Pants | adidas | accessories | trackpants,retro,streetwear | 60 | Adidas | y
+adidas Linear Duffel Bag Medium | adidas | sports-fitness | gym,duffel,bag,sports | 35 | Adidas | n
+adidas Trefoil Baseball Cap | adidas | accessories | cap,streetwear,classic | 25 | Adidas | n
+adidas Originals Mini Airliner Bag | adidas | accessories | bag,retro,crossbody,trendy | 40 | Adidas | n
+New Balance 550 | New Balance | accessories | sneakers,shoes,retro,basketball,trendy | 130 | Zalando | y
+New Balance 530 | New Balance | accessories | sneakers,shoes,retro,dad shoe,trendy | 110 | Zalando | y
+New Balance 9060 | New Balance | accessories | sneakers,shoes,chunky,trendy | 160 | Zalando | y
+New Balance 574 | New Balance | accessories | sneakers,shoes,classic,comfort | 100 | Zalando | y
+Converse Chuck Taylor All Star High | Converse | accessories | sneakers,shoes,classic,teen | 75 | Zalando | y
+Converse Chuck 70 Low | Converse | accessories | sneakers,shoes,classic,vintage | 90 | Zalando | y
+Vans Old Skool | Vans | accessories | sneakers,shoes,skate,teen,classic | 80 | Zalando | y
+Vans Authentic | Vans | accessories | sneakers,shoes,skate,minimalist | 65 | Zalando | y
+Puma Suede Classic XXI | Puma | accessories | sneakers,shoes,classic,retro | 80 | Zalando | y
+Puma Speedcat OG | Puma | accessories | sneakers,shoes,retro,trendy,f1 | 100 | Zalando | y
+Asics Gel-1130 | ASICS | accessories | sneakers,shoes,retro,y2k,trendy | 110 | Zalando | y
+Asics Gel-Kayano 14 | ASICS | accessories | sneakers,shoes,retro,y2k,trendy | 160 | Zalando | y
+Onitsuka Tiger Mexico 66 | Onitsuka Tiger | accessories | sneakers,shoes,retro,japanese,trendy | 120 | Zalando | y
+Veja Campo Sneakers | Veja | accessories | sneakers,shoes,eco,sustainable,minimalist | 150 | Zalando | y
+Veja V-10 Sneakers | Veja | accessories | sneakers,shoes,eco,sustainable | 160 | Zalando | y
+Axel Arigato Clean 90 Sneakers | Axel Arigato | accessories | sneakers,shoes,minimalist,premium | 220 | Zalando | y
+Common Projects Achilles Low | Common Projects | accessories | sneakers,shoes,minimalist,luxury | 410 | Zalando | y
+Dr. Martens 1460 Smooth Leather Boots | Dr. Martens | accessories | boots,shoes,classic,punk,leather | 200 | Zalando | y
+Dr. Martens 1461 Shoes | Dr. Martens | accessories | shoes,classic,leather | 180 | Zalando | y
+Timberland 6-Inch Premium Boots | Timberland | accessories | boots,shoes,winter,classic,waterproof | 210 | Zalando | y
+UGG Classic Mini II Boots | UGG | accessories | boots,cosy,winter,women,trendy | 180 | Zalando | y
+UGG Tasman Slipper | UGG | accessories | slippers,cosy,winter,trendy | 120 | Zalando | y
+Birkenstock Boston Clogs | Birkenstock | accessories | clogs,shoes,comfort,trendy | 150 | Zalando | y
+Birkenstock Gizeh | Birkenstock | accessories | sandals,shoes,summer,comfort | 90 | Zalando | y
+Havaianas Top Flip-Flops | Havaianas | accessories | flip flops,summer,beach,cheap | 20 | Zalando | y
+Salomon Speedcross 3 | Salomon | accessories | sneakers,gorpcore,trail,trendy | 140 | Zalando | y
+# --- Clothing ---
+Carhartt WIP Chase Hoodie | Carhartt WIP | accessories | hoodie,streetwear,workwear,classic | 110 | Zalando | y
+Carhartt WIP Detroit Jacket | Carhartt WIP | accessories | jacket,workwear,streetwear,premium | 250 | Zalando | y
+Carhartt WIP Single Knee Pant | Carhartt WIP | accessories | trousers,workwear,skate | 110 | Zalando | y
+Levi's 501 Original Jeans | Levi's | accessories | jeans,denim,classic | 110 | Zalando | y
+Levi's Trucker Jacket | Levi's | accessories | jacket,denim,classic | 110 | Zalando | y
+Levi's Ribcage Straight Ankle Jeans | Levi's | accessories | jeans,denim,women,trendy | 110 | Zalando | y
+Ralph Lauren Custom Slim Fit Mesh Polo | Polo Ralph Lauren | accessories | polo,classic,preppy,men | 120 | Zalando | y
+Ralph Lauren Cable-Knit Cotton Sweater | Polo Ralph Lauren | accessories | sweater,knit,preppy,classic | 200 | Zalando | y
+Tommy Hilfiger Essential Cotton Sweater | Tommy Hilfiger | accessories | sweater,classic,preppy | 100 | Zalando | y
+Lacoste Classic Fit L.12.12 Polo | Lacoste | accessories | polo,classic,tennis,men | 100 | Zalando | y
+Fred Perry Twin Tipped Polo | Fred Perry | accessories | polo,classic,mod,british | 95 | Zalando | y
+Champion Reverse Weave Hoodie | Champion | accessories | hoodie,streetwear,retro | 80 | Zalando | y
+Arte Antwerp Hoodie | Arte Antwerp | accessories | hoodie,streetwear,belgian,trendy | 120 | Zalando | y
+Daily Paper Captain Hoodie | Daily Paper | accessories | hoodie,streetwear,dutch,trendy | 120 | Zalando | y
+Patta Basic Hoodie | Patta | accessories | hoodie,streetwear,dutch,amsterdam | 120 | Zalando | y
+Scotch & Soda Crewneck Sweater | Scotch & Soda | accessories | sweater,dutch,amsterdam,classic | 100 | Zalando | y
+Uniqlo Heattech Extra Warm Long Sleeve | Uniqlo | accessories | base layer,winter,basic,cheap | 25 | Zalando | y
+Arket Merino Wool Jumper | Arket | accessories | sweater,merino,minimalist,scandi | 89 | Zalando | y
+COS Wool Cashmere Crewneck | COS | accessories | sweater,cashmere,minimalist | 115 | Zalando | y
+Barbour Classic Beaufort Wax Jacket | Barbour | accessories | jacket,british,classic,country,premium | 390 | Zalando | y
+Rains Long Jacket | Rains | accessories | rain jacket,danish,minimalist,commute | 110 | Zalando | y
+Didriksons Galon Raincoat | Didriksons | accessories | raincoat,swedish,classic | 120 | Zalando | y
+Canada Goose Chilliwack Bomber | Canada Goose | accessories | jacket,winter,luxury,down | 1300 | Zalando | y
+Patagonia Retro-X Fleece | Patagonia | accessories | fleece,retro,outdoor,trendy | 220 | Zalando | y
+Patagonia P-6 Logo Responsibili-Tee | Patagonia | accessories | t-shirt,outdoor,eco,classic | 45 | Zalando | y
+Stüssy Basic Logo T-Shirt | Stüssy | accessories | t-shirt,streetwear,surf,trendy | 50 | Zalando | y
+Stone Island Garment Dyed Crewneck | Stone Island | accessories | sweater,luxury,streetwear,football casual | 290 | Zalando | y
+CP Company Lens Sweatshirt | C.P. Company | accessories | sweater,luxury,streetwear | 260 | Zalando | y
+Snow Peak Recycled Cotton Hoodie | Snow Peak | accessories | hoodie,japanese,outdoor,premium | 180 | Zalando | y
+Tommy Hilfiger Women's Cable Knit Cardigan | Tommy Hilfiger | accessories | cardigan,knit,women,classic | 150 | Zalando | y
+Mango Wool Coat | Mango | accessories | coat,women,winter,classic | 150 | Zalando | y
+Hunkemöller Fleece Pyjama Set | Hunkemöller | wellness-selfcare | pyjamas,cosy,women,winter | 45 | Zalando | y
+Calvin Klein Modern Cotton Lounge Set | Calvin Klein | wellness-selfcare | loungewear,cosy,women | 90 | Zalando | y
+Calvin Klein Cotton Stretch Boxer Briefs 3-pack | Calvin Klein | accessories | underwear,basic,men | 45 | Zalando | y
+Muchachomalo Boxers 3-pack | Muchachomalo | accessories | underwear,dutch,colorful,fun | 40 | Zalando | y
+Lousy Livin Boxer Shorts | Lousy Livin | accessories | underwear,colorful,fun,funny | 25 | Zalando | y
+Schiesser Long Pyjama Men | Schiesser | wellness-selfcare | pyjamas,men,classic,cosy | 60 | Zalando | y
+Bathrobe Waffle Cotton | Walra | wellness-selfcare | bathrobe,spa,cosy,dutch | 60 | bol.com | y
+Personalised Embroidered Cotton Bathrobe | Etsy makers | wellness-selfcare | bathrobe,personalised,spa,cosy | 60 | Etsy | y
+Oodie Hoodie Blanket | The Oodie | wellness-selfcare | cosy,blanket hoodie,winter,teen,trendy | 100 | Amazon.nl | n
+Kigurumi Unicorn Onesie | Generic | accessories | onesie,party,cosy,fun,teen | 30 | bol.com | y
+Christmas Jumper Funny | Generic | accessories | christmas,sweater,funny,party | 30 | bol.com | y
+Happy Socks Orange Football Socks | Happy Socks | accessories | socks,oranje,dutch,colorful | 15 | Zalando | n
+# --- Socks, scarves, hats, gloves ---
+Happy Socks Classic Big Dot Socks | Happy Socks | accessories | socks,colorful,fun | 15 | Zalando | n
+Happy Socks Pizza Love Gift Box | Happy Socks | accessories | socks,pizza,food,fun,gift box | 40 | Zalando | n
+Stance Crew Socks | Stance | accessories | socks,streetwear,fun | 20 | Zalando | n
+Falke Tiago Socks 2-pack | Falke | accessories | socks,classic,office | 30 | Zalando | n
+Bombas Merino Wool Calf Socks 4-pack | Bombas | accessories | socks,merino,winter,comfort | 70 | Amazon.nl | n
+Alpaca Wool Socks Hand Knitted | Etsy makers | accessories | socks,cosy,winter,handmade | 25 | Etsy | n
+Acne Studios Canada Narrow Scarf | Acne Studios | accessories | scarf,wool,luxury,winter | 180 | Zalando | n
+Barbour Tartan Lambswool Scarf | Barbour | accessories | scarf,tartan,winter,classic | 55 | Zalando | n
+Johnstons of Elgin Cashmere Scarf | Johnstons of Elgin | accessories | scarf,cashmere,luxury,winter | 200 | Zalando | n
+Gant Lambswool Scarf | Gant | accessories | scarf,wool,winter,classic | 60 | Zalando | n
+The North Face Salty Dog Beanie | The North Face | accessories | beanie,winter,outdoor | 30 | Zalando | n
+Arc'teryx Bird Head Toque | Arc'teryx | accessories | beanie,winter,gorpcore,trendy | 45 | Zalando | n
+Patagonia Fisherman's Rolled Beanie | Patagonia | accessories | beanie,winter,outdoor,classic | 45 | Zalando | n
+New Era 9FORTY New York Yankees Cap | New Era | accessories | cap,baseball,streetwear,classic | 30 | Zalando | n
+Kangol Bermuda Bucket Hat | Kangol | accessories | bucket hat,retro,streetwear | 50 | Zalando | n
+Ugg Sherpa Gloves | UGG | accessories | gloves,winter,cosy | 70 | Zalando | n
+Touchscreen Leather Gloves | Roeckl | accessories | gloves,leather,winter,classic | 80 | Zalando | n
+Barts Earmuffs | Barts | accessories | earmuffs,winter,cosy,fluffy | 25 | Zalando | n
+# --- Bags and backpacks ---
+Fjällräven Kånken Mini | Fjällräven | accessories | backpack,kids,school,colorful,classic | 75 | Zalando | n
+Fjällräven Kånken Laptop 15" | Fjällräven | accessories | backpack,laptop,student,work | 120 | Zalando | n
+Fjällräven Ulvö Hip Pack | Fjällräven | accessories | belt bag,festival,travel | 40 | Zalando | n
+Herschel Heritage Backpack | Herschel | accessories | backpack,school,student,classic | 70 | Zalando | n
+Herschel Pop Quiz Backpack | Herschel | accessories | backpack,school,teen | 75 | Zalando | n
+Eastpak Out of Office Backpack | Eastpak | accessories | backpack,school,laptop,student | 60 | Zalando | n
+Eastpak Springer Hip Bag | Eastpak | accessories | belt bag,festival,cheap,teen | 25 | Zalando | n
+Rains Backpack | Rains | accessories | backpack,waterproof,minimalist,commute | 90 | Zalando | n
+Rains Hilo Weekend Bag | Rains | accessories | weekend bag,waterproof,travel | 110 | Zalando | n
+Rains Bum Bag Mini | Rains | accessories | belt bag,waterproof,festival | 40 | Zalando | n
+Bellroy Classic Backpack | Bellroy | accessories | backpack,laptop,work,premium | 150 | Amazon.nl | n
+Bellroy Sling Mini | Bellroy | accessories | sling bag,travel,minimalist | 70 | Amazon.nl | n
+Peak Design Everyday Backpack 20L | Peak Design | accessories | backpack,photography,laptop,premium | 280 | Amazon.nl | n
+Peak Design Everyday Tote 20L | Peak Design | accessories | tote,laptop,photography,work | 180 | Amazon.nl | n
+Topo Designs Rover Pack Classic | Topo Designs | accessories | backpack,outdoor,retro,colorful | 110 | Amazon.nl | n
+Sandqvist Stig Backpack | Sandqvist | accessories | backpack,swedish,minimalist,work | 150 | Zalando | n
+Got Bag Rolltop Backpack | Got Bag | accessories | backpack,eco,ocean plastic,waterproof | 150 | Zalando | n
+Ucon Acrobatics Hajo Backpack | Ucon Acrobatics | accessories | backpack,minimalist,laptop,commute | 100 | Zalando | n
+Longchamp Le Pliage Original Tote M | Longchamp | accessories | tote,women,classic,work | 125 | Zalando | n
+Coach Tabby Shoulder Bag 26 | Coach | accessories | handbag,women,leather,luxury | 450 | Zalando | n
+Michael Kors Jet Set Crossbody | Michael Kors | accessories | handbag,women,crossbody | 180 | Zalando | n
+Marc Jacobs The Tote Bag Small | Marc Jacobs | accessories | tote,women,trendy,luxury | 350 | Zalando | n
+Fossil Kier Leather Crossbody | Fossil | accessories | crossbody,leather,women | 150 | Zalando | n
+Guess Noelle Tote | Guess | accessories | tote,women,handbag | 130 | Zalando | n
+Cowboysbag Crossbody | Cowboysbag | accessories | crossbody,leather,dutch,women | 100 | Zalando | n
+Smaak Amsterdam Shopper | Smaak | accessories | tote,dutch,eco,minimalist | 60 | Zalando | n
+O My Bag Audrey Mini | O My Bag | accessories | handbag,leather,dutch,eco,women | 220 | Zalando | n
+Baggu Standard Reusable Bag 3-pack | Baggu | accessories | tote,eco,shopping,colorful,cheap | 40 | Zalando | n
+Canvas Tote Bag Custom Embroidered | Etsy makers | accessories | tote,personalised,embroidered,cheap | 20 | Etsy | n
+Leather Laptop Sleeve 14" | Bellroy | accessories | laptop sleeve,work,leather | 80 | Amazon.nl | n
+Leather Messenger Bag Vintage | Etsy makers | accessories | messenger bag,leather,vintage,handmade | 120 | Etsy | n
+# --- Wallets and small leather goods ---
+Secrid Cardslide | Secrid | accessories | wallet,minimalist,dutch,card holder | 50 | Zalando | n
+Secrid Twinwallet | Secrid | accessories | wallet,minimalist,dutch | 90 | Zalando | n
+Secrid Miniwallet Crisple | Secrid | accessories | wallet,minimalist,dutch,colorful | 85 | Zalando | n
+Bellroy Note Sleeve Wallet | Bellroy | accessories | wallet,leather,slim | 90 | Amazon.nl | n
+Bellroy Card Sleeve | Bellroy | accessories | card holder,minimalist,slim | 60 | Amazon.nl | n
+Ridge Wallet Aluminum | Ridge | accessories | wallet,minimalist,metal,rfid | 95 | Amazon.nl | n
+Orbitkey Key Organiser Leather | Orbitkey | accessories | keys,organizer,edc,leather | 40 | Amazon.nl | n
+Personalised Leather Card Holder | Etsy makers | accessories | card holder,personalised,leather,initials | 25 | Etsy | n
+Personalised Leather Wallet Engraved Photo | Etsy makers | accessories | wallet,personalised,engraved,photo,boyfriend | 35 | Etsy | n
+Montblanc Meisterstück Wallet 6cc | Montblanc | accessories | wallet,leather,luxury,classic | 300 | Zalando | n
+Leather Watch Roll Case | Etsy makers | accessories | watch,storage,leather,travel | 45 | Etsy | n
+Leather Tech Organizer Pouch | Etsy makers | accessories | cables,organizer,leather,travel | 35 | Etsy | n
+# --- Watches ---
+Casio G-Shock GA-2100 'CasiOak' | Casio | accessories | watch,g-shock,minimalist,trendy | 99 | Zalando | n
+Casio G-Shock DW-5600E | Casio | accessories | watch,g-shock,classic,rugged,cheap | 85 | Zalando | n
+Casio F-91W Classic Watch | Casio | accessories | watch,retro,classic,cheap,minimalist | 20 | bol.com | n
+Casio Edifice EFR-526 | Casio | accessories | watch,chronograph,men,classic | 120 | bol.com | n
+Casio MTP-1302 Classic Watch | Casio | accessories | watch,classic,office,cheap | 50 | bol.com | n
+Casio Vintage LA670WEGA Gold | Casio | accessories | watch,retro,gold,women,cheap | 55 | bol.com | n
+Seiko 5 Sports SRPD Automatic | Seiko | accessories | watch,automatic,japanese,classic,men | 280 | bol.com | n
+Seiko Presage Cocktail Time SRPB43 | Seiko | accessories | watch,automatic,dress watch,japanese | 400 | bol.com | n
+Orient Bambino Automatic | Orient | accessories | watch,automatic,dress watch,classic | 180 | Amazon.nl | n
+Tissot PRX Quartz 40 mm | Tissot | accessories | watch,swiss,retro,trendy,premium | 375 | Zalando | n
+Tissot PRX Powermatic 80 | Tissot | accessories | watch,swiss,automatic,premium | 725 | Zalando | n
+Hamilton Khaki Field Mechanical | Hamilton | accessories | watch,swiss,field,classic,premium | 525 | Zalando | n
+Swatch Moonswatch Mission to the Moon | Swatch | accessories | watch,omega,space,collector,trendy | 280 | Zalando | n
+Swatch Big Bold Watch | Swatch | accessories | watch,colorful,fun,swiss | 95 | Zalando | n
+Swatch Skin Classic Watch | Swatch | accessories | watch,thin,minimalist,swiss | 110 | Zalando | n
+Timex Marlin Hand-Wound 34 mm | Timex | accessories | watch,retro,mechanical | 230 | Zalando | n
+Timex Weekender 38 mm | Timex | accessories | watch,classic,casual,cheap | 70 | Zalando | n
+Timex Q Reissue | Timex | accessories | watch,retro,70s,trendy | 180 | Zalando | n
+Daniel Wellington Classic 40 mm | Daniel Wellington | accessories | watch,minimalist,classic | 150 | Zalando | n
+Daniel Wellington Petite 32 mm | Daniel Wellington | accessories | watch,women,minimalist | 150 | Zalando | n
+Fossil Neutra Chronograph | Fossil | accessories | watch,chronograph,leather,men | 150 | Zalando | n
+Fossil Carlie Mini Watch | Fossil | accessories | watch,women,minimalist | 120 | Zalando | n
+Michael Kors Lexington Watch | Michael Kors | accessories | watch,gold,women,glamour | 230 | Zalando | n
+Garmin Lily 2 | Garmin | accessories | smartwatch,women,small,fitness | 249 | Coolblue | n
+Nixon Time Teller | Nixon | accessories | watch,surf,minimalist | 90 | Zalando | n
+Watch Winder Single | Generic | accessories | watch,automatic,watch winder,collector | 60 | bol.com | n
+# --- Jewellery ---
+Pandora Moments Snake Chain Bracelet | Pandora | accessories | jewelry,bracelet,charms,women,classic | 69 | Zalando | n
+Pandora Sparkling Heart Charm | Pandora | accessories | jewelry,charm,heart,valentines,women | 49 | Zalando | n
+Pandora Family Tree Charm | Pandora | accessories | jewelry,charm,family,mother,sentimental | 69 | Zalando | n
+Pandora Timeless Pavé Ring | Pandora | accessories | jewelry,ring,women | 69 | Zalando | n
+Swarovski Millenia Necklace | Swarovski | accessories | jewelry,necklace,crystal,women,glamour | 150 | Zalando | n
+Swarovski Tennis Bracelet | Swarovski | accessories | jewelry,bracelet,crystal,women | 150 | Zalando | n
+Thomas Sabo Charm Club Bracelet | Thomas Sabo | accessories | jewelry,bracelet,charms,women | 60 | Zalando | n
+Thomas Sabo Rebel Leather Bracelet Men | Thomas Sabo | accessories | jewelry,bracelet,leather,men | 70 | Zalando | n
+Isabel Bernard Gold Necklace | Isabel Bernard | accessories | jewelry,necklace,gold,women,dutch | 130 | Zalando | n
+Mrs Ice Hoop Earrings | Mrs Ice | accessories | jewelry,earrings,dutch,women | 60 | Zalando | n
+Orelia Pearl Drop Earrings | Orelia | accessories | jewelry,earrings,pearl,women | 30 | Zalando | n
+Pilgrim Recycled Gold Plated Hoops | Pilgrim | accessories | jewelry,earrings,danish,women,cheap | 25 | Zalando | n
+Pilgrim Crystal Necklace | Pilgrim | accessories | jewelry,necklace,danish,women | 35 | Zalando | n
+Lucardi Silver Necklace with Initial | Lucardi | accessories | jewelry,necklace,initial,personalised,dutch | 40 | bol.com | n
+Personalised Name Necklace Gold Plated | Etsy makers | accessories | jewelry,necklace,personalised,name,women | 35 | Etsy | n
+Personalised Coordinates Bracelet | Etsy makers | accessories | jewelry,bracelet,personalised,coordinates,couple | 30 | Etsy | n
+Birth Flower Necklace | Etsy makers | accessories | jewelry,necklace,birth flower,personalised,mother | 35 | Etsy | n
+Birthstone Ring Dainty | Etsy makers | accessories | jewelry,ring,birthstone,personalised | 30 | Etsy | n
+Matching Couple Bracelets Distance | Etsy makers | accessories | jewelry,bracelet,couple,long distance,valentines | 25 | Etsy | n
+Friendship Bracelets Set of 3 | Etsy makers | accessories | jewelry,friendship,bracelet,cheap | 15 | Etsy | n
+Men's Signet Ring Engraved | Etsy makers | accessories | jewelry,ring,men,personalised,engraved | 50 | Etsy | n
+Men's Beaded Bracelet Tiger Eye | Generic | accessories | jewelry,bracelet,men,beads,cheap | 15 | bol.com | n
+Jewelry Box Travel Case Velvet | Generic | accessories | jewelry,storage,travel,women | 20 | bol.com | n
+Stackers Taupe Classic Jewellery Box | Stackers | accessories | jewelry,storage,organizing,women | 50 | Amazon.nl | n
+Ring Holder Ceramic Dish | Etsy makers | home-decor | jewelry,ring dish,ceramic,small | 15 | Etsy | n
+Cufflinks Personalised Engraved | Etsy makers | accessories | cufflinks,wedding,men,personalised | 35 | Etsy | n
+Tie Clip Engraved | Etsy makers | accessories | tie clip,wedding,men,personalised | 25 | Etsy | n
+Silk Tie Gift Box | Hugo Boss | accessories | tie,men,office,classic | 90 | Zalando | n
+Silk Square Scarf 70x70 | Generic | accessories | scarf,silk,women,classic | 40 | Zalando | n
+Silk Scrunchies Set | Slip | wellness-selfcare | hair,silk,scrunchies,sleep,women | 39 | Douglas | n
+Claw Clip Set Tortoise | Generic | accessories | hair,claw clip,trendy,cheap | 12 | bol.com | n
+Kitsch Satin Pillowcase | Kitsch | wellness-selfcare | sleep,hair,skin,satin | 25 | Amazon.nl | n
+Ray-Ban Round Metal Sunglasses | Ray-Ban | accessories | sunglasses,round,retro | 170 | Zalando | n
+Le Specs Outta Love Sunglasses | Le Specs | accessories | sunglasses,cat eye,trendy,women | 70 | Zalando | n
+Blue Light Glasses | Generic | accessories | glasses,screen,work from home,cheap | 20 | bol.com | n
+Umbrella Senz Original Storm | Senz | accessories | umbrella,dutch,storm,design,practical | 50 | bol.com | n
+Rains Umbrella Mini | Rains | accessories | umbrella,minimalist,compact | 35 | Zalando | n
+Totes Compact Umbrella | Totes | accessories | umbrella,compact,cheap | 20 | bol.com | n
+Fashion Book Vogue: The Covers | Abrams | books | fashion,book,coffee table book,vogue | 40 | bol.com | n

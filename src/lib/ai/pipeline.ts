@@ -1,5 +1,5 @@
 import { anonymiseProfile, type RecipientProfile } from "@/lib/intake";
-import { applyHardFilters } from "@/lib/filters";
+import { applyHardFilters, isMinorAgeRange } from "@/lib/filters";
 import { diversify, pickWildcard, type ScoredProduct } from "@/lib/ranking";
 import type { ProductProvider } from "@/lib/providers";
 import { keywordScore } from "@/lib/providers/CatalogProvider";
@@ -96,6 +96,7 @@ export async function aiRecommend(
       country: profile.country,
       avoid: profile.avoid,
       allowClothing: profile.allowClothing,
+      recipientIsMinor: isMinorAgeRange(profile.ageRange),
     },
   );
   const base = { usage, concepts, promptVersion: `${PROMPT_VERSIONS.concepts}+${PROMPT_VERSIONS.rerank}` };

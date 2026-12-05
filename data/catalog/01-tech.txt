@@ -1,0 +1,193 @@
+# Tech and gadgets: phones accessories, smart home, wearables, e-readers, cameras, computer gear.
+# Same format as data/catalog-source.txt.
+# --- Phone and charging ---
+Anker Nano Power Bank 10000 mAh 30W | Anker | tech-gadgets | tech,power bank,phone,travel,practical | 35 | bol.com | n
+Anker 737 Power Bank PowerCore 24K | Anker | tech-gadgets | tech,power bank,laptop,travel,premium | 120 | Amazon.nl | n
+Anker 735 Charger Nano II 65W | Anker | tech-gadgets | tech,charger,laptop,phone,travel | 45 | Amazon.nl | n
+Belkin BoostCharge Pro 3-in-1 Wireless Charging Pad with MagSafe | Belkin | tech-gadgets | tech,apple,iphone,wireless charging,desk | 149 | Coolblue | n
+Belkin BoostCharge Pro 2-in-1 Qi2 Wireless Charging Dock | Belkin | tech-gadgets | tech,apple,iphone,wireless charging,bedside | 99 | Coolblue | n
+Apple MagSafe Charger 1 m | Apple | tech-gadgets | tech,apple,iphone,wireless charging | 49 | Coolblue | n
+Apple iPhone 16 Silicone Case with MagSafe | Apple | tech-gadgets | tech,apple,iphone,phone case | 59 | Coolblue | n
+Apple AirTag | Apple | tech-gadgets | tech,apple,tracker,keys,travel,practical | 35 | Coolblue | n
+Apple AirTag FineWoven Key Ring | Apple | accessories | tech,apple,tracker,keys | 39 | Coolblue | n
+Samsung Galaxy SmartTag2 | Samsung | tech-gadgets | tech,samsung,android,tracker,keys,practical | 30 | Coolblue | n
+Chipolo ONE Spot 4-pack | Chipolo | tech-gadgets | tech,apple,tracker,keys,travel | 89 | Coolblue | n
+PopSockets PopGrip MagSafe | PopSockets | tech-gadgets | tech,phone,small,student,colorful | 30 | bol.com | n
+Peak Design Mobile Everyday Fabric Case | Peak Design | tech-gadgets | tech,phone case,photography,bike,design | 50 | Amazon.nl | n
+Peak Design Mobile Out Front Bike Mount | Peak Design | sports-fitness | cycling,phone,bike,tech,commute | 60 | Amazon.nl | n
+Quad Lock Bike Kit for iPhone | Quad Lock | sports-fitness | cycling,phone,bike,tech,commute | 70 | bol.com | n
+SP Connect Bike Bundle II | SP Connect | sports-fitness | cycling,phone,bike,tech | 60 | bol.com | n
+Joby GripTight ONE GorillaPod Stand | Joby | tech-gadgets | photography,phone,tripod,vlogging,content creator | 30 | Amazon.nl | n
+DJI Osmo Mobile 7P Smartphone Gimbal | DJI | tech-gadgets | photography,video,vlogging,content creator,travel | 149 | Coolblue | n
+DJI Mic Mini Wireless Microphone | DJI | tech-gadgets | vlogging,content creator,podcast,video,tech | 89 | Coolblue | n
+Rode Wireless GO II Microphone System | Rode | audio-music | vlogging,content creator,podcast,video,premium | 249 | Coolblue | n
+Elgato Key Light Air | Elgato | tech-gadgets | streaming,content creator,lighting,desk,gaming | 129 | Coolblue | n
+Elgato Stream Deck Mini | Elgato | tech-gadgets | streaming,content creator,gaming,desk | 79 | MediaMarkt | n
+Ring Light 26 cm with Phone Holder and Tripod | Generic | tech-gadgets | content creator,tiktok,makeup,vlogging,cheap,teen | 20 | bol.com | n
+Satechi USB-C Multiport Adapter V2 | Satechi | tech-gadgets | tech,laptop,macbook,desk,work | 80 | Amazon.nl | n
+UGREEN Revodok 7-in-1 USB-C Hub | UGREEN | tech-gadgets | tech,laptop,desk,work,practical | 35 | Amazon.nl | n
+UGREEN Nexode 100W 4-Port GaN Charger | UGREEN | tech-gadgets | tech,charger,laptop,travel,practical | 60 | Amazon.nl | n
+Nomad Base One Max MagSafe Charger | Nomad | tech-gadgets | tech,apple,iphone,apple watch,desk,premium | 150 | Amazon.nl | n
+Twelve South HiRise 3 Deluxe Charging Stand | Twelve South | tech-gadgets | tech,apple,wireless charging,desk,design | 149 | Amazon.nl | n
+Native Union Drop Wireless Charger | Native Union | tech-gadgets | tech,wireless charging,desk,design | 50 | Amazon.nl | n
+Moft Snap Phone Wallet Stand MagSafe | MOFT | accessories | tech,phone,wallet,minimalist,iphone | 30 | Amazon.nl | n
+Satechi Aluminum Headphone Stand | Satechi | tech-gadgets | desk,headphones,design,organizing | 45 | Amazon.nl | n
+# --- Wearables ---
+Apple Watch Series 10 GPS 42 mm | Apple | tech-gadgets | tech,apple,smartwatch,fitness,health,premium | 449 | Coolblue | n
+Apple Watch Sport Loop Band 46 mm | Apple | accessories | apple watch,strap,tech,colorful | 49 | Coolblue | n
+Samsung Galaxy Watch7 40 mm | Samsung | tech-gadgets | tech,samsung,android,smartwatch,fitness | 299 | Coolblue | n
+Samsung Galaxy Fit3 | Samsung | sports-fitness | fitness,activity tracker,android,health,running | 59 | Coolblue | n
+Google Pixel Watch 3 41 mm | Google | tech-gadgets | tech,android,smartwatch,fitness,google | 399 | Coolblue | n
+Fitbit Inspire 3 | Fitbit | sports-fitness | fitness,activity tracker,health,sleep,beginner | 89 | Coolblue | n
+Fitbit Ace LTE Kids Smartwatch | Fitbit | kids-toys | kids,smartwatch,games,tech,active | 229 | Coolblue | n
+Garmin Forerunner 265 | Garmin | sports-fitness | running,gps watch,marathon,training,premium | 399 | Coolblue | n
+Garmin Venu Sq 2 | Garmin | sports-fitness | fitness,smartwatch,health,running,gym | 229 | Coolblue | n
+Garmin Vivoactive 5 | Garmin | sports-fitness | fitness,smartwatch,health,yoga,swimming | 279 | Coolblue | n
+Garmin Instinct 2 Solar | Garmin | outdoor-travel | hiking,outdoor,gps watch,camping,rugged | 299 | Coolblue | n
+Garmin Fenix 8 47 mm AMOLED | Garmin | outdoor-travel | hiking,trail running,gps watch,outdoor,premium | 999 | Coolblue | n
+Garmin Bounce Kids Smartwatch | Garmin | kids-toys | kids,smartwatch,gps,safety,tech | 149 | Coolblue | n
+Garmin Edge Explore 2 | Garmin | sports-fitness | cycling,gps,touring,navigation | 279 | Coolblue | n
+Garmin Varia RTL515 Rear Radar and Light | Garmin | sports-fitness | cycling,safety,road bike,light | 199 | Coolblue | n
+Wahoo ELEMNT BOLT V2 Bike Computer | Wahoo | sports-fitness | cycling,gps,training,road bike | 279 | bol.com | n
+Polar Pacer Pro | Polar | sports-fitness | running,gps watch,training,marathon | 299 | bol.com | n
+Polar H10 Heart Rate Sensor | Polar | sports-fitness | running,cycling,gym,heart rate,training | 89 | bol.com | n
+Coros Pace 3 | COROS | sports-fitness | running,gps watch,marathon,triathlon,lightweight | 229 | Amazon.nl | n
+Suunto Race S | Suunto | sports-fitness | running,trail running,gps watch,outdoor | 299 | bol.com | n
+Withings ScanWatch 2 | Withings | tech-gadgets | health,smartwatch,classic,design,sleep | 349 | Coolblue | n
+Withings Body Smart Scale | Withings | wellness-selfcare | health,fitness,scale,smart home,weight | 99 | Coolblue | n
+Oura Ring 4 | Oura | wellness-selfcare | sleep,health,wearable,tech,premium | 349 | bol.com | n
+Xiaomi Smart Band 9 | Xiaomi | sports-fitness | fitness,activity tracker,cheap,student,health | 45 | MediaMarkt | n
+Amazfit Bip 5 | Amazfit | tech-gadgets | smartwatch,fitness,cheap,student | 89 | bol.com | n
+Amazfit Balance | Amazfit | tech-gadgets | smartwatch,fitness,health,sleep | 229 | bol.com | n
+Ray-Ban Meta Wayfarer Smart Glasses | Ray-Ban | tech-gadgets | tech,glasses,camera,music,premium,fashion | 329 | Coolblue | n
+# --- E-readers and tablets ---
+Kobo Clara Colour | Kobo | books | reading,e-reader,comics,books,colour | 159 | Coolblue | n
+Kobo Libra Colour | Kobo | books | reading,e-reader,notes,books,premium | 229 | Coolblue | n
+Kobo Sage | Kobo | books | reading,e-reader,notes,large screen | 299 | bol.com | n
+Amazon Kindle (2024) 16 GB | Amazon | books | reading,e-reader,books,lightweight,student | 109 | Amazon.nl | n
+Amazon Kindle Scribe 16 GB | Amazon | books | reading,e-reader,notes,writing,premium | 399 | Amazon.nl | n
+Kobo SleepCover for Clara | Kobo | accessories | reading,e-reader,case | 30 | bol.com | n
+reMarkable 2 Paper Tablet | reMarkable | tech-gadgets | writing,notes,productivity,student,design,premium | 399 | Coolblue | n
+Apple iPad (10th generation) 64 GB Wi-Fi | Apple | tech-gadgets | tech,apple,tablet,streaming,drawing,student | 399 | Coolblue | n
+Apple iPad mini (A17 Pro) 128 GB | Apple | tech-gadgets | tech,apple,tablet,reading,travel,premium | 599 | Coolblue | n
+Apple Pencil (USB-C) | Apple | creative-hobby | drawing,art,apple,ipad,notes,student | 89 | Coolblue | n
+Samsung Galaxy Tab A9+ 64 GB | Samsung | tech-gadgets | tech,tablet,android,streaming,kids,cheap | 199 | Coolblue | n
+Samsung Galaxy Tab S9 FE | Samsung | tech-gadgets | tech,tablet,android,drawing,student | 449 | Coolblue | n
+Amazon Fire HD 10 Kids Pro Tablet | Amazon | kids-toys | kids,tablet,games,reading,tech | 199 | Amazon.nl | n
+Lenovo Tab M11 | Lenovo | tech-gadgets | tech,tablet,android,streaming,student | 199 | Coolblue | n
+ESR Rebound Magnetic iPad Case | ESR | tech-gadgets | ipad,case,tablet,practical | 30 | Amazon.nl | n
+Paperlike Screen Protector for iPad | Paperlike | creative-hobby | drawing,ipad,notes,student,art | 40 | Amazon.nl | n
+# --- Laptop and desk ---
+Logitech MX Anywhere 3S Mouse | Logitech | tech-gadgets | tech,mouse,travel,laptop,work | 89 | Coolblue | n
+Logitech Pebble Mouse 2 M350s | Logitech | tech-gadgets | tech,mouse,student,laptop,cheap,colorful | 25 | Coolblue | n
+Logitech POP Keys Wireless Keyboard | Logitech | tech-gadgets | tech,keyboard,colorful,retro,student,desk | 79 | Coolblue | n
+Logitech Lift Vertical Ergonomic Mouse | Logitech | tech-gadgets | tech,mouse,ergonomic,work,desk,health | 69 | Coolblue | n
+Logitech Brio 500 Webcam | Logitech | tech-gadgets | tech,webcam,work from home,video calls | 119 | Coolblue | n
+Logitech C920 HD Pro Webcam | Logitech | tech-gadgets | tech,webcam,streaming,video calls | 69 | Coolblue | n
+Logitech Litra Glow Streaming Light | Logitech | tech-gadgets | streaming,content creator,video calls,lighting | 59 | Coolblue | n
+Keychron Q1 Max Mechanical Keyboard | Keychron | tech-gadgets | keyboard,mechanical keyboard,tech,premium,custom | 219 | Amazon.nl | n
+Keychron K3 Max Low Profile Keyboard | Keychron | tech-gadgets | keyboard,mechanical keyboard,tech,slim,travel | 99 | Amazon.nl | n
+Nuphy Air75 V2 Mechanical Keyboard | NuPhy | tech-gadgets | keyboard,mechanical keyboard,tech,design,mac | 129 | Amazon.nl | n
+Wooden Monitor Stand with Drawer | Etsy makers | home-decor | desk,organizing,work from home,wood,design | 60 | Etsy | n
+BenQ ScreenBar Halo Monitor Light | BenQ | tech-gadgets | desk,lighting,work from home,gaming,premium | 179 | Coolblue | n
+Rain Design mStand Laptop Stand | Rain Design | tech-gadgets | laptop,desk,ergonomic,macbook,design | 50 | Amazon.nl | n
+Nulaxy C1 Adjustable Laptop Stand | Nulaxy | tech-gadgets | laptop,desk,ergonomic,cheap,student | 25 | Amazon.nl | n
+Bellroy Desk Caddy | Bellroy | accessories | desk,organizing,work,design | 79 | Amazon.nl | n
+Orbitkey Desk Mat Medium | Orbitkey | accessories | desk,work,design,organizing,leather | 60 | Amazon.nl | n
+Samsung T7 Portable SSD 1 TB | Samsung | tech-gadgets | tech,storage,photography,video,practical | 99 | Coolblue | n
+SanDisk Extreme Portable SSD 1 TB | SanDisk | tech-gadgets | tech,storage,photography,travel,rugged | 99 | Coolblue | n
+SanDisk Ultra Dual Drive Luxe USB-C 128 GB | SanDisk | tech-gadgets | tech,storage,phone,student,cheap | 20 | bol.com | n
+Raspberry Pi 400 Personal Computer Kit | Raspberry Pi | tech-gadgets | tech,programming,kids,teen,learning,science | 99 | Amazon.nl | n
+Arduino Starter Kit | Arduino | creative-hobby | tech,programming,electronics,maker,diy,science | 99 | bol.com | n
+Elegoo UNO R3 Super Starter Kit | Elegoo | creative-hobby | tech,electronics,programming,maker,learning,cheap | 40 | Amazon.nl | n
+Flipper Zero | Flipper | tech-gadgets | tech,hacker,electronics,gadget,geek | 199 | Amazon.nl | n
+Bambu Lab A1 Mini 3D Printer | Bambu Lab | creative-hobby | 3d printing,maker,tech,diy,design | 199 | Amazon.nl | n
+Bambu Lab A1 3D Printer | Bambu Lab | creative-hobby | 3d printing,maker,tech,diy,premium | 349 | Amazon.nl | n
+Creality Ender-3 V3 SE 3D Printer | Creality | creative-hobby | 3d printing,maker,tech,diy,beginner | 199 | Amazon.nl | n
+eSun PLA+ Filament 1 kg | eSun | creative-hobby | 3d printing,maker,refill | 22 | Amazon.nl | n
+Xtool M1 Ultra Craft Laser Cutter | xTool | creative-hobby | maker,crafts,laser,diy,premium | 999 | Amazon.nl | n
+Cricut Joy Xtra Cutting Machine | Cricut | creative-hobby | crafts,cutting,stickers,diy,personalised | 229 | bol.com | n
+Cricut Explore 3 | Cricut | creative-hobby | crafts,cutting,diy,vinyl,premium | 329 | bol.com | n
+Brother P-touch Cube Plus Label Maker | Brother | tech-gadgets | organizing,label,home,practical | 69 | Coolblue | n
+Phomemo M110 Label Printer | Phomemo | tech-gadgets | organizing,label,stickers,small business,cheap | 45 | Amazon.nl | n
+HP Sprocket Portable Photo Printer | HP | tech-gadgets | photography,printer,memories,teen,scrapbook | 99 | Coolblue | n
+Canon Selphy CP1500 Photo Printer | Canon | tech-gadgets | photography,printer,memories,scrapbook | 129 | Coolblue | n
+Kodak Step Instant Print Camera | Kodak | tech-gadgets | photography,instant camera,teen,kids,memories | 69 | bol.com | n
+Polaroid Hi-Print 2x3 Pocket Photo Printer | Polaroid | tech-gadgets | photography,printer,memories,retro | 99 | bol.com | n
+# --- Smart home ---
+Philips Hue Iris Table Lamp | Philips Hue | home-decor | smart home,lighting,design,cosy | 109 | Coolblue | n
+Philips Hue Gradient Lightstrip 2 m | Philips Hue | tech-gadgets | smart home,lighting,gaming,room | 89 | Coolblue | n
+Philips Hue Tap Dial Switch | Philips Hue | tech-gadgets | smart home,lighting,practical | 49 | Coolblue | n
+Govee RGBIC LED Strip Lights 10 m | Govee | tech-gadgets | lighting,gaming,teen,room,cheap,smart home | 35 | Amazon.nl | n
+Govee Glide Hexa Light Panels | Govee | tech-gadgets | lighting,gaming,room,wall,smart home | 129 | Amazon.nl | n
+Nanoleaf Shapes Hexagons Smarter Kit 9 Panels | Nanoleaf | tech-gadgets | lighting,gaming,design,room,smart home | 199 | Coolblue | n
+Nanoleaf Lines Starter Kit 9 Lines | Nanoleaf | tech-gadgets | lighting,gaming,streaming,room | 199 | Coolblue | n
+Google Nest Hub (2nd gen) | Google | tech-gadgets | smart home,display,kitchen,photos,family | 99 | Coolblue | n
+Amazon Echo Dot (5th Gen) | Amazon | tech-gadgets | smart home,voice assistant,speaker,cheap | 55 | Amazon.nl | n
+Amazon Echo Show 8 (3rd Gen) | Amazon | tech-gadgets | smart home,display,video calls,kitchen | 149 | Amazon.nl | n
+Apple HomePod mini | Apple | audio-music | smart home,apple,speaker,music | 109 | Coolblue | n
+Apple TV 4K (Wi-Fi) 64 GB | Apple | tech-gadgets | tv,streaming,apple,movies,smart home | 169 | Coolblue | n
+Google TV Streamer | Google | tech-gadgets | tv,streaming,movies,smart home | 119 | Coolblue | n
+Amazon Fire TV Stick 4K (2nd Gen) | Amazon | tech-gadgets | tv,streaming,movies,cheap,student | 69 | Amazon.nl | n
+Chromecast with Google TV HD | Google | tech-gadgets | tv,streaming,movies,cheap | 39 | Coolblue | n
+Ring Battery Video Doorbell | Ring | tech-gadgets | smart home,security,doorbell,housewarming | 99 | Coolblue | n
+Eufy Security Video Doorbell C30 | Eufy | tech-gadgets | smart home,security,doorbell,housewarming | 79 | Coolblue | n
+TP-Link Tapo C200 Indoor Camera | TP-Link | tech-gadgets | smart home,security,pets,baby,cheap | 30 | Coolblue | n
+TP-Link Tapo P110 Smart Plug 2-pack | TP-Link | tech-gadgets | smart home,energy,practical,cheap | 25 | Coolblue | n
+Eve Energy Smart Plug (Matter) | Eve | tech-gadgets | smart home,apple,energy,practical | 40 | Coolblue | n
+Netatmo Smart Indoor Air Quality Monitor | Netatmo | tech-gadgets | smart home,health,air quality,weather | 99 | Coolblue | n
+Netatmo Smart Weather Station | Netatmo | tech-gadgets | weather,smart home,garden,science | 179 | Coolblue | n
+Tado Smart Thermostat X Starter Kit | tado | tech-gadgets | smart home,energy,heating,housewarming | 99 | Coolblue | n
+SwitchBot Bot | SwitchBot | tech-gadgets | smart home,gadget,diy,geek | 30 | Amazon.nl | n
+Aqara Hub M3 | Aqara | tech-gadgets | smart home,matter,geek,diy | 129 | Amazon.nl | n
+Roborock Q7 Max Robot Vacuum | Roborock | home-decor | robot vacuum,cleaning,practical,housewarming,pets | 299 | Coolblue | n
+iRobot Roomba Combo Essential | iRobot | home-decor | robot vacuum,cleaning,practical,housewarming | 249 | Coolblue | n
+Dyson V8 Absolute Cordless Vacuum | Dyson | home-decor | cleaning,vacuum,practical,pets,premium | 399 | Coolblue | n
+Meross Smart Wi-Fi Garage Door Opener | Meross | tech-gadgets | smart home,garage,diy,practical | 50 | Amazon.nl | n
+Nuki Smart Lock 4.0 | Nuki | tech-gadgets | smart home,security,door,housewarming,premium | 249 | Coolblue | n
+Kindle Kids (2024) | Amazon | kids-toys | kids,reading,e-reader,books | 129 | Amazon.nl | n
+Yoto Mini Player | Yoto | kids-toys | kids,stories,music,audio,bedtime | 79 | bol.com | n
+Yoto Player (3rd Gen) | Yoto | kids-toys | kids,stories,music,audio,bedtime,clock | 119 | bol.com | n
+# --- Cameras and drones ---
+Fujifilm Instax Mini 99 | Fujifilm | tech-gadgets | photography,instant camera,retro,premium | 199 | Coolblue | n
+Fujifilm Instax Mini Evo Hybrid Camera | Fujifilm | tech-gadgets | photography,instant camera,printer,retro | 199 | Coolblue | n
+Fujifilm Instax Wide 400 | Fujifilm | tech-gadgets | photography,instant camera,group photos,party | 149 | Coolblue | n
+Fujifilm Instax Mini Film 50 Shots | Fujifilm | tech-gadgets | photography,instant camera,film,refill | 45 | Coolblue | n
+Fujifilm Instax Link 3 Smartphone Printer | Fujifilm | tech-gadgets | photography,printer,memories,teen | 99 | Coolblue | n
+Polaroid Go Generation 2 | Polaroid | tech-gadgets | photography,instant camera,retro,small,travel | 89 | bol.com | n
+Polaroid Color i-Type Film Double Pack | Polaroid | tech-gadgets | photography,instant camera,film,refill | 35 | bol.com | n
+Kodak Ektar H35 Half Frame Film Camera | Kodak | tech-gadgets | photography,film camera,analog,retro | 55 | bol.com | n
+Kodak Ultra F9 35mm Film Camera | Kodak | tech-gadgets | photography,film camera,analog,retro | 45 | bol.com | n
+Kodak Gold 200 35mm Film 3-pack | Kodak | tech-gadgets | photography,film,analog,refill | 30 | bol.com | n
+Kodak Portra 400 35mm Film 5-pack | Kodak | tech-gadgets | photography,film,analog,premium | 75 | Amazon.nl | n
+Lomography Simple Use Film Camera Color Negative 400 | Lomography | tech-gadgets | photography,film camera,analog,party,wedding | 25 | bol.com | n
+Fujifilm X100VI | Fujifilm | tech-gadgets | photography,camera,premium,street photography | 1699 | Coolblue | n
+Fujifilm X-T30 II Body | Fujifilm | tech-gadgets | photography,camera,mirrorless,premium | 799 | Coolblue | n
+Sony ZV-1 II Vlog Camera | Sony | tech-gadgets | photography,vlogging,content creator,video | 799 | Coolblue | n
+Sony ZV-E10 II with 16-50 mm Lens | Sony | tech-gadgets | photography,vlogging,content creator,mirrorless | 1099 | Coolblue | n
+Canon EOS R50 with 18-45 mm Lens | Canon | tech-gadgets | photography,camera,mirrorless,beginner,vlogging | 799 | Coolblue | n
+Canon PowerShot V10 Vlog Camera | Canon | tech-gadgets | vlogging,content creator,video,small | 399 | Coolblue | n
+Ricoh GR IIIx | Ricoh | tech-gadgets | photography,camera,street photography,compact,premium | 1099 | Coolblue | n
+Sigma 18-50 mm F2.8 DC DN Lens | Sigma | tech-gadgets | photography,lens,mirrorless | 549 | Coolblue | n
+GoPro HERO13 Black | GoPro | tech-gadgets | action camera,surfing,skiing,cycling,video,travel | 449 | Coolblue | n
+GoPro HERO (2024) | GoPro | tech-gadgets | action camera,travel,video,small | 219 | Coolblue | n
+DJI Osmo Action 5 Pro | DJI | tech-gadgets | action camera,diving,cycling,skiing,video | 379 | Coolblue | n
+DJI Osmo Pocket 3 | DJI | tech-gadgets | vlogging,video,travel,content creator,premium | 549 | Coolblue | n
+Insta360 X4 | Insta360 | tech-gadgets | action camera,360,travel,video,skiing | 499 | Coolblue | n
+Insta360 GO 3S 64 GB | Insta360 | tech-gadgets | action camera,small,vlogging,pets,travel | 399 | Coolblue | n
+DJI Mini 4 Pro Drone | DJI | tech-gadgets | drone,photography,video,travel,premium | 799 | Coolblue | n
+DJI Neo Drone | DJI | tech-gadgets | drone,selfie,vlogging,small,beginner | 199 | Coolblue | n
+Peak Design Everyday Sling 6L | Peak Design | accessories | photography,camera bag,travel,design | 99 | Amazon.nl | n
+Peak Design Slide Lite Camera Strap | Peak Design | accessories | photography,camera,strap | 60 | Amazon.nl | n
+Peak Design Travel Tripod Aluminum | Peak Design | tech-gadgets | photography,tripod,travel,premium | 399 | Amazon.nl | n
+Manfrotto PIXI Mini Tripod | Manfrotto | tech-gadgets | photography,tripod,vlogging,small | 30 | bol.com | n
+K&F Concept Lens Cleaning Kit | K&F Concept | tech-gadgets | photography,camera,cleaning,cheap | 15 | Amazon.nl | n
+Celestron NexStar 4SE Telescope | Celestron | tech-gadgets | space,astronomy,stars,science,premium | 599 | bol.com | n
+Celestron AstroMaster 70AZ Telescope | Celestron | tech-gadgets | space,astronomy,stars,science,beginner,kids | 149 | bol.com | n
+Bresser Junior Telescope 45/600 | Bresser | kids-toys | space,astronomy,kids,science,learning | 60 | bol.com | n
+Celestron UpClose G2 10x50 Binoculars | Celestron | outdoor-travel | binoculars,bird watching,nature,hiking,stars | 59 | bol.com | n
+Nikon Prostaff P3 8x42 Binoculars | Nikon | outdoor-travel | binoculars,bird watching,nature,hiking | 199 | bol.com | n
+Bushnell NatureView 10x42 Binoculars | Bushnell | outdoor-travel | binoculars,bird watching,nature,hiking | 149 | Amazon.nl | n
+Bird Buddy Smart Bird Feeder | Bird Buddy | garden-plants | bird watching,garden,nature,camera,tech,grandparent | 249 | bol.com | n
+Seek Thermal Compact Thermal Camera for iPhone | Seek Thermal | tech-gadgets | tech,diy,gadget,home,geek | 249 | Amazon.nl | n
+Andersson Digital Microscope with LCD Screen | Andersson | tech-gadgets | science,microscope,kids,learning,nature | 70 | bol.com | n

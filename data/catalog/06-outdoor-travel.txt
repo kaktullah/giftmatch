@@ -1,0 +1,156 @@
+# Outdoor, hiking, camping and travel.
+# --- Hiking ---
+Quechua MH100 Hiking Backpack 20 L | Decathlon | outdoor-travel | hiking,backpack,cheap,day trip | 15 | Decathlon | n
+Forclaz MT500 Air Trekking Backpack 50 L | Decathlon | outdoor-travel | hiking,trekking,backpack,multi-day | 130 | Decathlon | n
+Osprey Talon 22 Backpack | Osprey | outdoor-travel | hiking,backpack,day trip | 130 | bol.com | n
+Osprey Atmos AG 65 Backpack | Osprey | outdoor-travel | hiking,trekking,backpack,multi-day,premium | 300 | bol.com | n
+Deuter Futura 23 Backpack | Deuter | outdoor-travel | hiking,backpack,day trip | 110 | bol.com | n
+Fjällräven Abisko Friluft 35 | Fjällräven | outdoor-travel | hiking,backpack | 180 | Zalando | n
+Fjällräven Keb Trousers | Fjällräven | outdoor-travel | hiking,trousers,premium | 250 | Zalando | y
+Quechua MH500 Waterproof Hiking Boots | Decathlon | outdoor-travel | hiking,boots,waterproof | 80 | Decathlon | y
+Salomon X Ultra 4 Mid GTX | Salomon | outdoor-travel | hiking,boots,waterproof,gore-tex | 170 | Zalando | y
+Merrell Moab 3 Mid GTX | Merrell | outdoor-travel | hiking,boots,waterproof,comfort | 150 | Zalando | y
+Meindl Bhutan MFS Hiking Boots | Meindl | outdoor-travel | hiking,trekking,boots,leather,premium | 290 | bol.com | y
+Darn Tough Hiker Micro Crew Socks | Darn Tough | outdoor-travel | hiking,socks,merino | 28 | Amazon.nl | n
+Smartwool Hike Light Cushion Socks | Smartwool | outdoor-travel | hiking,socks,merino | 25 | Zalando | n
+Icebreaker Merino 200 Oasis Long Sleeve | Icebreaker | outdoor-travel | hiking,merino,base layer,skiing | 100 | Zalando | y
+Patagonia Nano Puff Jacket | Patagonia | outdoor-travel | hiking,jacket,insulated,travel | 230 | Zalando | y
+Patagonia Torrentshell 3L Rain Jacket | Patagonia | outdoor-travel | hiking,rain jacket,waterproof | 180 | Zalando | y
+Arc'teryx Atom Hoody | Arc'teryx | outdoor-travel | hiking,jacket,insulated,premium,gorpcore | 280 | Zalando | y
+The North Face Nuptse 1996 Retro Jacket | The North Face | accessories | puffer jacket,winter,streetwear,trendy | 330 | Zalando | y
+The North Face Denali Fleece Jacket | The North Face | outdoor-travel | fleece,jacket,hiking,retro | 180 | Zalando | y
+Columbia Steens Mountain Fleece | Columbia | outdoor-travel | fleece,hiking,cheap | 50 | Zalando | y
+Quechua MH520 Fleece | Decathlon | outdoor-travel | fleece,hiking,cheap | 30 | Decathlon | y
+Black Diamond Trail Trekking Poles | Black Diamond | outdoor-travel | hiking,trekking poles | 100 | bol.com | n
+Black Diamond Spot 400-R Rechargeable Headlamp | Black Diamond | outdoor-travel | camping,hiking,headlamp,rechargeable | 60 | bol.com | n
+Petzl Actik Core Headlamp | Petzl | outdoor-travel | camping,hiking,running,headlamp | 60 | bol.com | n
+Petzl Tikkid Kids Headlamp | Petzl | kids-toys | kids,camping,headlamp,adventure | 25 | bol.com | n
+Garmin inReach Mini 2 | Garmin | outdoor-travel | hiking,satellite,safety,adventure,premium | 399 | Coolblue | n
+Garmin eTrex 22x Handheld GPS | Garmin | outdoor-travel | hiking,gps,navigation,geocaching | 199 | Coolblue | n
+Suunto MC-2 Compass | Suunto | outdoor-travel | hiking,navigation,compass,orienteering | 70 | bol.com | n
+Sawyer Squeeze Water Filter | Sawyer | outdoor-travel | hiking,camping,water filter,survival | 40 | bol.com | n
+LifeStraw Personal Water Filter | LifeStraw | outdoor-travel | hiking,camping,water filter,survival,cheap | 20 | bol.com | n
+Platypus SoftBottle 1 L | Platypus | outdoor-travel | hiking,water bottle,lightweight | 15 | bol.com | n
+CamelBak Crux Reservoir 2 L | CamelBak | outdoor-travel | hiking,cycling,hydration | 40 | bol.com | n
+Nalgene Wide Mouth Bottle 1 L | Nalgene | outdoor-travel | hiking,camping,water bottle,classic | 20 | bol.com | n
+Hydro Flask 21 oz Standard Mouth | Hydro Flask | outdoor-travel | water bottle,hiking,commute | 40 | bol.com | n
+Klean Kanteen TKWide 32 oz | Klean Kanteen | outdoor-travel | water bottle,eco,insulated | 45 | Amazon.nl | n
+Chilly's Series 2 Bottle 500 ml | Chilly's | accessories | water bottle,design,commute,eco | 35 | bol.com | n
+24Bottles Clima Bottle 500 ml | 24Bottles | accessories | water bottle,design,eco,italian | 35 | Zalando | n
+Thermos Stainless King Food Jar | Thermos | outdoor-travel | hiking,lunch,food jar,practical | 35 | bol.com | n
+Stanley Classic Legendary Bottle 1 L | Stanley | outdoor-travel | thermos,coffee,camping,classic | 45 | bol.com | n
+Stanley Adventure Camp Cook Set | Stanley | outdoor-travel | camping,cooking,pot,outdoor | 30 | bol.com | n
+Stanley Classic Pour Over Set | Stanley | outdoor-travel | camping,coffee,pour over | 40 | bol.com | n
+ANWB Walking Routes Netherlands Book | ANWB | books | hiking,dutch,walking,guide | 20 | bol.com | n
+National Parks of Europe Map Poster | Generic | home-decor | hiking,travel,poster,map | 25 | Etsy | n
+Scratch-off National Parks Poster | Generic | home-decor | hiking,travel,scratch map,adventure | 30 | Etsy | n
+# --- Camping ---
+Quechua Arpenaz 4.1 Family Tent | Decathlon | outdoor-travel | camping,tent,family | 120 | Decathlon | n
+Forclaz MT900 Ultralight Tent 1 Person | Decathlon | outdoor-travel | camping,tent,ultralight,trekking | 250 | Decathlon | n
+MSR Hubba Hubba 2 Tent | MSR | outdoor-travel | camping,tent,backpacking,premium | 550 | bol.com | n
+Vango Odyssey Air 500 Tent | Vango | outdoor-travel | camping,tent,family | 450 | bol.com | n
+Sea to Summit Ether Light XT Sleeping Mat | Sea to Summit | outdoor-travel | camping,sleeping mat,backpacking | 180 | bol.com | n
+Therm-a-Rest Z Lite Sol Mat | Therm-a-Rest | outdoor-travel | camping,sleeping mat,classic | 60 | bol.com | n
+Forclaz MT500 Sleeping Bag 10°C | Decathlon | outdoor-travel | camping,sleeping bag,cheap | 50 | Decathlon | n
+Rab Ascent 700 Down Sleeping Bag | Rab | outdoor-travel | camping,sleeping bag,winter,premium | 300 | bol.com | n
+Sea to Summit Silk Sleeping Bag Liner | Sea to Summit | outdoor-travel | travel,camping,hostel,sleeping bag | 70 | bol.com | n
+Nemo Fillo Elite Pillow | Nemo | outdoor-travel | camping,pillow,ultralight | 50 | bol.com | n
+Helinox Chair Zero | Helinox | outdoor-travel | camping,chair,ultralight,festival | 150 | bol.com | n
+Helinox Table One | Helinox | outdoor-travel | camping,table,portable | 120 | bol.com | n
+Quechua Folding Camping Chair MH500 | Decathlon | outdoor-travel | camping,chair,festival,cheap | 25 | Decathlon | n
+Lafuma Mobilier RSX Clip Recliner | Lafuma | garden-plants | garden,chair,relax,camping | 130 | bol.com | n
+ENO DoubleNest Hammock | ENO | outdoor-travel | camping,hammock,festival,relax | 70 | bol.com | n
+Ticket to the Moon Compact Hammock | Ticket to the Moon | outdoor-travel | camping,hammock,travel,lightweight | 60 | bol.com | n
+Kammok Roo Single Hammock | Kammok | outdoor-travel | camping,hammock,relax | 80 | Amazon.nl | n
+Jetboil Flash Cooking System | Jetboil | outdoor-travel | camping,stove,coffee,backpacking | 130 | bol.com | n
+MSR PocketRocket 2 Stove | MSR | outdoor-travel | camping,stove,backpacking,ultralight | 60 | bol.com | n
+Trangia 25-1 UL Storm Cooker | Trangia | outdoor-travel | camping,stove,classic,swedish | 100 | bol.com | n
+BioLite CampStove 2+ | BioLite | outdoor-travel | camping,stove,charger,gadget | 170 | Amazon.nl | n
+Solo Stove Ranger Fire Pit | Solo Stove | garden-plants | fire pit,garden,camping,smokeless,cosy | 299 | bol.com | n
+Solo Stove Mesa Tabletop Fire Pit | Solo Stove | garden-plants | fire pit,table,cosy,balcony | 99 | bol.com | n
+Esschert Design Fire Bowl | Esschert Design | garden-plants | fire pit,garden,cosy | 70 | bol.com | n
+Light My Fire Swedish FireSteel 2.0 | Light My Fire | outdoor-travel | camping,fire starter,bushcraft,survival | 18 | bol.com | n
+Light My Fire Spork 4-pack | Light My Fire | outdoor-travel | camping,spork,picnic,cheap | 12 | bol.com | n
+Opinel No. 8 Folding Knife | Opinel | outdoor-travel | camping,knife,classic,french | 18 | bol.com | n
+Personalised Engraved Opinel Knife | Etsy makers | outdoor-travel | camping,knife,personalised,engraved | 30 | Etsy | n
+Morakniv Companion Bushcraft Knife | Morakniv | outdoor-travel | camping,bushcraft,knife,swedish | 20 | bol.com | n
+Leatherman Skeletool | Leatherman | outdoor-travel | multitool,edc,diy,camping | 80 | bol.com | n
+Leatherman Free P4 | Leatherman | outdoor-travel | multitool,edc,diy,premium | 150 | bol.com | n
+Leatherman Signal Multitool | Leatherman | outdoor-travel | multitool,camping,survival | 130 | bol.com | n
+Victorinox Swiss Army Knife Classic SD | Victorinox | accessories | edc,small,keychain,swiss | 20 | bol.com | n
+Victorinox Climber Swiss Army Knife | Victorinox | outdoor-travel | camping,knife,swiss,classic | 40 | bol.com | n
+Gerber Dime Mini Multitool | Gerber | accessories | edc,multitool,keychain,small | 30 | bol.com | n
+Nitecore NU25 Headlamp | Nitecore | outdoor-travel | camping,headlamp,ultralight | 40 | Amazon.nl | n
+Goal Zero Lighthouse Micro Flash Lantern | Goal Zero | outdoor-travel | camping,lantern,small | 40 | bol.com | n
+BioLite AlpenGlow 500 Lantern | BioLite | outdoor-travel | camping,lantern,cosy,festival | 80 | Amazon.nl | n
+LuminAID PackLite Solar Lantern | LuminAID | outdoor-travel | camping,lantern,solar,eco | 30 | Amazon.nl | n
+Anker 757 PowerHouse Portable Power Station | Anker | outdoor-travel | camping,power station,van life,festival | 699 | Amazon.nl | n
+Jackery Explorer 300 Plus | Jackery | outdoor-travel | camping,power station,van life | 299 | Coolblue | n
+Goal Zero Nomad 10 Solar Panel | Goal Zero | outdoor-travel | camping,solar,charger,hiking | 80 | bol.com | n
+Yeti Rambler 10 oz Lowball | Yeti | outdoor-travel | camping,tumbler,coffee,premium | 30 | Amazon.nl | n
+Yeti Hopper Flip 12 Soft Cooler | Yeti | outdoor-travel | camping,cooler,picnic,beach,premium | 280 | Amazon.nl | n
+Campingaz Icetime Plus Cool Box 26 L | Campingaz | outdoor-travel | camping,cooler,picnic,beach | 45 | bol.com | n
+Sunnylife Picnic Cooler Bag | Sunnylife | outdoor-travel | picnic,beach,summer,cooler | 50 | bol.com | n
+Picnic Backpack for 4 Persons | Generic | outdoor-travel | picnic,couple,park,summer | 50 | bol.com | n
+Picnic Basket Wicker for 2 | Generic | outdoor-travel | picnic,couple,romantic,park | 60 | bol.com | n
+Rumpl Original Puffy Blanket | Rumpl | outdoor-travel | camping,blanket,festival,cosy | 120 | Amazon.nl | n
+Waterproof Picnic Blanket XL | Generic | outdoor-travel | picnic,beach,festival,park,cheap | 25 | bol.com | n
+Hand Warmers Zippo Rechargeable 6-Hour | Zippo | outdoor-travel | winter,camping,hand warmer,gadget | 40 | bol.com | n
+Ocoopa Rechargeable Hand Warmers 2-pack | Ocoopa | outdoor-travel | winter,hand warmer,gadget,cold | 35 | Amazon.nl | n
+Zippo Classic Brushed Chrome Lighter | Zippo | accessories | lighter,classic,engraved,camping | 30 | bol.com | n
+Survival Kit 14-in-1 Gift | Generic | outdoor-travel | survival,camping,gadget,cheap | 25 | bol.com | n
+Bushcraft 101 by Dave Canterbury | Adams Media | books | bushcraft,survival,camping,book | 18 | bol.com | n
+SAS Survival Handbook by John Wiseman | William Morrow | books | survival,camping,book,classic | 20 | bol.com | n
+# --- Travel ---
+Samsonite Neopulse Spinner 55 cm | Samsonite | outdoor-travel | travel,suitcase,cabin,luggage | 199 | bol.com | n
+Samsonite S'Cure Spinner 69 cm | Samsonite | outdoor-travel | travel,suitcase,luggage | 170 | bol.com | n
+American Tourister Soundbox Spinner 55 cm | American Tourister | outdoor-travel | travel,suitcase,cabin,colorful | 110 | bol.com | n
+Rimowa Essential Cabin | Rimowa | outdoor-travel | travel,suitcase,cabin,luxury | 850 | Zalando | n
+Away The Carry-On | Away | outdoor-travel | travel,suitcase,cabin,design | 295 | Amazon.nl | n
+Osprey Farpoint 40 Travel Backpack | Osprey | outdoor-travel | travel,backpack,carry-on,backpacking | 180 | bol.com | n
+Peak Design Travel Backpack 30L | Peak Design | outdoor-travel | travel,backpack,photography,premium | 270 | Amazon.nl | n
+Cabin Zero Classic 36L Backpack | CabinZero | outdoor-travel | travel,backpack,carry-on,cheap,student | 75 | bol.com | n
+Eastpak Transit'R 4 Suitcase | Eastpak | outdoor-travel | travel,suitcase,student | 140 | Zalando | n
+Patagonia Black Hole Duffel 55 L | Patagonia | outdoor-travel | travel,duffel,weekend,rugged | 170 | Zalando | n
+Herschel Novel Duffle Bag | Herschel | outdoor-travel | travel,duffel,weekend,gym | 90 | Zalando | n
+Bellroy Lite Duffel 30L | Bellroy | outdoor-travel | travel,duffel,weekend | 130 | Amazon.nl | n
+Rains Weekend Bag | Rains | outdoor-travel | travel,weekend,waterproof,danish | 100 | Zalando | n
+Eagle Creek Pack-It Cube Set | Eagle Creek | outdoor-travel | travel,packing cubes,organizing | 40 | Amazon.nl | n
+Packing Cubes 6-piece Set | Generic | outdoor-travel | travel,packing cubes,organizing,cheap | 20 | bol.com | n
+Bellroy Tech Kit | Bellroy | outdoor-travel | travel,cables,organizing,tech | 60 | Amazon.nl | n
+Bellroy Toiletry Kit | Bellroy | outdoor-travel | travel,toiletry bag,grooming | 70 | Amazon.nl | n
+Aesop Arrival Travel Kit | Aesop | grooming-beauty | travel,skincare,luxury,unisex | 85 | Douglas | n
+Cabeau Evolution S3 Travel Pillow | Cabeau | outdoor-travel | travel,neck pillow,flight,sleep | 40 | Amazon.nl | n
+Trtl Travel Pillow | Trtl | outdoor-travel | travel,neck pillow,flight,sleep | 50 | Amazon.nl | n
+Twelve South AirFly Pro | Twelve South | tech-gadgets | travel,flight,headphones,airpods,gadget | 55 | Coolblue | n
+Skross World Adapter MUV USB | Skross | outdoor-travel | travel,adapter,practical | 30 | bol.com | n
+Epicka Universal Travel Adapter | Epicka | outdoor-travel | travel,adapter,usb-c,practical | 25 | Amazon.nl | n
+Bellroy Travel Folio Passport Holder | Bellroy | accessories | travel,passport,wallet | 70 | Amazon.nl | n
+Leather Passport Cover Personalised | Etsy makers | accessories | travel,passport,personalised,leather | 25 | Etsy | n
+Luggage Tag Leather Personalised | Etsy makers | outdoor-travel | travel,luggage tag,personalised | 15 | Etsy | n
+Travel Journal Leuchtturm1917 | Leuchtturm1917 | books | travel,journal,writing | 25 | bol.com | n
+Moleskine Passions Travel Journal | Moleskine | books | travel,journal,writing,planning | 25 | bol.com | n
+Scratch Map Deluxe World Edition | Luckies | home-decor | travel,scratch map,wall,adventure | 30 | bol.com | n
+Push Pin Travel Map Cork World | Generic | home-decor | travel,map,wall,memories | 50 | Etsy | n
+Lonely Planet Best in Travel 2026 | Lonely Planet | books | travel,book,inspiration | 25 | bol.com | n
+Lonely Planet Japan Travel Guide | Lonely Planet | books | travel,japan,guide | 30 | bol.com | n
+Lonely Planet Italy Travel Guide | Lonely Planet | books | travel,italy,guide | 30 | bol.com | n
+Lonely Planet Iceland Travel Guide | Lonely Planet | books | travel,iceland,guide,nature | 28 | bol.com | n
+Lonely Planet Turkey Travel Guide | Lonely Planet | books | travel,turkey,guide | 28 | bol.com | n
+Lonely Planet Epic Hikes of the World | Lonely Planet | books | hiking,travel,book,adventure | 30 | bol.com | n
+Atlas Obscura 2nd Edition | Workman | books | travel,curiosities,explore,coffee table book | 40 | bol.com | n
+Kids Travel Activity Kit | Generic | kids-toys | kids,travel,flight,activity book | 20 | bol.com | n
+Microfiber Travel Towel Quick Dry | Decathlon | outdoor-travel | travel,towel,beach,gym,cheap | 15 | Decathlon | n
+Dock & Bay Quick Dry Beach Towel | Dock & Bay | outdoor-travel | beach,towel,travel,colorful,summer | 35 | Amazon.nl | n
+Turkish Hammam Beach Towel Peshtemal | Etsy makers | outdoor-travel | beach,towel,turkish,summer,cotton | 25 | Etsy | n
+Ray-Ban Aviator Classic Sunglasses | Ray-Ban | accessories | sunglasses,classic,summer,premium | 170 | Zalando | n
+Ray-Ban Clubmaster Classic | Ray-Ban | accessories | sunglasses,classic,retro,summer | 170 | Zalando | n
+Oakley Holbrook Sunglasses | Oakley | accessories | sunglasses,sports,summer | 150 | Zalando | n
+Komono Clement Sunglasses | Komono | accessories | sunglasses,belgian,design,cheap | 60 | Zalando | n
+Polaroid Polarized Sunglasses | Polaroid | accessories | sunglasses,polarized,cheap | 40 | Zalando | n
+Sunscreen La Roche-Posay Anthelios SPF50+ | La Roche-Posay | grooming-beauty | sunscreen,summer,beach,skincare | 20 | Douglas | n
+Beach Umbrella with Tilt 180 cm | Generic | outdoor-travel | beach,summer,umbrella | 30 | bol.com | n
+Pop-up Beach Tent UV Protection | Decathlon | outdoor-travel | beach,summer,family,kids | 30 | Decathlon | n
+Beach Bat and Ball Set Wooden | Generic | outdoor-travel | beach,summer,game,cheap | 15 | bol.com | n
+Inflatable Lounger Air Sofa | Generic | outdoor-travel | festival,beach,camping,fun,cheap | 25 | bol.com | n
+Festival Survival Kit | Generic | outdoor-travel | festival,camping,party,cheap | 20 | bol.com | n

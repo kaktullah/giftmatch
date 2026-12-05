@@ -1,0 +1,196 @@
+# Grooming, beauty, skincare, fragrance, wellness and sleep.
+# --- Skincare ---
+CeraVe Moisturising Cream 454 g | CeraVe | grooming-beauty | skincare,moisturizer,sensitive skin,basic | 18 | Douglas | n
+CeraVe Hydrating Cleanser 473 ml | CeraVe | grooming-beauty | skincare,cleanser,basic | 16 | Douglas | n
+La Roche-Posay Cicaplast Baume B5+ | La Roche-Posay | grooming-beauty | skincare,repair,sensitive skin | 15 | Douglas | n
+La Roche-Posay Effaclar Duo+ | La Roche-Posay | grooming-beauty | skincare,acne,teen | 20 | Douglas | n
+The Ordinary Niacinamide 10% + Zinc 1% | The Ordinary | grooming-beauty | skincare,serum,acne,cheap,teen | 8 | Douglas | n
+The Ordinary Hyaluronic Acid 2% + B5 | The Ordinary | grooming-beauty | skincare,serum,hydration,cheap | 9 | Douglas | n
+The Ordinary Multi-Peptide + HA Serum | The Ordinary | grooming-beauty | skincare,serum,anti-aging | 25 | Douglas | n
+Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant | Paula's Choice | grooming-beauty | skincare,exfoliant,pores,acne | 36 | Douglas | n
+Drunk Elephant Protini Polypeptide Cream | Drunk Elephant | grooming-beauty | skincare,moisturizer,luxury | 68 | Douglas | n
+Glow Recipe Watermelon Glow Niacinamide Dew Drops | Glow Recipe | grooming-beauty | skincare,serum,glow,trendy,teen | 36 | Douglas | n
+Laneige Lip Sleeping Mask Berry | Laneige | grooming-beauty | skincare,lips,korean,trendy,teen | 24 | Douglas | n
+COSRX Advanced Snail 96 Mucin Power Essence | COSRX | grooming-beauty | skincare,korean,k-beauty,hydration | 25 | Douglas | n
+Beauty of Joseon Relief Sun SPF50+ | Beauty of Joseon | grooming-beauty | skincare,sunscreen,korean,k-beauty | 18 | Amazon.nl | n
+Anua Heartleaf 77% Soothing Toner | Anua | grooming-beauty | skincare,toner,korean,k-beauty | 25 | Amazon.nl | n
+Rhode Peptide Lip Treatment | Rhode | grooming-beauty | skincare,lips,trendy,teen | 20 | Douglas | n
+Clinique Dramatically Different Moisturizing Lotion+ | Clinique | grooming-beauty | skincare,moisturizer,classic | 32 | Douglas | n
+Estée Lauder Advanced Night Repair Serum 50 ml | Estée Lauder | grooming-beauty | skincare,serum,anti-aging,luxury | 115 | Douglas | n
+Lancôme Advanced Génifique Serum 50 ml | Lancôme | grooming-beauty | skincare,serum,anti-aging,luxury | 105 | Douglas | n
+Clarins Double Serum 50 ml | Clarins | grooming-beauty | skincare,serum,anti-aging,luxury | 110 | Douglas | n
+Kiehl's Midnight Recovery Concentrate | Kiehl's | grooming-beauty | skincare,face oil,night | 55 | Douglas | n
+Kiehl's Lip Balm #1 | Kiehl's | grooming-beauty | skincare,lips,classic,small | 15 | Douglas | n
+Origins GinZing Energy-Boosting Moisturizer | Origins | grooming-beauty | skincare,moisturizer,energizing | 35 | Douglas | n
+Weleda Skin Food Original Ultra-Rich Cream | Weleda | grooming-beauty | skincare,dry skin,classic,natural | 15 | Douglas | n
+Caudalie Beauty Elixir 100 ml | Caudalie | grooming-beauty | skincare,face mist,french | 40 | Douglas | n
+Embryolisse Lait-Crème Concentré | Embryolisse | grooming-beauty | skincare,moisturizer,french | 25 | Douglas | n
+Dr. Dennis Gross Alpha Beta Peel Pads | Dr. Dennis Gross | grooming-beauty | skincare,peel,exfoliant,premium | 90 | Douglas | n
+Sunday Riley Good Genes | Sunday Riley | grooming-beauty | skincare,exfoliant,luxury | 85 | Douglas | n
+Elemis Pro-Collagen Cleansing Balm | Elemis | grooming-beauty | skincare,cleanser,luxury | 50 | Douglas | n
+Clinique Skincare Advent Calendar | Clinique | grooming-beauty | skincare,advent calendar,christmas | 85 | Douglas | n
+Douglas Beauty Advent Calendar | Douglas | grooming-beauty | beauty,advent calendar,christmas,makeup | 60 | Douglas | n
+CurrentBody Skin LED Light Therapy Mask | CurrentBody | grooming-beauty | skincare,led,anti-aging,gadget,premium | 349 | Douglas | n
+Foreo UFO 3 Smart Mask Device | Foreo | grooming-beauty | skincare,gadget,mask | 199 | Douglas | n
+Foreo Luna Mini 3 | Foreo | grooming-beauty | skincare,cleansing,gadget | 99 | Douglas | n
+NuFace Mini+ Facial Toning Device | NuFace | grooming-beauty | skincare,gadget,microcurrent,premium | 249 | Douglas | n
+Jade Roller and Gua Sha Set | Generic | grooming-beauty | skincare,jade roller,gua sha,self care,cheap | 15 | bol.com | n
+Mount Lai Rose Quartz Gua Sha | Mount Lai | grooming-beauty | skincare,gua sha,self care | 35 | Douglas | n
+Sheet Mask Set 10-pack Korean | Generic | grooming-beauty | skincare,sheet mask,korean,self care,cheap | 15 | bol.com | n
+Patchology Eye Gels | Patchology | grooming-beauty | skincare,eye patches,self care | 15 | Douglas | n
+Pimple Patches Hero Mighty Patch | Hero Cosmetics | grooming-beauty | skincare,acne,teen | 13 | Amazon.nl | n
+# --- Makeup ---
+Charlotte Tilbury Pillow Talk Lipstick | Charlotte Tilbury | grooming-beauty | makeup,lipstick,luxury | 37 | Douglas | n
+Charlotte Tilbury Hollywood Flawless Filter | Charlotte Tilbury | grooming-beauty | makeup,glow,luxury,trendy | 49 | Douglas | n
+Fenty Beauty Gloss Bomb | Fenty Beauty | grooming-beauty | makeup,lip gloss,trendy | 23 | Douglas | n
+Rare Beauty Soft Pinch Liquid Blush | Rare Beauty | grooming-beauty | makeup,blush,trendy,teen | 25 | Douglas | n
+Benefit Cosmetics Gimme Brow+ | Benefit | grooming-beauty | makeup,brows | 28 | Douglas | n
+Benefit They're Real Mascara | Benefit | grooming-beauty | makeup,mascara | 30 | Douglas | n
+Maybelline Lash Sensational Sky High Mascara | Maybelline | grooming-beauty | makeup,mascara,cheap,teen | 14 | Douglas | n
+NARS Radiant Creamy Concealer | NARS | grooming-beauty | makeup,concealer | 35 | Douglas | n
+Huda Beauty Easy Bake Setting Powder | Huda Beauty | grooming-beauty | makeup,powder | 39 | Douglas | n
+Urban Decay Naked3 Eyeshadow Palette | Urban Decay | grooming-beauty | makeup,eyeshadow,palette | 55 | Douglas | n
+Too Faced Better Than Sex Mascara | Too Faced | grooming-beauty | makeup,mascara | 30 | Douglas | n
+MAC Ruby Woo Lipstick | MAC | grooming-beauty | makeup,lipstick,red,classic | 25 | Douglas | n
+Dior Addict Lip Glow | Dior | grooming-beauty | makeup,lip balm,luxury | 39 | Douglas | n
+YSL Rouge Pur Couture Lipstick | Yves Saint Laurent | grooming-beauty | makeup,lipstick,luxury | 42 | Douglas | n
+Real Techniques Everyday Essentials Brush Set | Real Techniques | grooming-beauty | makeup,brushes,cheap | 25 | Douglas | n
+Beautyblender Original | Beautyblender | grooming-beauty | makeup,sponge,small | 20 | Douglas | n
+Makeup Organizer Rotating | Generic | grooming-beauty | makeup,storage,organizing | 25 | bol.com | n
+LED Makeup Mirror Vanity | Generic | grooming-beauty | makeup,mirror,led,vanity | 35 | bol.com | n
+OPI Nail Lacquer Gift Set | OPI | grooming-beauty | nails,nail polish,gift set | 30 | Douglas | n
+Gel Nail Kit with UV Lamp | Generic | grooming-beauty | nails,gel,diy,manicure | 40 | bol.com | n
+Press-On Nails Glamnetic | Glamnetic | grooming-beauty | nails,press on,trendy | 18 | Amazon.nl | n
+Zwilling Classic Inox Manicure Set | Zwilling | grooming-beauty | nails,manicure,classic | 60 | bol.com | n
+# --- Hair ---
+Dyson Airstrait | Dyson | grooming-beauty | hair,straightener,luxury,gadget | 499 | Coolblue | n
+Dyson Corrale Straightener | Dyson | grooming-beauty | hair,straightener,premium | 399 | Coolblue | n
+GHD Platinum+ Styler | ghd | grooming-beauty | hair,straightener,premium | 279 | Douglas | n
+GHD Gold Styler | ghd | grooming-beauty | hair,straightener | 199 | Douglas | n
+Shark FlexStyle Air Styling & Drying System | Shark | grooming-beauty | hair,hair dryer,styler | 299 | Coolblue | n
+Shark SpeedStyle Hair Dryer | Shark | grooming-beauty | hair,hair dryer | 199 | Coolblue | n
+Babyliss Air Wand | BaByliss | grooming-beauty | hair,styler | 80 | Coolblue | n
+Philips Hair Dryer 3000 Series | Philips | grooming-beauty | hair,hair dryer,cheap | 30 | Coolblue | n
+Remington Proluxe Curling Wand | Remington | grooming-beauty | hair,curls | 50 | Coolblue | n
+Heatless Curling Rod Headband | Generic | grooming-beauty | hair,curls,heatless,teen,cheap | 12 | bol.com | n
+Tangle Teezer Original | Tangle Teezer | grooming-beauty | hair,brush,detangle,small | 15 | Douglas | n
+Mason Pearson Pocket Bristle Brush | Mason Pearson | grooming-beauty | hair,brush,luxury,classic | 120 | Douglas | n
+Olaplex No. 3 Hair Perfector | Olaplex | grooming-beauty | hair,repair,treatment | 30 | Douglas | n
+Olaplex Hair Repair Gift Set | Olaplex | grooming-beauty | hair,repair,gift set | 55 | Douglas | n
+Moroccanoil Treatment Original 100 ml | Moroccanoil | grooming-beauty | hair,oil,classic | 45 | Douglas | n
+K18 Leave-In Molecular Repair Hair Mask | K18 | grooming-beauty | hair,repair,premium | 75 | Douglas | n
+Briogeo Don't Despair Repair Mask | Briogeo | grooming-beauty | hair,mask,repair | 40 | Douglas | n
+Aveda Shampure Gift Set | Aveda | grooming-beauty | hair,shampoo,gift set | 50 | Douglas | n
+Kérastase Elixir Ultime Hair Oil | Kérastase | grooming-beauty | hair,oil,luxury | 55 | Douglas | n
+Silk Hair Wrap Bonnet | Generic | grooming-beauty | hair,silk,sleep,curls | 20 | bol.com | n
+# --- Men's grooming ---
+Braun Series 7 Shaver | Braun | grooming-beauty | shaving,shaver,men | 199 | Coolblue | n
+Braun Series 5 Shaver | Braun | grooming-beauty | shaving,shaver,men,cheap | 99 | Coolblue | n
+Philips Shaver Series 9000 Prestige | Philips | grooming-beauty | shaving,shaver,men,premium | 399 | Coolblue | n
+Philips OneBlade Original | Philips | grooming-beauty | shaving,trimmer,men,beard | 40 | Coolblue | n
+Philips Multigroom Series 7000 | Philips | grooming-beauty | trimmer,beard,men,grooming | 60 | Coolblue | n
+Philips Beard Trimmer Series 9000 Prestige | Philips | grooming-beauty | beard,trimmer,men,premium | 119 | Coolblue | n
+Braun Beard Trimmer 7 | Braun | grooming-beauty | beard,trimmer,men | 69 | Coolblue | n
+Wahl Magic Clip Cordless | Wahl | grooming-beauty | hair clipper,barber,men | 120 | bol.com | n
+Remington Hair Clipper HC5000 | Remington | grooming-beauty | hair clipper,men,home haircut | 50 | Coolblue | n
+Merkur 34C Safety Razor | Merkur | grooming-beauty | shaving,safety razor,classic,men | 45 | bol.com | n
+Edwin Jagger DE89 Safety Razor | Edwin Jagger | grooming-beauty | shaving,safety razor,classic,men | 40 | Amazon.nl | n
+Shaving Brush and Stand Set Badger | Generic | grooming-beauty | shaving,brush,classic,men | 30 | bol.com | n
+Proraso Shaving Gift Set Green | Proraso | grooming-beauty | shaving,italian,gift set,men | 25 | bol.com | n
+Taylor of Old Bond Street Shaving Cream Bowl | Taylor of Old Bond Street | grooming-beauty | shaving,british,classic,men | 20 | Amazon.nl | n
+Beard Grooming Kit with Oil, Balm and Comb | Beardbrand | grooming-beauty | beard,men,grooming,gift set | 35 | bol.com | n
+Reuzel Pink Heavy Hold Pomade | Reuzel | grooming-beauty | hair,pomade,men,dutch,barber | 20 | bol.com | n
+Layrite Original Pomade | Layrite | grooming-beauty | hair,pomade,men,barber | 22 | bol.com | n
+Hey Joe! Gift Set | Hey Joe | grooming-beauty | men,grooming,gift set,dutch | 30 | bol.com | n
+Bulldog Original Skincare Gift Set | Bulldog | grooming-beauty | men,skincare,gift set,cheap | 20 | bol.com | n
+Clinique For Men Maximum Hydrator 72H | Clinique | grooming-beauty | men,skincare,moisturizer | 40 | Douglas | n
+Lab Series Daily Rescue Energizing Face Lotion | Lab Series | grooming-beauty | men,skincare,energizing | 45 | Douglas | n
+Aesop Resurrection Aromatique Hand Wash | Aesop | grooming-beauty | hand wash,luxury,unisex,housewarming | 40 | Douglas | n
+Aesop Reverence Hand Balm | Aesop | grooming-beauty | hand cream,luxury,unisex | 35 | Douglas | n
+Aesop Geranium Leaf Body Cleanser | Aesop | grooming-beauty | body wash,luxury,unisex | 40 | Douglas | n
+L'Occitane Shea Butter Hand Cream Trio | L'Occitane | grooming-beauty | hand cream,gift set,classic,women | 25 | Douglas | n
+L'Occitane Almond Shower Oil | L'Occitane | grooming-beauty | body,shower oil,classic | 25 | Douglas | n
+Neutrogena Norwegian Formula Hand Cream | Neutrogena | grooming-beauty | hand cream,cheap,winter | 6 | Douglas | n
+Oral-B iO Series 9 Electric Toothbrush | Oral-B | grooming-beauty | toothbrush,dental,premium,tech | 249 | Coolblue | n
+Oral-B Pro 3 3500 Electric Toothbrush | Oral-B | grooming-beauty | toothbrush,dental,cheap | 50 | Coolblue | n
+Philips Sonicare DiamondClean 9000 | Philips | grooming-beauty | toothbrush,dental,premium | 199 | Coolblue | n
+Philips Sonicare Power Flosser 3000 | Philips | grooming-beauty | dental,flosser | 70 | Coolblue | n
+Waterpik Cordless Advanced Water Flosser | Waterpik | grooming-beauty | dental,flosser,travel | 70 | bol.com | n
+Philips Lumea IPL 8000 Series | Philips | grooming-beauty | hair removal,ipl,women,premium | 399 | Coolblue | n
+Braun Silk-épil 9 Epilator | Braun | grooming-beauty | hair removal,epilator,women | 120 | Coolblue | n
+# --- Fragrance ---
+Dior Sauvage Eau de Toilette 100 ml | Dior | grooming-beauty | perfume,fragrance,men,classic | 115 | Douglas | n
+Bleu de Chanel Eau de Parfum 100 ml | Chanel | grooming-beauty | perfume,fragrance,men,luxury | 155 | Douglas | n
+Chanel Coco Mademoiselle Eau de Parfum 50 ml | Chanel | grooming-beauty | perfume,fragrance,women,luxury | 135 | Douglas | n
+Chanel N°5 Eau de Parfum 50 ml | Chanel | grooming-beauty | perfume,fragrance,women,luxury,classic | 140 | Douglas | n
+Lancôme La Vie Est Belle Eau de Parfum 50 ml | Lancôme | grooming-beauty | perfume,fragrance,women,sweet | 95 | Douglas | n
+Paco Rabanne 1 Million Eau de Toilette 100 ml | Rabanne | grooming-beauty | perfume,fragrance,men | 90 | Douglas | n
+Jean Paul Gaultier Le Male Eau de Toilette 125 ml | Jean Paul Gaultier | grooming-beauty | perfume,fragrance,men,classic | 95 | Douglas | n
+Armani Acqua di Giò Eau de Parfum 75 ml | Giorgio Armani | grooming-beauty | perfume,fragrance,men,fresh | 100 | Douglas | n
+Armani My Way Eau de Parfum 50 ml | Giorgio Armani | grooming-beauty | perfume,fragrance,women | 95 | Douglas | n
+Viktor&Rolf Flowerbomb Eau de Parfum 50 ml | Viktor&Rolf | grooming-beauty | perfume,fragrance,women,dutch | 105 | Douglas | n
+Viktor&Rolf Spicebomb Eau de Toilette 90 ml | Viktor&Rolf | grooming-beauty | perfume,fragrance,men,dutch | 95 | Douglas | n
+Prada Paradoxe Eau de Parfum 50 ml | Prada | grooming-beauty | perfume,fragrance,women,luxury | 110 | Douglas | n
+Valentino Born in Roma Donna Eau de Parfum 50 ml | Valentino | grooming-beauty | perfume,fragrance,women,luxury | 115 | Douglas | n
+Carolina Herrera Good Girl Eau de Parfum 50 ml | Carolina Herrera | grooming-beauty | perfume,fragrance,women | 100 | Douglas | n
+Versace Eros Eau de Toilette 100 ml | Versace | grooming-beauty | perfume,fragrance,men | 85 | Douglas | n
+Tom Ford Oud Wood Eau de Parfum 50 ml | Tom Ford | grooming-beauty | perfume,fragrance,unisex,luxury,oud | 230 | Douglas | n
+Maison Margiela Replica Jazz Club 100 ml | Maison Margiela | grooming-beauty | perfume,fragrance,men,cosy | 135 | Douglas | n
+Maison Margiela Replica Lazy Sunday Morning 100 ml | Maison Margiela | grooming-beauty | perfume,fragrance,women,clean | 135 | Douglas | n
+Le Labo Santal 33 Eau de Parfum 50 ml | Le Labo | grooming-beauty | perfume,fragrance,unisex,luxury,niche | 220 | Douglas | n
+Byredo Gypsy Water Eau de Parfum 50 ml | Byredo | grooming-beauty | perfume,fragrance,unisex,luxury,niche | 175 | Douglas | n
+Jo Malone Wood Sage & Sea Salt Cologne 100 ml | Jo Malone London | grooming-beauty | perfume,fragrance,unisex,fresh | 150 | Douglas | n
+Jo Malone Cologne Collection Mini Set | Jo Malone London | grooming-beauty | perfume,fragrance,gift set,discovery | 75 | Douglas | n
+Glossier You Eau de Parfum 50 ml | Glossier | grooming-beauty | perfume,fragrance,trendy,skin scent | 75 | Douglas | n
+Ariana Grande Cloud Eau de Parfum 100 ml | Ariana Grande | grooming-beauty | perfume,fragrance,teen,sweet,cheap | 45 | Douglas | n
+Sol de Janeiro Cheirosa 62 Perfume Mist | Sol de Janeiro | grooming-beauty | perfume,body mist,trendy,teen | 38 | Douglas | n
+Douglas Perfume Discovery Set | Douglas | grooming-beauty | perfume,fragrance,discovery,gift set | 40 | Douglas | n
+# --- Body and bath ---
+Rituals The Ritual of Sakura Gift Set Medium | Rituals | wellness-selfcare | self care,bath,gift set,spa | 40 | Douglas | n
+Rituals The Ritual of Hammam Gift Set | Rituals | wellness-selfcare | self care,bath,gift set,hammam | 40 | Douglas | n
+Rituals The Ritual of Mehr Gift Set | Rituals | wellness-selfcare | self care,bath,gift set | 40 | Douglas | n
+Rituals Homme Gift Set | Rituals | grooming-beauty | men,self care,gift set | 40 | Douglas | n
+Rituals Advent Calendar | Rituals | wellness-selfcare | self care,advent calendar,christmas,women | 99 | Douglas | n
+Lush Bath Bomb Gift Set | Lush | wellness-selfcare | bath,bath bomb,self care,colorful | 30 | Amazon.nl | n
+Sol de Janeiro Brazilian Crush Body Fragrance Mist | Sol de Janeiro | grooming-beauty | body mist,trendy,teen,summer | 25 | Douglas | n
+Sol de Janeiro Jet Set Gift Set | Sol de Janeiro | grooming-beauty | body,gift set,trendy,travel | 35 | Douglas | n
+The Body Shop Shea Body Butter | The Body Shop | grooming-beauty | body,moisturizer,classic,cheap | 18 | Amazon.nl | n
+Kiehl's Creme de Corps Body Lotion | Kiehl's | grooming-beauty | body,moisturizer,classic | 40 | Douglas | n
+Nuxe Huile Prodigieuse 100 ml | Nuxe | grooming-beauty | body oil,french,glow,classic | 35 | Douglas | n
+Bath Tray Bamboo with Book Holder | Generic | wellness-selfcare | bath,self care,reading,wine | 30 | bol.com | n
+Bath Pillow Spa | Generic | wellness-selfcare | bath,self care,relax | 25 | bol.com | n
+Westlab Epsom Bath Salts | Westlab | wellness-selfcare | bath,salt,recovery,relax | 12 | Amazon.nl | n
+Shower Steamers Aromatherapy Set | Generic | wellness-selfcare | shower,aromatherapy,self care,cheap | 15 | bol.com | n
+Foot Spa Massager with Heat | Beurer | wellness-selfcare | foot spa,massage,relax | 50 | Coolblue | n
+Self Care Gift Box | Etsy makers | wellness-selfcare | self care,gift box,spa,relax | 40 | Etsy | n
+Spa Gift Box for Men | Etsy makers | wellness-selfcare | self care,gift box,men,spa | 40 | Etsy | n
+# --- Massage and wellness ---
+Beurer MG 151 Shiatsu Massage Cushion | Beurer | wellness-selfcare | massage,back,neck,relax | 50 | Coolblue | n
+Beurer MG 300 Shiatsu Neck Massager | Beurer | wellness-selfcare | massage,neck,relax | 60 | Coolblue | n
+Medisana Shiatsu Massage Seat Cover | Medisana | wellness-selfcare | massage,back,chair,relax | 90 | bol.com | n
+Breo iSee Eye Massager | Breo | wellness-selfcare | massage,eyes,headache,relax | 99 | Amazon.nl | n
+Therabody TheraFace Pro | Therabody | grooming-beauty | skincare,massage,gadget,premium | 399 | Douglas | n
+Therabody RecoveryAir Jetboots | Therabody | sports-fitness | recovery,compression,running,premium | 799 | Coolblue | n
+Electric Scalp Massager | Generic | wellness-selfcare | massage,scalp,relax,cheap | 20 | bol.com | n
+Heated Neck Wrap | Generic | wellness-selfcare | heat,neck,relax | 30 | bol.com | n
+Beurer EM 49 TENS Unit | Beurer | wellness-selfcare | pain relief,tens,back,period | 50 | Coolblue | n
+Livia Period Pain Relief Device | Livia | wellness-selfcare | period,pain relief,women,tens | 129 | Amazon.nl | n
+# --- Sleep and mindfulness ---
+Hatch Restore 3 Sunrise Alarm | Hatch | wellness-selfcare | sleep,sunrise alarm,routine,premium | 169 | Amazon.nl | n
+Philips SmartSleep Wake-up Light HF3650 | Philips | wellness-selfcare | sleep,wake-up light,morning | 180 | Coolblue | n
+Lumie Bodyclock Luxe 700FM | Lumie | wellness-selfcare | sleep,wake-up light,premium | 180 | bol.com | n
+Loftie Smart Alarm Clock | Loftie | wellness-selfcare | sleep,alarm clock,digital detox | 150 | Amazon.nl | n
+Kitchen Safe Timed Lock Box | Kitchen Safe | wellness-selfcare | digital detox,phone,focus,student | 50 | Amazon.nl | n
+LectroFan White Noise Machine | Adaptive Sound | wellness-selfcare | sleep,white noise,focus | 50 | Amazon.nl | n
+Slip Pure Silk Sleep Mask | Slip | wellness-selfcare | sleep,silk,eye mask,luxury | 50 | Douglas | n
+This Works Deep Sleep Pillow Spray | This Works | wellness-selfcare | sleep,pillow spray,lavender | 25 | Douglas | n
+Muse 2 Brain Sensing Headband | Muse | wellness-selfcare | meditation,tech,mindfulness,sleep | 249 | Amazon.nl | n
+Singing Bowl Tibetan Set | Generic | wellness-selfcare | meditation,singing bowl,relax | 30 | bol.com | n
+Daily Gratitude Journal | Generic | books | journal,gratitude,mindfulness,self care | 15 | bol.com | n
+The Mindfulness Coloring Book | Generic | books | coloring,mindfulness,relax,adult | 10 | bol.com | n
+Mindfulness Card Deck | Generic | wellness-selfcare | mindfulness,cards,self care | 15 | bol.com | n
+Affirmation Cards Deck | Etsy makers | wellness-selfcare | affirmations,cards,self care | 15 | Etsy | n
+Fidget Toy Set Adult | Generic | wellness-selfcare | fidget,stress,focus,adhd,cheap | 15 | bol.com | n
+Stress Ball Squishy Set | Generic | wellness-selfcare | stress,fidget,squishy,cheap | 10 | bol.com | n
+Infinity Cube Fidget Metal | Generic | wellness-selfcare | fidget,stress,desk,gadget | 15 | bol.com | n
+Massage Oil Gift Set Couples | Generic | wellness-selfcare | massage,couple,romantic,valentines | 30 | bol.com | n

@@ -1,0 +1,111 @@
+# Garden, plants, balcony, and gifts for pet owners.
+# --- Plants and indoor gardening ---
+Monstera Deliciosa House Plant | Generic | garden-plants | plants,house plant,green,housewarming | 30 | bol.com | n
+Calathea Orbifolia House Plant | Generic | garden-plants | plants,house plant,green | 25 | bol.com | n
+Pilea Peperomioides House Plant | Generic | garden-plants | plants,house plant,easy,small | 15 | bol.com | n
+Snake Plant Sansevieria | Generic | garden-plants | plants,house plant,easy,beginner | 20 | bol.com | n
+Olive Tree in Pot 100 cm | Generic | garden-plants | plants,olive tree,balcony,mediterranean | 60 | bol.com | n
+Orchid Phalaenopsis in Ceramic Pot | Generic | garden-plants | plants,orchid,flowers,mother | 25 | bol.com | n
+Succulent Set 6 Mini Plants | Generic | garden-plants | plants,succulents,small,cheap,student | 20 | bol.com | n
+Air Plants Tillandsia Set | Generic | garden-plants | plants,air plants,no soil,small | 20 | bol.com | n
+Kokedama Moss Ball Plant | Etsy makers | garden-plants | plants,kokedama,japanese,handmade | 30 | Etsy | n
+IKEA Self-Watering Plant Pot | IKEA | garden-plants | plants,pot,practical,cheap | 10 | IKEA | n
+Elho Brussels Round Self-Watering Pot | Elho | garden-plants | plants,pot,dutch,self-watering | 25 | bol.com | n
+Lechuza Cube Glossy Self-Watering Planter | Lechuza | garden-plants | plants,pot,self-watering,design | 40 | bol.com | n
+Ceramic Plant Pot Set Terrazzo | Generic | garden-plants | plants,pots,design,decor | 30 | bol.com | n
+Hanging Planter Macramé Set | Generic | garden-plants | plants,hanging,boho,decor | 20 | bol.com | n
+Plant Stand Wooden Mid-Century | Generic | garden-plants | plants,stand,mid-century,decor | 40 | bol.com | n
+Plant Moisture Meter | Generic | garden-plants | plants,moisture,gadget,cheap | 10 | bol.com | n
+Xiaomi Flower Care Plant Sensor | Xiaomi | garden-plants | plants,smart home,sensor,gadget | 25 | AliExpress | n
+Brass Watering Can Indoor | Haws | garden-plants | plants,watering can,classic,design | 50 | Amazon.nl | n
+Plant Mister Glass | Generic | garden-plants | plants,mister,decor,cheap | 15 | bol.com | n
+Grow Light LED Clip | Generic | garden-plants | plants,grow light,winter | 25 | bol.com | n
+Click & Grow Smart Garden 9 | Click & Grow | garden-plants | plants,herbs,indoor garden,tech,cooking | 199 | Coolblue | n
+Click & Grow Plant Pods Herbs 9-pack | Click & Grow | garden-plants | plants,herbs,refill | 30 | Coolblue | n
+Herb Growing Kit Windowsill | Generic | garden-plants | herbs,cooking,growing kit,kitchen | 20 | bol.com | n
+Mushroom Growing Kit Oyster | Generic | garden-plants | mushrooms,growing kit,science,cooking | 25 | bol.com | n
+Chili Pepper Growing Kit | Generic | garden-plants | chili,spicy,growing kit | 20 | bol.com | n
+Microgreens Growing Kit | Generic | garden-plants | microgreens,healthy,growing kit,kitchen | 25 | bol.com | n
+Venus Flytrap Growing Kit | Generic | garden-plants | carnivorous plants,kids,science | 15 | bol.com | n
+Avocado Tree Growing Kit | Generic | garden-plants | avocado,growing kit,fun | 15 | bol.com | n
+Tulip Bulbs Mix 50 Pieces | Generic | garden-plants | tulips,bulbs,dutch,flowers,spring | 15 | bol.com | n
+Amaryllis Bulb in Wax | Generic | garden-plants | amaryllis,christmas,flowers,no water | 15 | bol.com | n
+Flower Seed Gift Tin Wildflowers | Generic | garden-plants | seeds,wildflowers,bees,eco | 10 | bol.com | n
+Dried Flower Bouquet | Etsy makers | home-decor | dried flowers,bouquet,boho,decor | 35 | Etsy | n
+Preserved Rose in Glass Dome | Generic | home-decor | rose,valentines,romantic,beauty and the beast | 30 | bol.com | n
+RHS Encyclopedia of Gardening | DK | books | gardening,book,reference | 40 | bol.com | n
+# --- Garden tools and outdoor living ---
+Felco 2 Pruning Shears | Felco | garden-plants | gardening,pruning,swiss,premium | 60 | bol.com | n
+Fiskars Xact Spade | Fiskars | garden-plants | gardening,tools,spade | 50 | bol.com | n
+Fiskars Garden Tool Set 3 Pieces | Fiskars | garden-plants | gardening,tools,beginner | 30 | bol.com | n
+Gardening Gloves Leather | Generic | garden-plants | gardening,gloves | 15 | bol.com | n
+Kneeler Garden Bench | Generic | garden-plants | gardening,kneeler,grandparent,practical | 35 | bol.com | n
+Gardena Watering Can 10 L | Gardena | garden-plants | gardening,watering can | 20 | bol.com | n
+Gardena Smart Water Control | Gardena | garden-plants | gardening,smart home,irrigation | 99 | Coolblue | n
+Raised Garden Bed Wooden | Generic | garden-plants | gardening,raised bed,vegetables,balcony | 70 | bol.com | n
+Compost Bin Kitchen Caddy | Generic | garden-plants | compost,eco,kitchen | 25 | bol.com | n
+Worm Composter | Generic | garden-plants | compost,eco,worms,garden | 70 | bol.com | n
+Gardena Robotic Lawnmower SILENO minimo | Gardena | garden-plants | lawnmower,robot,garden,smart home,premium | 599 | Coolblue | n
+Bosch Cordless Grass Trimmer | Bosch | garden-plants | garden,trimmer,tools | 80 | bol.com | n
+Bosch EasyPrune Cordless Secateurs | Bosch | garden-plants | gardening,pruning,gadget | 80 | bol.com | n
+Kärcher K2 Pressure Washer | Kärcher | garden-plants | cleaning,pressure washer,patio,car | 120 | Coolblue | n
+Hammock with Stand | Generic | garden-plants | hammock,garden,relax,summer | 100 | bol.com | n
+Hanging Egg Chair | Generic | garden-plants | chair,hanging,garden,boho | 200 | bol.com | n
+Fatboy Headdemock Hammock | Fatboy | garden-plants | hammock,garden,design,dutch,premium | 699 | bol.com | n
+Balcony Table Folding Rail | Generic | garden-plants | balcony,table,small space | 40 | bol.com | n
+Solar Garden Lights 10-pack | Generic | garden-plants | solar,lights,garden,cheap | 25 | bol.com | n
+Fatboy Bolleke Lantern | Fatboy | garden-plants | lantern,garden,cosy,design | 70 | bol.com | n
+Patio Heater Tabletop | Generic | garden-plants | heater,patio,winter,outdoor | 100 | bol.com | n
+Garden Kneeling Mat and Tool Belt | Generic | garden-plants | gardening,mother,grandparent,practical | 25 | bol.com | n
+# --- Birds and wildlife ---
+Bird Feeder Window Clear | Generic | garden-plants | birds,bird watching,window,nature | 20 | bol.com | n
+Bird Feeding Station | Generic | garden-plants | birds,garden,nature,grandparent | 40 | bol.com | n
+Hedgehog House | Esschert Design | garden-plants | hedgehog,wildlife,garden,nature | 40 | bol.com | n
+Butterfly House | Esschert Design | garden-plants | butterflies,wildlife,garden,nature | 25 | bol.com | n
+Birds of Europe Field Guide (Collins) | Collins | books | birds,bird watching,nature,guide | 30 | bol.com | n
+# --- Pets: dogs ---
+Kong Classic Dog Toy Large | KONG | garden-plants | dog,pets,toy,chew | 15 | bol.com | n
+Kong Wobbler Treat Dispenser | KONG | garden-plants | dog,pets,treats,puzzle | 25 | bol.com | n
+Nina Ottosson Dog Puzzle | Outward Hound | garden-plants | dog,pets,puzzle,enrichment | 25 | bol.com | n
+LickiMat Classic Buddy | LickiMat | garden-plants | dog,cat,pets,enrichment,calm | 12 | bol.com | n
+Snuffle Mat for Dogs | Generic | garden-plants | dog,pets,enrichment,sniffing | 20 | bol.com | n
+Chuckit! Ball Launcher | Chuckit! | garden-plants | dog,pets,fetch,outdoor | 15 | bol.com | n
+Ruffwear Front Range Harness | Ruffwear | garden-plants | dog,pets,harness,hiking | 50 | bol.com | n
+Ruffwear Approach Dog Pack | Ruffwear | garden-plants | dog,pets,backpack,hiking | 90 | bol.com | n
+Flexi New Classic Retractable Lead | Flexi | garden-plants | dog,pets,lead,walking | 25 | bol.com | n
+Wild One Harness Walk Kit | Wild One | garden-plants | dog,pets,design,walking | 90 | Amazon.nl | n
+Orthopedic Dog Bed Large | Generic | garden-plants | dog,pets,bed,senior dog | 60 | bol.com | n
+Donut Calming Dog Bed | Generic | garden-plants | dog,cat,pets,bed,calm | 35 | bol.com | n
+Dog Raincoat | Generic | garden-plants | dog,pets,rain,walking | 25 | bol.com | n
+Hurtta Extreme Warmer Dog Jacket | Hurtta | garden-plants | dog,pets,winter,walking | 50 | bol.com | n
+Furbo 360° Dog Camera | Furbo | garden-plants | dog,pets,camera,treats,tech | 199 | Amazon.nl | n
+Tractive GPS Tracker for Dogs | Tractive | garden-plants | dog,pets,gps,tracker,tech | 50 | Coolblue | n
+Fi Series 3 Smart Collar | Fi | garden-plants | dog,pets,gps,collar,tech | 150 | Amazon.nl | n
+Dog Treat Pouch for Walks | Generic | garden-plants | dog,pets,training,treats | 15 | bol.com | n
+Personalised Dog Collar with Name | Etsy makers | garden-plants | dog,pets,personalised,collar | 25 | Etsy | n
+Personalised Dog Bowl Ceramic | Etsy makers | garden-plants | dog,pets,personalised,bowl | 30 | Etsy | n
+Dog Advent Calendar | Generic | garden-plants | dog,pets,christmas,advent calendar | 15 | bol.com | n
+Embark Dog DNA Test | Embark | garden-plants | dog,pets,dna,breed | 149 | Amazon.nl | n
+Paw Print Keepsake Kit | Generic | garden-plants | dog,cat,pets,keepsake,memorial | 20 | bol.com | n
+FURminator Deshedding Tool | FURminator | garden-plants | dog,pets,grooming,shedding | 35 | bol.com | n
+Dog Cooling Mat | Generic | garden-plants | dog,pets,summer,cooling | 25 | bol.com | n
+Dog Travel Water Bottle | Generic | garden-plants | dog,pets,travel,walking | 15 | bol.com | n
+# --- Pets: cats and small pets ---
+Cat Tree Tower 150 cm | Generic | garden-plants | cat,pets,scratching,climbing | 70 | bol.com | n
+Catit Senses 2.0 Food Tree | Catit | garden-plants | cat,pets,enrichment,feeder | 20 | bol.com | n
+Catit Pixi Fountain | Catit | garden-plants | cat,pets,water fountain | 40 | bol.com | n
+Petlibro Automatic Cat Feeder | Petlibro | garden-plants | cat,pets,feeder,tech | 80 | Amazon.nl | n
+Cat Window Perch Hammock | Generic | garden-plants | cat,pets,window,cosy | 25 | bol.com | n
+Cardboard Cat Scratcher House | Generic | garden-plants | cat,pets,scratcher,cheap | 25 | bol.com | n
+Interactive Cat Laser Toy | Generic | garden-plants | cat,pets,toy,laser | 20 | bol.com | n
+Yeowww! Catnip Banana Toy | Yeowww! | garden-plants | cat,pets,catnip,toy | 15 | Amazon.nl | n
+Cat Tunnel Collapsible | Generic | garden-plants | cat,pets,toy,play | 15 | bol.com | n
+Petkit Pura Max Self-Cleaning Litter Box | Petkit | garden-plants | cat,pets,litter box,tech,premium | 449 | Amazon.nl | n
+Cat Wall Shelves Set | Generic | garden-plants | cat,pets,climbing,shelves | 60 | bol.com | n
+Personalised Cat Portrait Pillow | Etsy makers | home-decor | cat,pets,personalised,pillow | 30 | Etsy | n
+Cat Lover Mug Funny | Etsy makers | kitchen | cat,funny,mug,cat lover | 15 | Etsy | n
+Rabbit Hay Feeder and Toys Set | Generic | garden-plants | rabbit,small pets,hay | 20 | bol.com | n
+Juwel Primo 60 LED Aquarium | Juwel | garden-plants | aquarium,fish,pets | 120 | bol.com | n
+Horse Grooming Kit | Generic | garden-plants | horses,riding,grooming | 30 | bol.com | n
+Fouganza Kids Riding Helmet | Decathlon | sports-fitness | horses,riding,kids,helmet | 50 | Decathlon | n
+Fouganza Riding Gloves | Decathlon | sports-fitness | horses,riding,gloves | 15 | Decathlon | n

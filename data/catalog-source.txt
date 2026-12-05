@@ -42,7 +42,7 @@ Coravin Pivot Wine Preservation System | Coravin | drinks-bar | wine,gadget,prem
 Cocktail Shaker Set 10-piece Stainless Steel | Mixology & Craft | drinks-bar | cocktails,party,mixology | 40 | Amazon.nl | n
 Whisky Stones Gift Set with Glasses | Amerigo | drinks-bar | whisky,glasses,gift box,classic | 30 | Amazon.nl | n
 Glencairn Whisky Glass (set of 2) | Glencairn | drinks-bar | whisky,glasses,tasting | 25 | bol.com | n
-Brewferm Beer Brewing Kit Starter | Brewferm | drinks-bar | beer,brewing,diy,hobby | 50 | bol.com | n
+Brewferm Beer Brewing Kit Starter | Brewferm | drinks-bar | beer,brewing,diy,hobby,alcohol | 50 | bol.com | n
 Leuchtturm1917 Whisky Tasting Journal | Leuchtturm1917 | drinks-bar | whisky,journal,tasting | 20 | Amazon.nl | n
 Wilson Pro Staff Padel Racket | Wilson | sports-fitness | padel,racket,sport | 90 | Amazon.nl | n
 Bullpadel Vertex 03 Padel Racket | Bullpadel | sports-fitness | padel,racket,sport,premium | 220 | bol.com | n

@@ -1,0 +1,140 @@
+# Board games, card games, party games and puzzles.
+# --- Board games ---
+Catan Seafarers Expansion | Catan Studio | games-puzzles | board games,catan,expansion,strategy | 40 | bol.com | n
+Carcassonne | Z-Man Games | games-puzzles | board games,strategy,family,tiles | 35 | bol.com | n
+Pandemic | Z-Man Games | games-puzzles | board games,co-op,strategy | 40 | bol.com | n
+7 Wonders | Repos | games-puzzles | board games,strategy,civilization | 45 | bol.com | n
+7 Wonders Duel | Repos | games-puzzles | board games,two player,couple,strategy | 25 | bol.com | n
+Splendor | Space Cowboys | games-puzzles | board games,strategy,family,gems | 35 | bol.com | n
+Dixit | Libellud | games-puzzles | board games,party,creative,family | 35 | bol.com | n
+Cascadia | Flatout Games | games-puzzles | board games,nature,family,strategy | 40 | bol.com | n
+Everdell | Starling Games | games-puzzles | board games,strategy,cute,animals | 55 | bol.com | n
+Terraforming Mars | Stronghold | games-puzzles | board games,strategy,space,mars | 60 | bol.com | n
+Ark Nova | Feuerland | games-puzzles | board games,strategy,zoo,heavy | 70 | bol.com | n
+Gloomhaven: Jaws of the Lion | Cephalofair | games-puzzles | board games,co-op,fantasy,campaign | 50 | bol.com | n
+Scythe | Stonemaier | games-puzzles | board games,strategy,heavy | 80 | bol.com | n
+Root | Leder Games | games-puzzles | board games,strategy,animals,asymmetric | 60 | bol.com | n
+Dune: Imperium | Dire Wolf | games-puzzles | board games,dune,strategy,sci-fi | 50 | bol.com | n
+Brass: Birmingham | Roxley | games-puzzles | board games,strategy,heavy,economic | 70 | bol.com | n
+Heat: Pedal to the Metal | Days of Wonder | games-puzzles | board games,racing,cars,f1 | 55 | bol.com | n
+Wingspan European Expansion | Stonemaier | games-puzzles | board games,birds,expansion | 25 | bol.com | n
+Ticket to Ride: First Journey | Days of Wonder | games-puzzles | board games,kids,trains,family | 30 | bol.com | n
+Ticket to Ride Map Collection: Nederland | Days of Wonder | games-puzzles | board games,expansion,dutch,trains | 30 | bol.com | n
+Patchwork | Lookout Games | games-puzzles | board games,two player,couple,quilting | 20 | bol.com | n
+Jaipur | Space Cowboys | games-puzzles | board games,two player,couple,trading | 20 | bol.com | n
+Lost Cities | Kosmos | games-puzzles | card game,two player,couple | 15 | bol.com | n
+Hive Pocket | Gen42 | games-puzzles | board games,two player,abstract,travel | 25 | bol.com | n
+Santorini | Spin Master | games-puzzles | board games,two player,abstract,greek | 30 | bol.com | n
+Quoridor | Gigamic | games-puzzles | board games,abstract,family,strategy | 30 | bol.com | n
+Wooden Tournament Chess Set | Generic | games-puzzles | chess,classic,strategy,wood | 50 | bol.com | n
+Magnetic Travel Chess Set | Generic | games-puzzles | chess,travel,cheap,strategy | 15 | bol.com | n
+Square Off Smart Chessboard | Square Off | games-puzzles | chess,tech,ai,premium | 399 | Amazon.nl | n
+Chessnut Air Electronic Chessboard | Chessnut | games-puzzles | chess,tech,online,premium | 199 | Amazon.nl | n
+Backgammon Set in Leather Case | Generic | games-puzzles | backgammon,classic,turkish,travel | 50 | bol.com | n
+Rummikub Original | Jumbo | games-puzzles | rummikub,family,classic,grandparent,tiles | 30 | bol.com | n
+Mahjong Set in Case | Generic | games-puzzles | mahjong,classic,chinese,tiles | 50 | bol.com | n
+Scrabble Original | Mattel | games-puzzles | scrabble,word game,classic,family | 30 | bol.com | n
+Monopoly Classic | Hasbro | games-puzzles | monopoly,classic,family | 30 | bol.com | n
+Monopoly Amsterdam Edition | Hasbro | games-puzzles | monopoly,amsterdam,dutch,family | 35 | bol.com | n
+Cluedo | Hasbro | games-puzzles | cluedo,mystery,classic,family | 30 | bol.com | n
+Risk | Hasbro | games-puzzles | risk,strategy,classic,war | 40 | bol.com | n
+Stratego Original | Jumbo | games-puzzles | stratego,strategy,classic,dutch | 30 | bol.com | n
+Mens Erger Je Niet | Jumbo | games-puzzles | classic,family,dutch,kids | 15 | bol.com | n
+Qwirkle | Mindware | games-puzzles | family,tiles,strategy,grandparent | 30 | bol.com | n
+Labyrinth | Ravensburger | games-puzzles | family,kids,classic,maze | 30 | bol.com | n
+Hoot Owl Hoot! | Peaceable Kingdom | games-puzzles | kids,co-op,first game | 20 | bol.com | n
+Rhino Hero | HABA | games-puzzles | kids,stacking,family,dexterity | 15 | bol.com | n
+Dobble (Spot It!) | Asmodee | games-puzzles | card game,family,kids,fast,travel | 15 | bol.com | n
+Uno | Mattel | games-puzzles | card game,classic,family,cheap | 10 | bol.com | n
+Uno Flip | Mattel | games-puzzles | card game,family,cheap | 12 | bol.com | n
+Skip-Bo | Mattel | games-puzzles | card game,family,grandparent | 12 | bol.com | n
+Phase 10 | Mattel | games-puzzles | card game,family,classic | 12 | bol.com | n
+The Mind | Pandasaurus | games-puzzles | card game,co-op,party,quick | 12 | bol.com | n
+The Crew: Mission Deep Sea | Kosmos | games-puzzles | card game,co-op,trick taking | 15 | bol.com | n
+Sushi Go Party! | Gamewright | games-puzzles | card game,family,party,cute | 25 | bol.com | n
+Love Letter | Z-Man Games | games-puzzles | card game,quick,cheap,couple | 12 | bol.com | n
+Coup | Indie Boards | games-puzzles | card game,bluffing,party | 15 | bol.com | n
+The Resistance: Avalon | Indie Boards | games-puzzles | party,social deduction,bluffing | 20 | bol.com | n
+Secret Hitler | Goat Wolf & Cabbage | games-puzzles | party,social deduction,bluffing | 35 | bol.com | n
+Werewolves of Miller's Hollow | Asmodee | games-puzzles | party,social deduction,bluffing,group | 12 | bol.com | n
+Just One | Repos | games-puzzles | party,co-op,word game,family | 25 | bol.com | n
+Wavelength | CMYK | games-puzzles | party,team,conversation | 35 | bol.com | n
+Codenames Duet | Czech Games | games-puzzles | party,two player,couple,word game | 20 | bol.com | n
+Codenames Pictures | Czech Games | games-puzzles | party,family,word game | 20 | bol.com | n
+Decrypto | Le Scorpion Masqué | games-puzzles | party,team,word game | 25 | bol.com | n
+Telestrations | USAopoly | games-puzzles | party,drawing,funny | 30 | bol.com | n
+Pictionary Air | Mattel | games-puzzles | party,drawing,family,tech | 25 | bol.com | n
+Cards Against Humanity | Cards Against Humanity | games-puzzles | party,adult,funny,cards | 30 | bol.com | n
+What Do You Meme? | What Do You Meme | games-puzzles | party,memes,funny,teen | 30 | bol.com | n
+Exploding Kittens Party Pack | Exploding Kittens | games-puzzles | party,card game,funny | 30 | bol.com | n
+Throw Throw Burrito | Exploding Kittens | games-puzzles | party,active,funny,family | 25 | bol.com | n
+Unstable Unicorns | Unstable Games | games-puzzles | card game,funny,strategy,cute | 25 | bol.com | n
+Taco Cat Goat Cheese Pizza | Dolphin Hat | games-puzzles | card game,family,fast,cheap | 12 | bol.com | n
+Bananagrams | Bananagrams | games-puzzles | word game,family,travel,classic | 15 | bol.com | n
+Boggle | Hasbro | games-puzzles | word game,classic,family | 20 | bol.com | n
+Hitster Music Card Game | Jumbo | games-puzzles | music,party,quiz,family,trendy | 20 | bol.com | n
+Hitster Guilty Pleasures | Jumbo | games-puzzles | music,party,quiz,funny | 20 | bol.com | n
+Trivial Pursuit Master Edition | Hasbro | games-puzzles | quiz,trivia,classic,family | 40 | bol.com | n
+Wits & Wagers | North Star | games-puzzles | quiz,party,trivia | 30 | bol.com | n
+Timeline History | Asmodee | games-puzzles | quiz,history,card game,travel | 15 | bol.com | n
+Cards Against Humanity Family Edition | Cards Against Humanity | games-puzzles | party,family,funny,kids | 30 | bol.com | n
+Jenga Classic | Hasbro | games-puzzles | jenga,dexterity,party,classic | 15 | bol.com | n
+Twister | Hasbro | games-puzzles | party,active,classic,kids | 25 | bol.com | n
+Pie Face | Hasbro | games-puzzles | party,kids,funny,family | 20 | bol.com | n
+Tenzi Dice Game | Carma | games-puzzles | dice,fast,party,family,cheap | 20 | bol.com | n
+Yahtzee | Hasbro | games-puzzles | dice,classic,family | 15 | bol.com | n
+Klask | Klask | games-puzzles | dexterity,two player,party,danish | 50 | bol.com | n
+Crokinole Board | Generic | games-puzzles | dexterity,classic,family,wood | 120 | bol.com | n
+Sjoelbak Wooden Dutch Shuffleboard | Generic | games-puzzles | sjoelen,dutch,classic,family,grandparent | 70 | bol.com | n
+Escape Room: The Game | Identity Games | games-puzzles | escape room,puzzle,party,co-op | 40 | bol.com | n
+EXIT: The Game The Abandoned Cabin | Kosmos | games-puzzles | escape room,puzzle,co-op,couple | 15 | bol.com | n
+EXIT: The Game The Secret Lab | Kosmos | games-puzzles | escape room,puzzle,co-op,science | 15 | bol.com | n
+Deckscape: Test Time | dV Giochi | games-puzzles | escape room,puzzle,co-op,card game | 15 | bol.com | n
+Sherlock Holmes Consulting Detective | Space Cowboys | games-puzzles | mystery,detective,co-op,deduction | 50 | bol.com | n
+Detective: City of Angels | Van Ryder | games-puzzles | mystery,detective,noir | 60 | bol.com | n
+Murder Mystery Party Game Kit | Generic | games-puzzles | murder mystery,party,dinner party | 30 | Etsy | n
+Dungeons & Dragons Starter Set | Wizards of the Coast | games-puzzles | dungeons and dragons,rpg,fantasy,beginner | 25 | bol.com | n
+Dungeons & Dragons Player's Handbook 2024 | Wizards of the Coast | games-puzzles | dungeons and dragons,rpg,fantasy,book | 50 | bol.com | n
+D&D Essentials Kit | Wizards of the Coast | games-puzzles | dungeons and dragons,rpg,fantasy | 25 | bol.com | n
+Metal Polyhedral Dice Set | Generic | games-puzzles | dungeons and dragons,dice,rpg,collector | 20 | bol.com | n
+Wooden Dice Tray and Box | Etsy makers | games-puzzles | dungeons and dragons,dice,rpg,wood | 35 | Etsy | n
+Warhammer 40,000 Introductory Set | Games Workshop | games-puzzles | warhammer,miniatures,painting,strategy | 60 | bol.com | n
+Warhammer Age of Sigmar Starter Set | Games Workshop | games-puzzles | warhammer,miniatures,painting,fantasy | 70 | bol.com | n
+Citadel Paint Set | Games Workshop | creative-hobby | warhammer,miniatures,painting | 40 | bol.com | n
+Magic: The Gathering Commander Deck | Wizards of the Coast | games-puzzles | magic,trading card,card game,tcg | 50 | bol.com | n
+Magic: The Gathering Play Booster Box | Wizards of the Coast | games-puzzles | magic,trading card,tcg,collector | 150 | bol.com | n
+Yu-Gi-Oh! Structure Deck | Konami | games-puzzles | yugioh,trading card,card game,tcg | 12 | bol.com | n
+Yu-Gi-Oh! 25th Anniversary Tin | Konami | games-puzzles | yugioh,trading card,collector,tcg | 30 | bol.com | n
+One Piece Card Game Starter Deck | Bandai | games-puzzles | one piece,anime,trading card,tcg | 15 | bol.com | n
+Disney Lorcana Starter Deck | Ravensburger | games-puzzles | disney,lorcana,trading card,tcg | 18 | bol.com | n
+Disney Lorcana Gift Set | Ravensburger | games-puzzles | disney,lorcana,trading card,collector | 40 | bol.com | n
+Star Wars: Unlimited Starter Set | Fantasy Flight | games-puzzles | star wars,trading card,tcg | 35 | bol.com | n
+Gaming Mat Playmat Custom | Etsy makers | games-puzzles | trading card,playmat,custom,tcg | 30 | Etsy | n
+Board Game Insert Organizer | Etsy makers | games-puzzles | board games,organizer,insert | 30 | Etsy | n
+# --- Puzzles ---
+Ravensburger Disney Castle 1000 Pieces | Ravensburger | games-puzzles | puzzle,jigsaw,disney | 15 | bol.com | n
+Ravensburger Van Gogh Starry Night 1000 Pieces | Ravensburger | games-puzzles | puzzle,jigsaw,art,van gogh | 15 | bol.com | n
+Ravensburger Escape Puzzle 759 Pieces | Ravensburger | games-puzzles | puzzle,jigsaw,escape room,mystery | 20 | bol.com | n
+Ravensburger 3D Puzzle Eiffel Tower | Ravensburger | games-puzzles | puzzle,3d,paris,building | 35 | bol.com | n
+Jan van Haasteren Puzzle 1000 Pieces | Jumbo | games-puzzles | puzzle,jigsaw,funny,dutch,grandparent | 15 | bol.com | n
+Jan van Haasteren Puzzle 2000 Pieces | Jumbo | games-puzzles | puzzle,jigsaw,funny,dutch | 25 | bol.com | n
+Wasgij Mystery Puzzle 1000 Pieces | Jumbo | games-puzzles | puzzle,jigsaw,funny,mystery | 15 | bol.com | n
+Clementoni Panorama Puzzle 1000 Pieces | Clementoni | games-puzzles | puzzle,jigsaw,panorama,travel | 15 | bol.com | n
+Ravensburger Krypt Gold 631 Pieces | Ravensburger | games-puzzles | puzzle,challenge,hard,minimalist | 20 | bol.com | n
+Puzzle Mat Roll-Up | Ravensburger | games-puzzles | puzzle,storage,practical | 20 | bol.com | n
+Wooden Puzzle Board with Drawers | Generic | games-puzzles | puzzle,table,storage,premium | 70 | bol.com | n
+Wentworth Wooden Puzzle 250 Pieces | Wentworth | games-puzzles | puzzle,wooden,premium,british | 40 | Amazon.nl | n
+Ugears Mechanical Grand Piano | Ugears | creative-hobby | 3d puzzle,piano,wood,building | 80 | bol.com | n
+Ugears Retro Truck | Ugears | creative-hobby | 3d puzzle,truck,wood,building | 40 | bol.com | n
+Robotime ROKR Marble Run Wooden | Robotime | creative-hobby | 3d puzzle,marble run,wood,building | 60 | Amazon.nl | n
+Robotime DIY Miniature House Book Nook | Robotime | creative-hobby | book nook,miniature,diy,reading,cosy | 35 | Amazon.nl | n
+Metal Earth 3D Model Kit | Metal Earth | creative-hobby | 3d puzzle,metal,model,small | 15 | bol.com | n
+SmartGames Camelot Jr. | SmartGames | games-puzzles | kids,logic,puzzle,single player | 25 | bol.com | n
+SmartGames Rush Hour | ThinkFun | games-puzzles | kids,logic,puzzle,single player,cars | 25 | bol.com | n
+ThinkFun Gravity Maze | ThinkFun | games-puzzles | kids,logic,puzzle,marble | 30 | bol.com | n
+Hanayama Cast Puzzle Set | Hanayama | games-puzzles | puzzle,brain teaser,metal,japanese | 30 | Amazon.nl | n
+Wooden Brain Teaser Puzzle Set 12 | Generic | games-puzzles | puzzle,brain teaser,wood,cheap | 15 | bol.com | n
+Perplexus Epic | Spin Master | games-puzzles | puzzle,maze,3d,kids,teen | 30 | bol.com | n
+Rubik's Cube 4x4 | Rubik's | games-puzzles | puzzle,rubiks,challenge | 20 | bol.com | n
+The New York Times Crossword Puzzle Book | The New York Times | games-puzzles | crossword,puzzle,book,grandparent | 12 | bol.com | n
+Sudoku Puzzle Book Large Print | Generic | games-puzzles | sudoku,puzzle,book,grandparent | 10 | bol.com | n

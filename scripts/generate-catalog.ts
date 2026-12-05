@@ -1,11 +1,11 @@
 /**
- * Builds data/catalog.json from data/catalog-source.txt.
+ * Builds data/catalog.json from data/catalog-source.txt and data/catalog/*.txt.
  * Run: npm run catalog:generate
  *
  * Links are the store's own search page for the exact product name. That is
  * the honest choice without a live feed: we never make up product page URLs.
  */
-import { readFileSync, writeFileSync } from "node:fs";
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { ProductSchema, type Product } from "../src/lib/types";
 import { STORES } from "../src/lib/stores";
@@ -15,20 +15,28 @@ function slug(s: string): string {
 }
 
 const root = join(__dirname, "..");
-const lines = readFileSync(join(root, "data/catalog-source.txt"), "utf8")
-  .split("\n")
-  .map((l) => l.trim())
-  .filter((l) => l && !l.startsWith("#"));
+// data/catalog-source.txt holds the original list; data/catalog/*.txt holds
+// the larger catalog, one file per theme, in the same format.
+const sourceFiles = [
+  join(root, "data/catalog-source.txt"),
+  ...readdirSync(join(root, "data/catalog"))
+    .filter((f) => f.endsWith(".txt"))
+    .sort()
+    .map((f) => join(root, "data/catalog", f)),
+];
+const lines = sourceFiles
+  .flatMap((f) => readFileSync(f, "utf8").split("\n").map((text, i) => ({ text: text.trim(), where: `${f.slice(root.length + 1)}:${i + 1}` })))
+  .filter((l) => l.text && !l.text.startsWith("#"));
 
 const seen = new Set<string>();
-const products: Product[] = lines.map((line, i) => {
+const products: Product[] = lines.map(({ text: line, where }) => {
   const parts = line.split("|").map((s) => s.trim());
-  if (parts.length !== 7) throw new Error(`Line ${i + 1}: expected 7 fields, got ${parts.length}: ${line}`);
+  if (parts.length !== 7) throw new Error(`${where}: expected 7 fields, got ${parts.length}: ${line}`);
   const [title, brand, category, tags, price, store, clothing] = parts;
   const info = STORES[store];
-  if (!info) throw new Error(`Line ${i + 1}: unknown store "${store}"`);
+  if (!info) throw new Error(`${where}: unknown store "${store}"`);
   const id = `catalog-${slug(title)}`;
-  if (seen.has(id)) throw new Error(`Duplicate product: ${title}`);
+  if (seen.has(id)) throw new Error(`${where}: duplicate product: ${title}`);
   seen.add(id);
   return ProductSchema.parse({
     id,
