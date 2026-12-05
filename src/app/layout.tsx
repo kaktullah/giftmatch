@@ -28,13 +28,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-theme={DEFAULT_THEME} suppressHydrationWarning>
+    <html
+      lang="en"
+      data-theme={DEFAULT_THEME}
+      suppressHydrationWarning
+      className={`${bricolage.variable} ${dmSans.variable} ${fraunces.variable} ${manrope.variable} ${archivo.variable}`}
+    >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body
-        className={`${bricolage.variable} ${dmSans.variable} ${fraunces.variable} ${manrope.variable} ${archivo.variable} antialiased`}
-      >
+      <body className="antialiased">
         {children}
       </body>
     </html>

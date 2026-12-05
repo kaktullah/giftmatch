@@ -29,7 +29,7 @@
   --success-soft: #e9f6ee;
   --r-card: 14px;
   --r-btn: 10px;
-  --font-display: var(--font-bricolage), var(--font-dmsans), system-ui, sans-serif;
+  --display-font: var(--font-bricolage), var(--font-dmsans), system-ui, sans-serif;
   --font-body: var(--font-dmsans), system-ui, sans-serif;
   --display-weight: 800;
   --display-tracking: -0.02em;
@@ -54,7 +54,7 @@
   --success-soft: #ebf6ee;
   --r-card: 22px;
   --r-btn: 999px;
-  --font-display: var(--font-fraunces), Georgia, serif;
+  --display-font: var(--font-fraunces), Georgia, serif;
   --font-body: var(--font-manrope), system-ui, sans-serif;
   --display-weight: 700;
   --display-tracking: -0.01em;
@@ -79,7 +79,7 @@
   --success-soft: #e7f6ee;
   --r-card: 8px;
   --r-btn: 6px;
-  --font-display: var(--font-archivo), system-ui, sans-serif;
+  --display-font: var(--font-archivo), system-ui, sans-serif;
   --font-body: var(--font-archivo), system-ui, sans-serif;
   --display-weight: 800;
   --display-tracking: -0.015em;
@@ -104,7 +104,7 @@
   --radius-card: var(--r-card);
   --radius-btn: var(--r-btn);
   --font-sans: var(--font-body);
-  --font-display: var(--font-display);
+  --font-display: var(--display-font);
 }
 
 body {
@@ -117,7 +117,7 @@ h1,
 h2,
 h3,
 .font-display {
-  font-family: var(--font-display);
+  font-family: var(--display-font);
   letter-spacing: var(--display-tracking);
 }
 
