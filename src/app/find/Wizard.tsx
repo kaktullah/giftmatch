@@ -229,7 +229,7 @@ export function Wizard({ initialRelationship }: { initialRelationship?: Intake["
                       set("budgetMaxEur", max);
                       setBudgetText(String(max));
                     }}
-                    className={`flex flex-col items-center rounded-2xl border-2 px-2 py-3 transition ${
+                    className={`flex flex-col items-center rounded-card border-2 px-2 py-3 transition ${
                       draft.budgetMaxEur === max ? "border-brand bg-brand-soft text-brand" : "border-line bg-surface hover:border-muted"
                     }`}
                   >
@@ -338,7 +338,7 @@ export function Wizard({ initialRelationship }: { initialRelationship?: Intake["
                   </div>
                 )}
               </Field>
-              <label className="flex items-center gap-3 rounded-2xl border border-line bg-surface p-4">
+              <label className="flex items-center gap-3 rounded-card border border-line bg-surface p-4">
                 <input type="checkbox" className="h-5 w-5 accent-brand" checked={draft.allowClothing} onChange={(e) => set("allowClothing", e.target.checked)} />
                 <span className="font-medium">👕 Clothing is OK</span>
               </label>
@@ -360,7 +360,7 @@ export function Wizard({ initialRelationship }: { initialRelationship?: Intake["
           )}
         </section>
 
-        {error && <p role="alert" className="rounded-xl bg-red-50 p-3 text-sm font-medium text-red-700 dark:bg-red-950 dark:text-red-300">{error}</p>}
+        {error && <p role="alert" className="rounded-btn bg-red-50 p-3 text-sm font-medium text-red-700">{error}</p>}
       </main>
 
       <footer className="sticky bottom-0 border-t border-line bg-surface/95 backdrop-blur">

@@ -56,19 +56,31 @@ function productEmoji(p: Product): string {
 function ProductImage({ rec, size }: { rec: Recommendation; size: "large" | "card" | "thumb" }) {
   const p = rec.product;
   const large = size === "large";
+  const [broken, setBroken] = useState(false);
+  const photo = p.imageUrl && !broken ? p.imageUrl : null;
   const box = {
-    large: "aspect-[4/3] md:aspect-auto md:h-full md:min-h-64",
+    large: "aspect-[4/3] md:aspect-auto md:h-full md:min-h-80",
     card: "hidden aspect-[4/3] sm:flex",
-    thumb: "h-24 w-24 shrink-0 rounded-xl sm:hidden",
+    thumb: "h-24 w-24 shrink-0 rounded-btn border border-line sm:hidden",
   }[size];
   return (
     <div
-      className={`relative flex items-center justify-center overflow-hidden bg-gradient-to-br ${CATEGORY_TINT[p.category] ?? "from-neutral-100 to-neutral-200"} ${box}`}
+      className={`relative flex items-center justify-center overflow-hidden ${
+        photo ? "bg-white" : `bg-gradient-to-br ${CATEGORY_TINT[p.category] ?? "from-neutral-100 to-neutral-200"}`
+      } ${box}`}
       aria-hidden
     >
-      {p.imageUrl ? (
+      {photo ? (
+        // Shown straight from the shop's own image server; we never copy the photo.
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={p.imageUrl} alt="" className="h-full w-full object-cover" />
+        <img
+          src={photo}
+          alt=""
+          loading="lazy"
+          referrerPolicy="no-referrer"
+          onError={() => setBroken(true)}
+          className={`absolute inset-0 h-full w-full object-contain ${size === "thumb" ? "p-1.5" : "p-6"}`}
+        />
       ) : (
         <span className={`drop-shadow-md ${large ? "text-8xl" : size === "thumb" ? "text-5xl" : "text-6xl"}`}>{productEmoji(p)}</span>
       )}
@@ -98,12 +110,12 @@ function ProductCard({
   const p = rec.product;
   return (
     <article
-      className={`relative flex overflow-hidden rounded-2xl border bg-surface shadow-sm transition hover:shadow-md ${
+      className={`relative flex overflow-hidden rounded-card border bg-surface shadow-sm transition hover:shadow-md ${
         large ? "flex-col border-2 border-brand md:grid md:grid-cols-2" : "flex-col border-line"
       }`}
     >
       {badge && (
-        <span className={`absolute left-3 top-3 z-10 rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wide shadow ${badge.className}`}>
+        <span className={`absolute left-3 top-3 z-10 rounded-btn px-3 py-1 text-xs font-bold uppercase tracking-wide shadow ${badge.className}`}>
           {badge.text}
         </span>
       )}
@@ -121,7 +133,7 @@ function ProductCard({
         </div>
 
         <Price p={p} large={large} className={large ? "" : "hidden sm:flex"} />
-        <p className="rounded-xl bg-brand-soft px-3 py-2 text-sm">
+        <p className="rounded-btn bg-brand-soft px-3 py-2 text-sm">
           <span className="font-semibold text-brand">Why it fits: </span>
           {rec.reason}
         </p>
@@ -142,7 +154,7 @@ function ProductCard({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => sendFeedback(requestId, p.id, "click")}
-              className={`rounded-full px-4 py-3 text-center font-semibold transition ${
+              className={`rounded-btn px-4 py-3 text-center font-semibold transition ${
                 how.online ? "border border-brand text-brand hover:bg-brand-soft" : "bg-brand text-brand-ink hover:bg-brand-hover"
               }`}
             >
@@ -156,7 +168,7 @@ function ProductCard({
             onClick={() => sendFeedback(requestId, p.id, "click")}
             className={
               how.online
-                ? "rounded-full bg-brand px-4 py-3 text-center font-semibold text-brand-ink transition hover:bg-brand-hover"
+                ? "rounded-btn bg-brand px-4 py-3 text-center font-semibold text-brand-ink transition hover:bg-brand-hover"
                 : "text-center text-sm font-medium text-muted underline underline-offset-4"
             }
           >
@@ -167,7 +179,7 @@ function ProductCard({
               type="button"
               disabled={disabled}
               onClick={onMore}
-              className="flex-1 rounded-full border border-line px-3 py-2 font-medium transition hover:border-muted disabled:opacity-50"
+              className="flex-1 rounded-btn border border-line px-3 py-2 font-medium transition hover:border-muted disabled:opacity-50"
             >
               👍 More like this
             </button>
@@ -175,7 +187,7 @@ function ProductCard({
               type="button"
               disabled={disabled}
               onClick={onNot}
-              className="flex-1 rounded-full border border-line px-3 py-2 font-medium transition hover:border-muted disabled:opacity-50"
+              className="flex-1 rounded-btn border border-line px-3 py-2 font-medium transition hover:border-muted disabled:opacity-50"
             >
               👎 Not this
             </button>
@@ -240,7 +252,7 @@ export function Results({
     <div className="flex min-h-screen flex-col">
       <SiteHeader
         right={
-          <button type="button" onClick={onRestart} className="rounded-full border border-line px-4 py-1.5 text-sm font-medium hover:border-muted">
+          <button type="button" onClick={onRestart} className="rounded-btn border border-line px-4 py-1.5 text-sm font-medium hover:border-muted">
             ↺ Start over
           </button>
         }
@@ -251,13 +263,13 @@ export function Results({
             {count} gift ideas for your {who}
           </h1>
           <div className="flex flex-wrap gap-2 text-sm">
-            <span className="rounded-full border border-line bg-surface px-3 py-1">
+            <span className="rounded-btn border border-line bg-surface px-3 py-1">
               {OCCASION_ICONS[intake.occasion]} {OCCASION_LABELS[intake.occasion]}
             </span>
-            <span className="rounded-full border border-line bg-surface px-3 py-1">
+            <span className="rounded-btn border border-line bg-surface px-3 py-1">
               💶 {intake.budgetMinEur > 0 ? `€${intake.budgetMinEur} – ` : "up to "}€{intake.budgetMaxEur}
             </span>
-            <span className="rounded-full border border-line bg-surface px-3 py-1">📅 needed by {neededBy}</span>
+            <span className="rounded-btn border border-line bg-surface px-3 py-1">📅 needed by {neededBy}</span>
           </div>
           <p className="text-xs text-muted">
             {result.mode === "ai" ? "" : "Demo mode: ideas are matched by simple rules, without AI. "}
@@ -266,17 +278,17 @@ export function Results({
         </div>
 
         {!top ? (
-          <div className="flex flex-col items-center gap-3 rounded-2xl border border-line bg-surface p-8 text-center">
+          <div className="flex flex-col items-center gap-3 rounded-card border border-line bg-surface p-8 text-center">
             <span className="text-5xl" aria-hidden>🤔</span>
             <p className="font-semibold">No gifts match all your answers yet.</p>
             <p className="text-sm text-muted">Try a wider budget, a later date or fewer things to avoid.</p>
-            <button type="button" onClick={onRestart} className="rounded-full bg-brand px-6 py-3 font-semibold text-brand-ink">
+            <button type="button" onClick={onRestart} className="rounded-btn bg-brand px-6 py-3 font-semibold text-brand-ink">
               Change my answers
             </button>
           </div>
         ) : (
           <div className={`flex flex-col gap-6 transition-opacity ${loading ? "opacity-60" : ""}`} aria-busy={loading}>
-            {card(top, { large: true, badge: { text: "★ Top pick", className: "bg-brand text-brand-ink" } })}
+            {card(top, { large: true, badge: { text: "★ Top pick", className: "bg-accent text-accent-ink" } })}
 
             {inShops.length > 0 && (
               <section className="flex flex-col gap-3">
@@ -302,7 +314,7 @@ export function Results({
               <section className="flex flex-col gap-3">
                 <h2 className="text-xl font-bold">🎲 Feeling adventurous?</h2>
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                  {card(result.wildcard, { badge: { text: "Surprise pick", className: "bg-amber-400 text-amber-950" } })}
+                  {card(result.wildcard, { badge: { text: "Surprise pick", className: "bg-accent-soft text-accent-ink border border-accent" } })}
                 </div>
               </section>
             )}

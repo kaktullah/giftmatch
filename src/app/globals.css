@@ -2,38 +2,34 @@
 
 /*
  * Design tokens. Use them through Tailwind classes such as
- * bg-page, bg-surface, text-ink, text-muted, bg-brand, text-brand, border-line.
+ * bg-page, bg-surface, text-ink, text-muted, bg-brand, text-brand, bg-accent,
+ * border-line, rounded-card and rounded-btn.
+ *
+ * The whole look comes from the logo (src/components/Logo.tsx): pine green like a
+ * calm real shop, tangerine for "the match", the tag's soft corners, Bricolage + DM Sans.
  */
 :root {
-  --page: #faf6ef;
+  --page: #f6f3ec;
   --surface: #ffffff;
-  --surface-2: #f4eee4;
-  --ink: #1f1a16;
-  --muted: #6e665c;
-  --line: #e9e1d4;
-  --brand: #e8492f;
-  --brand-hover: #cc3a22;
+  --surface-2: #eee9dd;
+  --ink: #14261f;
+  --muted: #5b6a62;
+  --line: #e1dbcc;
+  --brand: #1f5c45;
+  --brand-hover: #174a37;
   --brand-ink: #ffffff;
-  --brand-soft: #fff0eb;
-  --success: #15803d;
-  --success-soft: #ecfdf3;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page: #0c0c0e;
-    --surface: #18181b;
-    --surface-2: #222226;
-    --ink: #f4f4f5;
-    --muted: #a1a1aa;
-    --line: #2e2e33;
-    --brand: #ff6a4d;
-    --brand-hover: #ff8468;
-    --brand-ink: #1a0b07;
-    --brand-soft: #2a1410;
-    --success: #4ade80;
-    --success-soft: #0f2418;
-  }
+  --brand-soft: #e4efe8;
+  --accent: #ff7a30;
+  --accent-ink: #2b1200;
+  --accent-soft: #fff0e5;
+  --success: #1f7a43;
+  --success-soft: #e9f6ee;
+  --r-card: 14px;
+  --r-btn: 10px;
+  --display-font: var(--font-bricolage), var(--font-dmsans), system-ui, sans-serif;
+  --font-body: var(--font-dmsans), system-ui, sans-serif;
+  --display-weight: 800;
+  --display-tracking: -0.02em;
 }
 
 @theme inline {
@@ -47,14 +43,33 @@
   --color-brand-hover: var(--brand-hover);
   --color-brand-ink: var(--brand-ink);
   --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
   --color-success: var(--success);
   --color-success-soft: var(--success-soft);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --radius-card: var(--r-card);
+  --radius-btn: var(--r-btn);
+  --font-sans: var(--font-body);
+  --font-display: var(--display-font);
 }
 
 body {
   background: var(--page);
   color: var(--ink);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--font-body);
 }
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--display-font);
+  letter-spacing: var(--display-tracking);
+}
+
+h1,
+h2 {
+  font-weight: var(--display-weight);
+}
+
