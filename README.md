@@ -31,7 +31,7 @@ Other commands:
 | `npm run typecheck` | Check TypeScript types |
 | `npm run lint` | Lint the code |
 | `npm run eval` | Run all 15 test personas and write a report to `eval/results/` (uses the API if a key is set; add `-- --demo` for a free run, `-- --only student-20` for one persona) |
-| `npm run catalog:generate` | Rebuild `data/catalog.json` from `data/catalog-source.txt` |
+| `npm run catalog:generate` | Rebuild `data/catalog.json` from `data/catalog-source.txt` and `data/catalog/*.txt` |
 
 ## How it works
 
@@ -44,7 +44,7 @@ questionnaire → recipient profile → AI: gift concepts → product providers 
   `ProductProvider`. `MultiProvider` asks several at once and merges the results, so
   the app is never tied to one shop. Choose sources with `PRODUCT_PROVIDERS` in `.env`
   (comma-separated). Today there is one: `catalog`.
-- **Catalog** (`data/catalog-source.txt` → `data/catalog.json`): ~200 real products.
+- **Catalog** (`data/catalog-source.txt` + `data/catalog/*.txt` → `data/catalog.json`): ~3,000 real products, one file per theme.
   Prices are approximate and links open the store's search page for that exact
   product, because there is no live feed yet. Live prices and stock come later via
   affiliate programmes (bol.com Partner Programme, Awin, Amazon Associates).

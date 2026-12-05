@@ -1,0 +1,215 @@
+# Books: fiction, non-fiction, kids, comics and manga, journals.
+# --- Fiction ---
+Fourth Wing by Rebecca Yarros | Piatkus | books | reading,fantasy,romantasy,booktok,dragons | 20 | bol.com | n
+Iron Flame by Rebecca Yarros | Piatkus | books | reading,fantasy,romantasy,booktok | 22 | bol.com | n
+A Court of Thorns and Roses by Sarah J. Maas | Bloomsbury | books | reading,fantasy,romantasy,booktok | 14 | bol.com | n
+Throne of Glass Box Set by Sarah J. Maas | Bloomsbury | books | reading,fantasy,box set,booktok | 90 | bol.com | n
+It Ends with Us by Colleen Hoover | Simon & Schuster | books | reading,romance,booktok | 12 | bol.com | n
+Twisted Love by Ana Huang | Bloom Books | books | reading,romance,booktok | 14 | bol.com | n
+Funny Story by Emily Henry | Penguin | books | reading,romance,comedy,booktok | 14 | bol.com | n
+Book Lovers by Emily Henry | Penguin | books | reading,romance,booktok | 13 | bol.com | n
+Lessons in Chemistry by Bonnie Garmus | Doubleday | books | reading,novel,science,women | 14 | bol.com | n
+The Seven Husbands of Evelyn Hugo by Taylor Jenkins Reid | Atria | books | reading,novel,hollywood,booktok | 14 | bol.com | n
+Tomorrow, and Tomorrow, and Tomorrow by Gabrielle Zevin | Vintage | books | reading,novel,gaming,friendship | 14 | bol.com | n
+The Song of Achilles by Madeline Miller | Bloomsbury | books | reading,mythology,greek,romance | 12 | bol.com | n
+Circe by Madeline Miller | Bloomsbury | books | reading,mythology,greek,fantasy | 12 | bol.com | n
+The Name of the Wind by Patrick Rothfuss | Gollancz | books | reading,fantasy,epic | 14 | bol.com | n
+Mistborn: The Final Empire by Brandon Sanderson | Gollancz | books | reading,fantasy,epic | 14 | bol.com | n
+The Way of Kings by Brandon Sanderson | Gollancz | books | reading,fantasy,epic | 15 | bol.com | n
+The Lord of the Rings Illustrated Edition | HarperCollins | books | reading,fantasy,tolkien,collector,classic | 50 | bol.com | n
+A Game of Thrones Box Set | HarperVoyager | books | reading,fantasy,game of thrones,box set | 45 | bol.com | n
+Harry Potter Box Set (7 books) | Bloomsbury | books | reading,harry potter,fantasy,box set,kids,teen | 60 | bol.com | n
+Harry Potter and the Philosopher's Stone Illustrated Edition | Bloomsbury | books | reading,harry potter,illustrated,collector,kids | 35 | bol.com | n
+The Hunger Games Box Set | Scholastic | books | reading,dystopia,teen,box set | 45 | bol.com | n
+Percy Jackson Box Set | Puffin | books | reading,mythology,kids,teen,box set | 45 | bol.com | n
+Dune by Frank Herbert | Hodder | books | reading,sci-fi,classic,space | 12 | bol.com | n
+The Three-Body Problem by Cixin Liu | Head of Zeus | books | reading,sci-fi,china,science | 13 | bol.com | n
+The Martian by Andy Weir | Del Rey | books | reading,sci-fi,space,funny | 11 | bol.com | n
+The Hitchhiker's Guide to the Galaxy by Douglas Adams | Pan | books | reading,sci-fi,comedy,classic | 10 | bol.com | n
+Klara and the Sun by Kazuo Ishiguro | Faber | books | reading,literary fiction,ai,sci-fi | 12 | bol.com | n
+Never Let Me Go by Kazuo Ishiguro | Faber | books | reading,literary fiction,classic | 11 | bol.com | n
+Normal People by Sally Rooney | Faber | books | reading,literary fiction,romance | 11 | bol.com | n
+Intermezzo by Sally Rooney | Faber | books | reading,literary fiction,new | 20 | bol.com | n
+Norwegian Wood by Haruki Murakami | Vintage | books | reading,japan,literary fiction | 12 | bol.com | n
+Kafka on the Shore by Haruki Murakami | Vintage | books | reading,japan,surreal | 12 | bol.com | n
+Before the Coffee Gets Cold by Toshikazu Kawaguchi | Picador | books | reading,japan,coffee,cosy | 11 | bol.com | n
+The Housekeeper and the Professor by Yoko Ogawa | Vintage | books | reading,japan,math,cosy | 11 | bol.com | n
+The Kite Runner by Khaled Hosseini | Bloomsbury | books | reading,novel,afghanistan,classic | 12 | bol.com | n
+A Little Life by Hanya Yanagihara | Picador | books | reading,literary fiction,emotional | 14 | bol.com | n
+The Thursday Murder Club by Richard Osman | Penguin | books | reading,crime,mystery,cosy,grandparent | 12 | bol.com | n
+Gone Girl by Gillian Flynn | Weidenfeld | books | reading,thriller,crime | 11 | bol.com | n
+The Silent Patient by Alex Michaelides | Orion | books | reading,thriller,psychological | 11 | bol.com | n
+The Girl with the Dragon Tattoo by Stieg Larsson | MacLehose | books | reading,thriller,crime,scandi | 12 | bol.com | n
+Murder on the Orient Express by Agatha Christie | HarperCollins | books | reading,crime,classic,mystery | 10 | bol.com | n
+Sherlock Holmes Complete Collection | Penguin | books | reading,crime,classic,collector | 25 | bol.com | n
+1984 by George Orwell | Penguin | books | reading,classic,dystopia | 10 | bol.com | n
+Pride and Prejudice Clothbound Classics | Penguin | books | reading,classic,romance,collector | 18 | bol.com | n
+The Great Gatsby by F. Scott Fitzgerald | Penguin | books | reading,classic,20s | 9 | bol.com | n
+Penguin Clothbound Classics Box Set | Penguin | books | reading,classic,collector,box set | 90 | bol.com | n
+The Little Prince by Antoine de Saint-Exupéry | Egmont | books | reading,classic,kids,philosophy | 10 | bol.com | n
+Het Diner by Herman Koch | Anthos | books | reading,dutch,literature,thriller | 12 | bol.com | n
+Het Smelt by Lize Spit | Das Mag | books | reading,dutch,literature,belgian | 15 | bol.com | n
+De Avonden by Gerard Reve | De Bezige Bij | books | reading,dutch,classic,literature | 13 | bol.com | n
+Max Havelaar by Multatuli | Querido | books | reading,dutch,classic,history | 13 | bol.com | n
+Snow by Orhan Pamuk | Faber | books | reading,turkish,literary fiction,nobel | 12 | bol.com | n
+My Name Is Red by Orhan Pamuk | Faber | books | reading,turkish,literary fiction,history | 12 | bol.com | n
+The Bastard of Istanbul by Elif Shafak | Penguin | books | reading,turkish,istanbul,novel | 12 | bol.com | n
+The Forty Rules of Love by Elif Shafak | Penguin | books | reading,turkish,rumi,spiritual | 12 | bol.com | n
+Kürk Mantolu Madonna by Sabahattin Ali | Yapı Kredi | books | reading,turkish,classic,romance | 10 | bol.com | n
+# --- Non-fiction ---
+Thinking, Fast and Slow by Daniel Kahneman | Penguin | books | reading,psychology,economics,science | 14 | bol.com | n
+Homo Deus by Yuval Noah Harari | Vintage | books | reading,future,history,science | 13 | bol.com | n
+Nexus by Yuval Noah Harari | Fern Press | books | reading,ai,history,information | 25 | bol.com | n
+Sapiens: A Graphic History | Jonathan Cape | books | reading,history,graphic novel,illustrated | 25 | bol.com | n
+Outliers by Malcolm Gladwell | Penguin | books | reading,psychology,success | 12 | bol.com | n
+The Psychology of Money by Morgan Housel | Harriman House | books | reading,money,finance,investing | 15 | bol.com | n
+Rich Dad Poor Dad by Robert Kiyosaki | Plata | books | reading,money,finance,student | 12 | bol.com | n
+The Intelligent Investor by Benjamin Graham | Harper Business | books | reading,investing,finance,classic | 18 | bol.com | n
+Deep Work by Cal Newport | Piatkus | books | reading,productivity,focus,work | 12 | bol.com | n
+The 7 Habits of Highly Effective People | Simon & Schuster | books | reading,productivity,self help,classic | 14 | bol.com | n
+The Subtle Art of Not Giving a F*ck by Mark Manson | HarperOne | books | reading,self help,funny | 13 | bol.com | n
+Ikigai: The Japanese Secret to a Long and Happy Life | Hutchinson | books | reading,self help,japan,happiness | 12 | bol.com | n
+The Let Them Theory by Mel Robbins | Hay House | books | reading,self help,mindset | 20 | bol.com | n
+Why We Sleep by Matthew Walker | Penguin | books | reading,sleep,science,health | 13 | bol.com | n
+Outlive by Peter Attia | Vermilion | books | reading,health,longevity,science | 20 | bol.com | n
+Breath by James Nestor | Penguin | books | reading,health,breathing,science | 13 | bol.com | n
+Educated by Tara Westover | Windmill | books | reading,memoir,education | 12 | bol.com | n
+Becoming by Michelle Obama | Viking | books | reading,memoir,politics,women | 15 | bol.com | n
+Shoe Dog by Phil Knight | Simon & Schuster | books | reading,memoir,business,nike,running | 13 | bol.com | n
+Elon Musk by Walter Isaacson | Simon & Schuster | books | reading,biography,tech,business | 20 | bol.com | n
+Steve Jobs by Walter Isaacson | Little, Brown | books | reading,biography,apple,tech | 15 | bol.com | n
+Open by Andre Agassi | HarperCollins | books | reading,memoir,tennis,sports | 13 | bol.com | n
+I Am Zlatan by Zlatan Ibrahimović | Penguin | books | reading,memoir,football,sports | 12 | bol.com | n
+Leading by Alex Ferguson | Hodder | books | reading,football,leadership,management | 13 | bol.com | n
+Inverting the Pyramid by Jonathan Wilson | Orion | books | reading,football,tactics,history | 15 | bol.com | n
+Formula One: The Official History | Welbeck | books | reading,f1,formula 1,history,cars | 35 | bol.com | n
+How to Build a Car by Adrian Newey | HarperCollins | books | reading,f1,formula 1,engineering,cars | 25 | bol.com | n
+A Brief History of Time by Stephen Hawking | Bantam | books | reading,science,physics,space,classic | 12 | bol.com | n
+Cosmos by Carl Sagan | Ballantine | books | reading,science,space,classic | 15 | bol.com | n
+Astrophysics for People in a Hurry by Neil deGrasse Tyson | W. W. Norton | books | reading,science,space,short | 13 | bol.com | n
+The Selfish Gene by Richard Dawkins | Oxford | books | reading,science,biology,evolution | 13 | bol.com | n
+Entangled Life by Merlin Sheldrake | Vintage | books | reading,science,mushrooms,nature | 13 | bol.com | n
+The Hidden Life of Trees by Peter Wohlleben | Greystone | books | reading,nature,trees,science | 13 | bol.com | n
+Humankind by Rutger Bregman | Bloomsbury | books | reading,history,psychology,dutch | 13 | bol.com | n
+Moral Ambition by Rutger Bregman | Bloomsbury | books | reading,purpose,career,dutch | 20 | bol.com | n
+The Diary of a Young Girl Graphic Adaptation | Pantheon | books | reading,history,anne frank,graphic novel | 18 | bol.com | n
+SPQR by Mary Beard | Profile | books | reading,history,rome,ancient | 15 | bol.com | n
+The Silk Roads by Peter Frankopan | Bloomsbury | books | reading,history,world,trade | 15 | bol.com | n
+Guns, Germs, and Steel by Jared Diamond | Vintage | books | reading,history,anthropology,classic | 14 | bol.com | n
+The Art of War by Sun Tzu Deluxe Edition | Generic | books | reading,strategy,philosophy,classic | 15 | bol.com | n
+Meditations by Marcus Aurelius | Penguin | books | reading,philosophy,stoicism,classic | 10 | bol.com | n
+The Daily Stoic by Ryan Holiday | Profile | books | reading,philosophy,stoicism,daily | 15 | bol.com | n
+Man's Search for Meaning by Viktor Frankl | Rider | books | reading,philosophy,psychology,classic | 10 | bol.com | n
+Sophie's World by Jostein Gaarder | Phoenix | books | reading,philosophy,novel,teen | 12 | bol.com | n
+The Design of Everyday Things by Don Norman | Basic Books | books | reading,design,ux,classic | 18 | bol.com | n
+Steal Like an Artist by Austin Kleon | Workman | books | reading,creativity,art,short | 12 | bol.com | n
+The Creative Act by Rick Rubin | Canongate | books | reading,creativity,music,art | 25 | bol.com | n
+Show Your Work by Austin Kleon | Workman | books | reading,creativity,career | 12 | bol.com | n
+Clean Code by Robert C. Martin | Pearson | books | reading,programming,software,developer | 40 | bol.com | n
+The Pragmatic Programmer | Addison-Wesley | books | reading,programming,software,developer | 40 | bol.com | n
+Python Crash Course | No Starch Press | books | reading,programming,python,beginner | 40 | bol.com | n
+Freakonomics | Penguin | books | reading,economics,funny,curiosity | 12 | bol.com | n
+What If? 2 by Randall Munroe | John Murray | books | reading,science,funny,curiosity,geek | 20 | bol.com | n
+xkcd: How To by Randall Munroe | John Murray | books | reading,science,funny,geek | 13 | bol.com | n
+Atlas of Remote Islands | Penguin | books | reading,travel,maps,curiosity | 15 | bol.com | n
+The Body: A Guide for Occupants by Bill Bryson | Black Swan | books | reading,science,body,funny | 12 | bol.com | n
+A Short History of Nearly Everything by Bill Bryson | Black Swan | books | reading,science,history,funny,classic | 12 | bol.com | n
+Guinness World Records 2026 | Guinness | books | reading,kids,records,facts | 25 | bol.com | n
+The Comfort Book by Matt Haig | Canongate | books | reading,mental health,comfort | 13 | bol.com | n
+The Boy, the Mole, the Fox and the Horse by Charlie Mackesy | Ebury | books | reading,illustrated,comfort,kindness | 18 | bol.com | n
+Big Panda and Tiny Dragon by James Norbury | Michael Joseph | books | reading,illustrated,comfort,zen | 15 | bol.com | n
+# --- Coffee table books ---
+Taschen The Book of Symbols | Taschen | books | coffee table book,symbols,art,mythology | 45 | bol.com | n
+Taschen Basic Art Series Frida Kahlo | Taschen | books | art,frida kahlo,coffee table book,cheap | 12 | bol.com | n
+Taschen Basic Art Van Gogh | Taschen | books | art,van gogh,coffee table book,cheap | 12 | bol.com | n
+Taschen Hokusai | Taschen | books | art,japan,hokusai,coffee table book | 25 | bol.com | n
+The Wes Anderson Collection | Abrams | books | movies,wes anderson,design,coffee table book | 40 | bol.com | n
+Accidentally Wes Anderson | Orion | books | travel,photography,design,coffee table book | 30 | bol.com | n
+Humans of New York | St. Martin's | books | photography,people,new york,coffee table book | 25 | bol.com | n
+Cabin Porn | Little, Brown | books | cabins,nature,architecture,coffee table book | 30 | bol.com | n
+Sneakers: The Complete Collectors' Guide | Thames & Hudson | books | sneakers,fashion,collector,coffee table book | 35 | bol.com | n
+The Lego Ideas Book | DK | books | lego,kids,building,ideas | 20 | bol.com | n
+The Lego Star Wars Visual Dictionary | DK | books | lego,star wars,kids,collector | 25 | bol.com | n
+The Marvel Encyclopedia | DK | books | marvel,fan,encyclopedia,collector | 35 | bol.com | n
+The Art of Spirited Away | Viz Media | books | ghibli,anime,art,collector | 35 | bol.com | n
+Lonely Planet's Ultimate Eatlist | Lonely Planet | books | food,travel,foodie,coffee table book | 30 | bol.com | n
+# --- Comics, manga, graphic novels ---
+One Piece Box Set 1: East Blue and Baroque Works | Viz Media | books | manga,one piece,anime,box set,teen | 90 | bol.com | n
+One Piece Volume 1 | Viz Media | books | manga,one piece,anime,cheap | 9 | bol.com | n
+Naruto Box Set 1 | Viz Media | books | manga,naruto,anime,box set | 80 | bol.com | n
+Attack on Titan Season 1 Part 1 Manga Box Set | Kodansha | books | manga,attack on titan,anime,box set | 60 | bol.com | n
+Demon Slayer Complete Box Set | Viz Media | books | manga,demon slayer,anime,box set,collector | 180 | bol.com | n
+Jujutsu Kaisen Volume 1 | Viz Media | books | manga,jujutsu kaisen,anime,teen | 9 | bol.com | n
+Chainsaw Man Volume 1 | Viz Media | books | manga,chainsaw man,anime,teen | 10 | bol.com | n
+Spy x Family Volume 1 | Viz Media | books | manga,spy x family,anime,funny | 9 | bol.com | n
+Death Note Black Edition Volume 1 | Viz Media | books | manga,death note,anime,thriller | 14 | bol.com | n
+Haikyu!! Volume 1 | Viz Media | books | manga,volleyball,anime,sports | 9 | bol.com | n
+Berserk Deluxe Edition Volume 1 | Dark Horse | books | manga,berserk,dark fantasy,collector | 50 | bol.com | n
+Junji Ito Uzumaki 3-in-1 Deluxe | Viz Media | books | manga,horror,junji ito,collector | 30 | bol.com | n
+Dragon Ball 3-in-1 Edition Volume 1 | Viz Media | books | manga,dragon ball,anime,classic | 15 | bol.com | n
+Solo Leveling Volume 1 | Yen Press | books | manga,manhwa,solo leveling,anime | 15 | bol.com | n
+Heartstopper Volume 1 by Alice Oseman | Hachette | books | graphic novel,lgbtq,teen,romance | 12 | bol.com | n
+Maus by Art Spiegelman | Penguin | books | graphic novel,history,classic | 20 | bol.com | n
+Persepolis by Marjane Satrapi | Vintage | books | graphic novel,memoir,iran | 18 | bol.com | n
+Watchmen by Alan Moore | DC | books | graphic novel,comics,dc,classic | 20 | bol.com | n
+Batman: The Long Halloween | DC | books | graphic novel,comics,batman,dc | 20 | bol.com | n
+Spider-Man: Into the Spider-Verse Art Book | Titan | books | spider-man,marvel,art,movie | 35 | bol.com | n
+Calvin and Hobbes Complete Collection | Andrews McMeel | books | comics,classic,funny,collector,premium | 120 | bol.com | n
+Asterix Omnibus Volume 1 | Orion | books | comics,asterix,classic,french,kids | 20 | bol.com | n
+Kuifje (Tintin) Box Set | Casterman | books | comics,tintin,kuifje,classic,belgian | 80 | bol.com | n
+Suske en Wiske Classic Box | Standaard | books | comics,dutch,belgian,classic,kids | 40 | bol.com | n
+Donald Duck Pocket Box | Sanoma | books | comics,dutch,donald duck,kids | 25 | bol.com | n
+Garfield Fat Cat 3-Pack | Ballantine | books | comics,garfield,funny,kids | 15 | bol.com | n
+# --- Kids and young adult ---
+The Very Hungry Caterpillar by Eric Carle | Puffin | books | kids,toddler,picture book,classic | 8 | bol.com | n
+The Gruffalo by Julia Donaldson | Macmillan | books | kids,toddler,picture book,classic | 8 | bol.com | n
+Where the Wild Things Are by Maurice Sendak | Red Fox | books | kids,picture book,classic | 8 | bol.com | n
+Guess How Much I Love You | Walker | books | kids,baby,picture book,bedtime | 8 | bol.com | n
+Rupsje Nooitgenoeg (Dutch) | Gottmer | books | kids,toddler,picture book,dutch,classic | 12 | bol.com | n
+Kikker Box (Dutch) by Max Velthuijs | Leopold | books | kids,toddler,dutch,picture book | 25 | bol.com | n
+Jip en Janneke Complete by Annie M.G. Schmidt | Querido | books | kids,dutch,classic,bedtime | 25 | bol.com | n
+Pluk van de Petteflet by Annie M.G. Schmidt | Querido | books | kids,dutch,classic,reading | 15 | bol.com | n
+Dikkie Dik Box | Gottmer | books | kids,toddler,dutch,cat | 20 | bol.com | n
+Roald Dahl Phizz-Whizzing Box Set | Puffin | books | kids,roald dahl,box set,classic | 60 | bol.com | n
+Matilda by Roald Dahl | Puffin | books | kids,roald dahl,classic,reading | 8 | bol.com | n
+Diary of a Wimpy Kid Box Set | Puffin | books | kids,funny,box set,reading | 50 | bol.com | n
+Dog Man Box Set by Dav Pilkey | Scholastic | books | kids,funny,comics,box set | 50 | bol.com | n
+Wonder by R.J. Palacio | Corgi | books | kids,kindness,reading | 9 | bol.com | n
+The Wild Robot by Peter Brown | Piccadilly | books | kids,robot,nature,reading | 9 | bol.com | n
+Geronimo Stilton Box Set | Scholastic | books | kids,adventure,box set | 40 | bol.com | n
+De Waanzinnige Boomhut (Dutch) | Lannoo | books | kids,dutch,funny,adventure | 18 | bol.com | n
+DK Children's Encyclopedia | DK | books | kids,encyclopedia,learning,facts | 25 | bol.com | n
+DK How Things Work Encyclopedia | DK | books | kids,engineering,science,learning | 20 | bol.com | n
+National Geographic Kids Almanac | National Geographic | books | kids,facts,science,animals | 15 | bol.com | n
+The Usborne Big Book of Dinosaurs | Usborne | books | kids,dinosaur,learning | 13 | bol.com | n
+Usborne Lift-the-Flap See Inside Your Body | Usborne | books | kids,science,body,learning | 15 | bol.com | n
+The Book Thief by Markus Zusak | Black Swan | books | teen,reading,history,novel | 12 | bol.com | n
+The Fault in Our Stars by John Green | Penguin | books | teen,reading,romance,emotional | 10 | bol.com | n
+Six of Crows by Leigh Bardugo | Orion | books | teen,reading,fantasy,heist | 12 | bol.com | n
+A Good Girl's Guide to Murder by Holly Jackson | Electric Monkey | books | teen,reading,mystery,booktok | 10 | bol.com | n
+The Hobbit by J.R.R. Tolkien | HarperCollins | books | teen,reading,fantasy,classic | 10 | bol.com | n
+# --- Journals and stationery ---
+Leuchtturm1917 Notebook A5 Hardcover Ruled | Leuchtturm1917 | books | notebook,writing,journal,stationery | 22 | bol.com | n
+Moleskine Weekly Planner 2026 | Moleskine | books | planner,diary,organizing,stationery | 25 | bol.com | n
+Hobonichi Techo Planner | Hobonichi | books | planner,journal,japanese,stationery,premium | 40 | Amazon.nl | n
+Midori Traveler's Notebook Starter Kit | Midori | books | notebook,journal,travel,leather,japanese | 60 | Amazon.nl | n
+Rhodia Webnotebook A5 Dot | Rhodia | books | notebook,writing,french,stationery | 22 | Amazon.nl | n
+Rocketbook Core Reusable Notebook | Rocketbook | books | notebook,reusable,tech,student | 30 | bol.com | n
+One Line a Day: A Five-Year Memory Book | Chronicle | books | journal,memories,five year,daily | 18 | bol.com | n
+Wreck This Journal by Keri Smith | Penguin | books | journal,creative,teen,art,fun | 13 | bol.com | n
+The Artist's Way by Julia Cameron | Souvenir | books | creativity,journal,writing,art | 15 | bol.com | n
+Let's Get Deep Conversation Card Game | Generic | games-puzzles | conversation,couple,friends,cards | 20 | bol.com | n
+Couples Journal Our Story | Generic | books | couple,journal,anniversary,valentines | 20 | bol.com | n
+Grandparents Memory Journal Tell Me Your Story | Generic | books | grandparent,journal,memories,family | 20 | bol.com | n
+Dad Tell Me Your Story Journal | Generic | books | dad,journal,memories,family,fathers day | 20 | bol.com | n
+Mom Tell Me Your Story Journal | Generic | books | mother,journal,memories,family,mothers day | 20 | bol.com | n
+Book Lover Gift Box | Etsy makers | books | reading,gift box,book,cosy | 45 | Etsy | n
+Blind Date with a Book | Etsy makers | books | reading,surprise,book,booktok | 20 | Etsy | n
+Leather Book Sleeve Padded | Etsy makers | books | reading,book sleeve,booktok,cosy | 20 | Etsy | n
+Personalised Book Embosser | Etsy makers | books | reading,library,personalised,embosser | 35 | Etsy | n
+Booklight Rechargeable Clip-on | Generic | books | reading,book light,night | 15 | bol.com | n
+Glocusent Neck Reading Light | Glocusent | books | reading,book light,bed,cosy | 25 | Amazon.nl | n
+Book Stand Bamboo | Generic | books | reading,cooking,book stand | 20 | bol.com | n
+Reading Pillow with Arms | Generic | books | reading,pillow,bed,cosy | 40 | bol.com | n
+Kindle Page Turner Remote | Generic | books | reading,e-reader,remote,gadget | 25 | AliExpress | n
+Bookmark Set Metal Personalised | Etsy makers | books | reading,bookmark,personalised,cheap | 12 | Etsy | n

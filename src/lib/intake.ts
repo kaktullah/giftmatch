@@ -73,6 +73,8 @@ const STOPWORDS = new Set(
     "all any anything both each every everything few kind kinds lot lots many more most much other others own same several some something sort sorts stuff such thing things type types various whatever etc also really always never often sometimes usually lately recently currently especially mostly mainly quite pretty super bit little lil maybe probably",
     // verbs and adjectives about liking, not the interest itself
     "like likes liked liking love loves loved loving enjoy enjoys enjoyed into fan fans favorite favourite favourites favorites big huge obsessed crazy keen passionate want wants wanted need needs get gets got make makes made use uses used drink drinks hate hates hated dislike dislikes play plays playing collect collects collecting watching new old good great nice cool best",
+    // time words ("streams every day" is not about days)
+    "day days daily week weeks weekly month months year years today tomorrow tonight time times",
     // people
     "brother sister mom mum mother dad father parent parents friend friends partner wife husband girlfriend boyfriend son daughter kid kids child children grandma grandpa colleague boss person guy girl man woman he's she's they're",
     // Dutch filler, for people who type in Dutch

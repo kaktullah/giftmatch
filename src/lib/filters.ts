@@ -16,6 +16,8 @@ export interface HardFilterCriteria {
   /** Things the recipient already owns or should not get. */
   avoid: string[];
   allowClothing: boolean;
+  /** Recipient is under 18: products tagged "alcohol" are never suggested. */
+  recipientIsMinor?: boolean;
 }
 
 export type RejectionReason =
@@ -25,7 +27,8 @@ export type RejectionReason =
   | "too_late"
   | "no_shipping"
   | "avoid_list"
-  | "clothing_not_allowed";
+  | "clothing_not_allowed"
+  | "adults_only";
 
 export interface FilterResult {
   kept: Product[];
@@ -65,6 +68,13 @@ export function buyOptions(p: Product, country: string, neededBy: string | Date,
   };
 }
 
+const MINOR_AGE_RANGES = ["0-4", "5-12", "13-17"];
+
+/** True for age ranges under 18. */
+export function isMinorAgeRange(ageRange: string): boolean {
+  return MINOR_AGE_RANGES.includes(ageRange);
+}
+
 function norm(s: string): string {
   return s.toLowerCase().trim();
 }
@@ -92,6 +102,7 @@ export function applyHardFilters(products: Product[], c: HardFilterCriteria): Fi
     else if (!how.online && !how.inStore) reason = product.shipsTo.includes(country) ? "too_late" : "no_shipping";
     else if (product.isClothing && !c.allowClothing) reason = "clothing_not_allowed";
     else if (matchesAvoidList(product, c.avoid)) reason = "avoid_list";
+    else if (c.recipientIsMinor && product.tags.includes("alcohol")) reason = "adults_only";
 
     if (reason) result.rejected.push({ product, reason });
     else result.kept.push(product);

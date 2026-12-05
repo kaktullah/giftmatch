@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { applyHardFilters, daysUntil, matchesAvoidList, type HardFilterCriteria } from "@/lib/filters";
+import { applyHardFilters, daysUntil, isMinorAgeRange, matchesAvoidList, type HardFilterCriteria } from "@/lib/filters";
 import { makeProduct } from "./fixtures";
 
 const today = new Date("2026-12-01T10:00:00Z");
@@ -58,6 +58,12 @@ describe("applyHardFilters", () => {
     expect(reasonFor({ isClothing: true }, { allowClothing: true })).toBe("kept");
   });
 
+  it("never suggests alcohol to someone under 18", () => {
+    expect(reasonFor({ tags: ["whisky", "alcohol"] }, { recipientIsMinor: true })).toBe("adults_only");
+    expect(reasonFor({ tags: ["whisky", "alcohol"] }, { recipientIsMinor: false })).toBe("kept");
+    expect(reasonFor({ tags: ["lego"] }, { recipientIsMinor: true })).toBe("kept");
+  });
+
   it("drops products on the avoid list", () => {
     expect(reasonFor({ title: "AeroPress Coffee Maker" }, { avoid: ["aeropress"] })).toBe("avoid_list");
   });
@@ -90,5 +96,12 @@ describe("matchesAvoidList", () => {
   it("ignores empty or one-letter terms and non-matches", () => {
     expect(matchesAvoidList(p, ["", " ", "a"])).toBe(false);
     expect(matchesAvoidList(p, ["candles"])).toBe(false);
+  });
+});
+
+describe("isMinorAgeRange", () => {
+  it("is true only for age ranges under 18", () => {
+    expect(["0-4", "5-12", "13-17"].every(isMinorAgeRange)).toBe(true);
+    expect(["18-25", "26-40", "41-60", "60+"].some(isMinorAgeRange)).toBe(false);
   });
 });

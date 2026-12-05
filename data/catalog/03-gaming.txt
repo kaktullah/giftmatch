@@ -1,0 +1,167 @@
+# Video games, consoles and gaming gear.
+# --- Consoles ---
+Nintendo Switch 2 | Nintendo | gaming | nintendo,switch,console,video game,family,premium | 469 | MediaMarkt | n
+Nintendo Switch 2 Mario Kart World Bundle | Nintendo | gaming | nintendo,switch,console,mario,racing,family | 509 | MediaMarkt | n
+Nintendo Switch Lite | Nintendo | gaming | nintendo,switch,console,kids,portable | 199 | Coolblue | n
+PlayStation 5 Slim Digital Edition | Sony | gaming | playstation,ps5,console,video game | 449 | Coolblue | n
+PlayStation 5 Pro | Sony | gaming | playstation,ps5,console,premium,4k | 799 | Coolblue | n
+PlayStation Portal Remote Player | Sony | gaming | playstation,ps5,portable,gadget | 219 | Coolblue | n
+Xbox Series S 512 GB | Microsoft | gaming | xbox,console,video game,cheap | 299 | Coolblue | n
+Xbox Series X 1 TB | Microsoft | gaming | xbox,console,video game,4k,premium | 549 | Coolblue | n
+Steam Deck OLED 512 GB | Valve | gaming | pc gaming,steam,portable,handheld,premium | 569 | Amazon.nl | n
+ASUS ROG Ally Handheld | ASUS | gaming | pc gaming,handheld,portable,steam | 499 | Coolblue | n
+Lenovo Legion Go | Lenovo | gaming | pc gaming,handheld,portable | 699 | Coolblue | n
+Meta Quest 3 512 GB | Meta | gaming | vr,virtual reality,gaming,fitness,premium | 549 | Coolblue | n
+Anbernic RG35XX Plus Retro Handheld | Anbernic | gaming | retro gaming,handheld,emulator,gadget | 75 | AliExpress | n
+Anbernic RG406V Retro Handheld | Anbernic | gaming | retro gaming,handheld,emulator,android | 150 | AliExpress | n
+Miyoo Mini Plus Retro Handheld | Miyoo | gaming | retro gaming,handheld,emulator,small | 65 | AliExpress | n
+Nintendo Game & Watch: The Legend of Zelda | Nintendo | gaming | retro gaming,zelda,nintendo,collector | 50 | bol.com | n
+Atari 2600+ Console | Atari | gaming | retro gaming,atari,console,80s,nostalgia | 129 | bol.com | n
+Evercade EXP-R Handheld | Evercade | gaming | retro gaming,handheld,cartridges,collector | 129 | bol.com | n
+Playdate Handheld Console | Panic | gaming | indie games,handheld,design,yellow,collector | 229 | Amazon.nl | n
+# --- Switch games ---
+Super Mario Bros. Wonder (Switch) | Nintendo | gaming | nintendo,switch,mario,family,platformer,kids | 50 | bol.com | n
+Super Mario Party Jamboree (Switch) | Nintendo | gaming | nintendo,switch,mario,party,family,multiplayer | 50 | bol.com | n
+Mario Kart World (Switch 2) | Nintendo | gaming | nintendo,switch,mario,racing,family,multiplayer | 80 | MediaMarkt | n
+Donkey Kong Bananza (Switch 2) | Nintendo | gaming | nintendo,switch,platformer,family | 70 | MediaMarkt | n
+Animal Crossing: New Horizons (Switch) | Nintendo | gaming | nintendo,switch,cosy,relaxing,cute,kids | 50 | bol.com | n
+The Legend of Zelda: Breath of the Wild (Switch) | Nintendo | gaming | nintendo,switch,zelda,adventure,open world | 50 | bol.com | n
+The Legend of Zelda: Echoes of Wisdom (Switch) | Nintendo | gaming | nintendo,switch,zelda,adventure,puzzle | 50 | bol.com | n
+Super Smash Bros. Ultimate (Switch) | Nintendo | gaming | nintendo,switch,fighting,multiplayer,party | 55 | bol.com | n
+Pokémon Violet (Switch) | Nintendo | gaming | pokemon,nintendo,switch,video game,adventure | 50 | bol.com | n
+Pokémon Brilliant Diamond (Switch) | Nintendo | gaming | pokemon,nintendo,switch,video game,retro | 45 | bol.com | n
+Pokémon Legends: Arceus (Switch) | Nintendo | gaming | pokemon,nintendo,switch,video game,adventure | 50 | bol.com | n
+Pokémon Mystery Dungeon: Rescue Team DX (Switch) | Nintendo | gaming | pokemon,nintendo,switch,video game,kids | 45 | bol.com | n
+Pokémon Let's Go Pikachu! (Switch) | Nintendo | gaming | pokemon,nintendo,switch,kids,beginner | 45 | bol.com | n
+Kirby and the Forgotten Land (Switch) | Nintendo | gaming | nintendo,switch,kirby,kids,cute,platformer | 50 | bol.com | n
+Splatoon 3 (Switch) | Nintendo | gaming | nintendo,switch,shooter,multiplayer,teen | 50 | bol.com | n
+Luigi's Mansion 3 (Switch) | Nintendo | gaming | nintendo,switch,adventure,spooky,kids | 50 | bol.com | n
+Minecraft (Switch) | Mojang | gaming | minecraft,switch,kids,building,creative | 25 | bol.com | n
+Stardew Valley (Switch) | ConcernedApe | gaming | switch,cosy,farming,indie,relaxing | 25 | bol.com | n
+Hogwarts Legacy (Switch) | Warner Bros. | gaming | harry potter,switch,adventure,magic,fan | 40 | bol.com | n
+Just Dance 2025 Edition (Switch) | Ubisoft | gaming | dance,switch,party,family,kids,fitness | 40 | bol.com | n
+Ring Fit Adventure (Switch) | Nintendo | gaming | fitness,switch,workout,family,gym | 70 | bol.com | n
+Nintendo Switch Pro Controller | Nintendo | gaming | nintendo,switch,controller,accessory | 60 | Coolblue | n
+Nintendo Switch Joy-Con Pair Neon | Nintendo | gaming | nintendo,switch,controller,multiplayer | 70 | Coolblue | n
+8BitDo Ultimate Bluetooth Controller | 8BitDo | gaming | controller,switch,pc gaming,retro | 70 | Amazon.nl | n
+8BitDo SN30 Pro Controller | 8BitDo | gaming | controller,retro gaming,switch,pc gaming | 45 | Amazon.nl | n
+Nintendo Switch Carrying Case and Screen Protector | Nintendo | gaming | nintendo,switch,case,travel | 20 | bol.com | n
+SanDisk microSDXC Card for Nintendo Switch 256 GB | SanDisk | gaming | nintendo,switch,storage,practical | 35 | bol.com | n
+Nintendo eShop Gift Card 25 EUR | Nintendo | gaming | gift card,nintendo,switch,video game | 25 | bol.com | n
+# --- PlayStation and Xbox games ---
+EA Sports FC 25 (PS5) | EA Sports | gaming | football,soccer,ps5,playstation,video game,teen | 60 | bol.com | n
+EA Sports FC 26 (PS5) | EA Sports | gaming | football,soccer,ps5,playstation,video game,teen | 70 | bol.com | n
+Marvel's Spider-Man 2 (PS5) | Sony | gaming | spider-man,marvel,ps5,playstation,action | 60 | bol.com | n
+God of War Ragnarök (PS5) | Sony | gaming | ps5,playstation,action,mythology,adventure | 50 | bol.com | n
+Astro Bot (PS5) | Sony | gaming | ps5,playstation,platformer,family,cute | 60 | bol.com | n
+Gran Turismo 7 (PS5) | Sony | gaming | ps5,playstation,racing,cars,simulation | 50 | bol.com | n
+Ghost of Tsushima Director's Cut (PS5) | Sony | gaming | ps5,playstation,samurai,japan,open world | 50 | bol.com | n
+Elden Ring (PS5) | Bandai Namco | gaming | ps5,playstation,fantasy,rpg,challenging | 45 | bol.com | n
+Final Fantasy VII Rebirth (PS5) | Square Enix | gaming | ps5,playstation,rpg,final fantasy,fantasy | 50 | bol.com | n
+Hogwarts Legacy (PS5) | Warner Bros. | gaming | harry potter,ps5,playstation,magic,fan | 40 | bol.com | n
+Minecraft (PS4) | Mojang | gaming | minecraft,playstation,kids,building,creative | 25 | bol.com | n
+It Takes Two (PS5) | EA | gaming | ps5,co-op,couple,multiplayer,puzzle | 35 | bol.com | n
+Red Dead Redemption 2 (PS4) | Rockstar | gaming | playstation,western,open world,adventure | 30 | bol.com | n
+Grand Theft Auto V (PS5) | Rockstar | gaming | playstation,ps5,open world,action | 30 | bol.com | n
+Call of Duty: Black Ops 6 (PS5) | Activision | gaming | ps5,playstation,shooter,multiplayer | 60 | bol.com | n
+F1 25 (PS5) | EA Sports | gaming | formula 1,f1,racing,ps5,cars | 60 | bol.com | n
+NBA 2K25 (PS5) | 2K | gaming | basketball,nba,ps5,sports | 50 | bol.com | n
+Baldur's Gate 3 (PS5) | Larian Studios | gaming | ps5,rpg,fantasy,dungeons and dragons | 60 | bol.com | n
+Forza Horizon 5 (Xbox Series X) | Microsoft | gaming | xbox,racing,cars,open world | 40 | bol.com | n
+Starfield (Xbox Series X) | Bethesda | gaming | xbox,space,rpg,sci-fi | 40 | bol.com | n
+Xbox Game Pass Ultimate 3 Months | Microsoft | gaming | xbox,subscription,pc gaming,video game | 54 | bol.com | n
+PlayStation Plus Essential 12 Months | Sony | gaming | playstation,subscription,online,video game | 72 | bol.com | n
+PlayStation DualSense Edge Controller | Sony | gaming | playstation,ps5,controller,premium,competitive | 239 | Coolblue | n
+PlayStation DualSense Controller Cosmic Red | Sony | gaming | playstation,ps5,controller,colorful | 75 | Coolblue | n
+PlayStation Pulse Elite Headset | Sony | gaming | playstation,ps5,headset,audio | 149 | Coolblue | n
+PlayStation Pulse Explore Earbuds | Sony | gaming | playstation,ps5,earbuds,audio | 199 | Coolblue | n
+PlayStation 5 DualSense Charging Station | Sony | gaming | playstation,ps5,charger,practical | 35 | Coolblue | n
+Xbox Elite Wireless Controller Series 2 | Microsoft | gaming | xbox,controller,premium,competitive,pc gaming | 159 | Coolblue | n
+Xbox Wireless Headset | Microsoft | gaming | xbox,headset,audio,multiplayer | 99 | Coolblue | n
+Turtle Beach Stealth 600 Gen 3 Headset | Turtle Beach | gaming | headset,playstation,xbox,wireless,multiplayer | 99 | Coolblue | n
+# --- PC gaming ---
+Logitech G Pro X Superlight 2 Mouse | Logitech G | gaming | pc gaming,mouse,esports,competitive,premium | 149 | Coolblue | n
+Logitech G502 X Plus Mouse | Logitech G | gaming | pc gaming,mouse,rgb,wireless | 149 | Coolblue | n
+Logitech G305 Lightspeed Mouse | Logitech G | gaming | pc gaming,mouse,wireless,cheap,student | 39 | Coolblue | n
+Logitech G915 TKL Keyboard | Logitech G | gaming | pc gaming,keyboard,mechanical keyboard,rgb,premium | 199 | Coolblue | n
+Logitech G Pro X TKL Rapid Keyboard | Logitech G | gaming | pc gaming,keyboard,esports,competitive | 169 | Coolblue | n
+Logitech G435 Wireless Headset | Logitech G | gaming | pc gaming,headset,lightweight,teen,colorful | 59 | Coolblue | n
+Logitech G Pro X 2 Lightspeed Headset | Logitech G | gaming | pc gaming,headset,esports,premium | 249 | Coolblue | n
+Logitech G29 Driving Force Racing Wheel | Logitech G | gaming | racing,sim racing,f1,cars,playstation | 249 | Coolblue | n
+Logitech G923 Racing Wheel | Logitech G | gaming | racing,sim racing,f1,cars,premium | 349 | Coolblue | n
+Thrustmaster T248 Racing Wheel | Thrustmaster | gaming | racing,sim racing,f1,cars | 299 | Coolblue | n
+Razer DeathAdder V3 Mouse | Razer | gaming | pc gaming,mouse,esports,competitive | 79 | Coolblue | n
+Razer BlackWidow V4 Keyboard | Razer | gaming | pc gaming,keyboard,mechanical keyboard,rgb | 169 | Coolblue | n
+Razer Huntsman Mini Keyboard | Razer | gaming | pc gaming,keyboard,small,rgb | 119 | Coolblue | n
+Razer BlackShark V2 X Headset | Razer | gaming | pc gaming,headset,esports,cheap | 49 | Coolblue | n
+Razer Kraken Kitty V2 Headset | Razer | gaming | pc gaming,headset,cute,streaming,rgb | 99 | Coolblue | n
+Razer Kishi Ultra Mobile Controller | Razer | gaming | mobile gaming,phone,controller | 149 | Coolblue | n
+Razer Gigantus V2 XXL Mouse Pad | Razer | gaming | pc gaming,mouse pad,desk | 30 | Coolblue | n
+SteelSeries Arctis Nova Pro Wireless | SteelSeries | gaming | pc gaming,headset,premium,noise cancelling | 379 | Coolblue | n
+SteelSeries Arctis Nova 7 Wireless | SteelSeries | gaming | pc gaming,headset,wireless | 179 | Coolblue | n
+SteelSeries Apex Pro TKL Keyboard | SteelSeries | gaming | pc gaming,keyboard,esports,premium | 199 | Coolblue | n
+SteelSeries Rival 3 Mouse | SteelSeries | gaming | pc gaming,mouse,cheap,student | 35 | Coolblue | n
+HyperX Cloud III Headset | HyperX | gaming | pc gaming,headset,comfort | 99 | Coolblue | n
+HyperX Cloud Alpha Wireless | HyperX | gaming | pc gaming,headset,battery,wireless | 179 | Coolblue | n
+Corsair K70 RGB Pro Keyboard | Corsair | gaming | pc gaming,keyboard,mechanical keyboard,rgb | 159 | Coolblue | n
+Corsair HS80 RGB Wireless Headset | Corsair | gaming | pc gaming,headset,rgb | 149 | Coolblue | n
+Glorious Model O 2 Wireless Mouse | Glorious | gaming | pc gaming,mouse,lightweight,esports | 99 | Amazon.nl | n
+Wooting 60HE+ Keyboard | Wooting | gaming | pc gaming,keyboard,esports,competitive,dutch | 199 | Amazon.nl | n
+Secretlab Titan Evo Gaming Chair | Secretlab | gaming | pc gaming,chair,desk,ergonomic,premium | 549 | Amazon.nl | n
+Elgato HD60 X Capture Card | Elgato | gaming | streaming,content creator,capture card,console | 179 | Coolblue | n
+Samsung Odyssey G5 27 inch Gaming Monitor | Samsung | gaming | pc gaming,monitor,144hz,desk | 249 | Coolblue | n
+LG UltraGear 27GR75Q Gaming Monitor | LG | gaming | pc gaming,monitor,165hz,desk | 279 | Coolblue | n
+Steam Gift Card 20 EUR | Valve | gaming | gift card,steam,pc gaming,video game | 20 | bol.com | n
+Minecraft Java & Bedrock Edition for PC | Mojang | gaming | minecraft,pc gaming,kids,building,creative | 30 | bol.com | n
+Roblox Gift Card 25 EUR | Roblox | gaming | gift card,roblox,kids,video game | 25 | bol.com | n
+Fortnite V-Bucks Gift Card 2800 | Epic Games | gaming | gift card,fortnite,teen,video game | 23 | bol.com | n
+# --- Gaming lifestyle and merchandise ---
+Pac-Man Ghost Light | Paladone | gaming | retro gaming,lamp,decor,room,fan | 25 | bol.com | n
+Super Mario Question Block Light | Paladone | gaming | mario,nintendo,lamp,decor,room,fan | 30 | bol.com | n
+PlayStation Icons Light | Paladone | gaming | playstation,lamp,decor,room,teen | 25 | bol.com | n
+Minecraft Light-Up Torch | Paladone | kids-toys | minecraft,lamp,kids,room,fan | 25 | bol.com | n
+Minecraft Creeper Plush | Jinx | kids-toys | minecraft,plush,kids,fan | 20 | bol.com | n
+Zelda Hylian Shield Replica | PDP | gaming | zelda,nintendo,collector,fan,decor | 100 | Amazon.nl | n
+Nintendo Super Mario Monopoly | Hasbro | games-puzzles | mario,nintendo,board games,family,fan | 40 | bol.com | n
+Mario Kart Live: Home Circuit Mario Set | Nintendo | gaming | mario,nintendo,switch,racing,kids,rc car | 99 | bol.com | n
+The Art of The Legend of Zelda: Breath of the Wild Creating a Champion | Dark Horse | books | zelda,nintendo,art,artbook,collector | 40 | bol.com | n
+The Official Pokémon Encyclopedia | Scholastic | books | pokemon,kids,collector,reference | 20 | bol.com | n
+Minecraft Blockopedia | Mojang | books | minecraft,kids,reference,building | 25 | bol.com | n
+Minecraft Survival Guide for Beginners | Farshore | books | minecraft,kids,guide,beginner | 10 | bol.com | n
+Pokémon TCG Mega Evolution Elite Trainer Box | Pokémon | games-puzzles | pokemon,trading card,tcg,collector,card game | 60 | bol.com | n
+Pokémon TCG Surging Sparks Booster Display (36 packs) | Pokémon | games-puzzles | pokemon,trading card,tcg,collector,booster box | 180 | bol.com | n
+Pokémon TCG Journey Together Booster Bundle | Pokémon | games-puzzles | pokemon,trading card,tcg,collector | 35 | bol.com | n
+Pokémon TCG Destined Rivals Elite Trainer Box | Pokémon | games-puzzles | pokemon,trading card,tcg,collector | 65 | bol.com | n
+Pokémon TCG Black Bolt Elite Trainer Box | Pokémon | games-puzzles | pokemon,trading card,tcg,collector | 60 | bol.com | n
+Pokémon TCG Scarlet & Violet 151 Ultra-Premium Collection | Pokémon | games-puzzles | pokemon,trading card,tcg,collector,premium | 200 | bol.com | n
+Pokémon TCG Charizard ex Premium Collection | Pokémon | games-puzzles | pokemon,trading card,tcg,charizard,collector | 50 | bol.com | n
+Pokémon TCG Pikachu ex Box | Pokémon | games-puzzles | pokemon,trading card,tcg,pikachu,kids | 25 | bol.com | n
+Pokémon TCG 3-Pack Blister | Pokémon | games-puzzles | pokemon,trading card,tcg,cheap,small | 15 | bol.com | n
+Pokémon TCG Mini Tin | Pokémon | games-puzzles | pokemon,trading card,tcg,cheap,small,kids | 10 | bol.com | n
+Pokémon TCG Stacking Tin | Pokémon | games-puzzles | pokemon,trading card,tcg,collector | 25 | bol.com | n
+Pokémon TCG Ultra-Premium Collection Mew | Pokémon | games-puzzles | pokemon,trading card,tcg,collector,premium | 150 | Amazon.nl | n
+Pokémon TCG League Battle Deck | Pokémon | games-puzzles | pokemon,trading card,tcg,competitive,card game | 30 | bol.com | n
+Pokémon TCG Trainer's Toolkit | Pokémon | games-puzzles | pokemon,trading card,tcg,deck building | 35 | bol.com | n
+Pokémon Center Pikachu Plush 20 cm | Pokémon | kids-toys | pokemon,plush,pikachu,cute,kids | 20 | bol.com | n
+Pokémon Eevee Plush 20 cm | Jazwares | kids-toys | pokemon,plush,eevee,cute,kids | 20 | bol.com | n
+Pokémon Snorlax Plush 60 cm | Jazwares | kids-toys | pokemon,plush,snorlax,cute,big | 60 | bol.com | n
+Pokémon Gengar Plush | Jazwares | kids-toys | pokemon,plush,gengar,spooky,collector | 25 | bol.com | n
+Pokémon Battle Figure 8-Pack | Jazwares | kids-toys | pokemon,figures,kids,collector | 30 | bol.com | n
+Pokémon Clip 'N' Go Poké Ball Belt Set | Jazwares | kids-toys | pokemon,kids,roleplay,poke ball | 25 | bol.com | n
+Pokémon Deluxe Trainer Kit | Jazwares | kids-toys | pokemon,kids,figures,roleplay | 30 | bol.com | n
+Pokémon Select Evolution 3-Pack Figures | Jazwares | kids-toys | pokemon,figures,collector,evolution | 25 | bol.com | n
+LEGO-compatible Pokémon Mini Building Blocks | Generic | kids-toys | pokemon,building,small,cheap,collector | 10 | AliExpress | n
+MEGA Pokémon Poké Ball Collection | MEGA | creative-hobby | pokemon,building,collector,poke ball | 15 | bol.com | n
+MEGA Pokémon Motion Pikachu | MEGA | creative-hobby | pokemon,building,collector,adult hobby,premium | 200 | bol.com | n
+MEGA Pokémon Build & Show Charizard | MEGA | creative-hobby | pokemon,building,charizard,collector | 50 | bol.com | n
+Pokémon Monopoly | Hasbro | games-puzzles | pokemon,board games,family,kids | 40 | bol.com | n
+Pokémon Trading Card Storage Box with Dividers | Ultra PRO | games-puzzles | pokemon,trading card,storage,collector | 15 | bol.com | n
+Dragon Shield Matte Card Sleeves (100) | Dragon Shield | games-puzzles | trading card,tcg,sleeves,pokemon,magic | 12 | bol.com | n
+Ultra PRO Toploaders 3x4 (25) | Ultra PRO | games-puzzles | trading card,tcg,collector,pokemon | 6 | bol.com | n
+Pokémon Pikachu Kigurumi Onesie | Sazac | accessories | pokemon,onesie,pikachu,cosy,party | 50 | bol.com | y
+Pokémon Poké Ball Mug | Paladone | kitchen | pokemon,mug,fan,small | 15 | bol.com | n
+Pokémon Kanto Region Map Poster | GB eye | home-decor | pokemon,poster,room,fan | 10 | bol.com | n
+Pokémon Poké Ball Lamp | Teknofun | home-decor | pokemon,lamp,room,fan,kids | 30 | bol.com | n
+Pokémon Cookbook: Easy & Fun Recipes | Viz Media | books | pokemon,cooking,kids,baking | 15 | bol.com | n
+Pokémon Adventures Manga Volume 1 | Viz Media | books | pokemon,manga,kids,comics | 10 | bol.com | n
+Pokémon Go Plus + | Nintendo | gaming | pokemon,pokemon go,gadget,sleep,walking | 55 | bol.com | n
