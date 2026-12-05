@@ -59,7 +59,7 @@ function ProductImage({ rec, size }: { rec: Recommendation; size: "large" | "car
   const [broken, setBroken] = useState(false);
   const photo = p.imageUrl && !broken ? p.imageUrl : null;
   const box = {
-    large: "aspect-[4/3] md:aspect-auto md:h-full md:min-h-72",
+    large: "aspect-[4/3] md:aspect-auto md:h-full md:min-h-80",
     card: "hidden aspect-[4/3] sm:flex",
     thumb: "h-24 w-24 shrink-0 rounded-btn border border-line sm:hidden",
   }[size];
@@ -79,7 +79,7 @@ function ProductImage({ rec, size }: { rec: Recommendation; size: "large" | "car
           loading="lazy"
           referrerPolicy="no-referrer"
           onError={() => setBroken(true)}
-          className={`h-full w-full object-contain ${size === "thumb" ? "p-1.5" : "p-5"}`}
+          className={`absolute inset-0 h-full w-full object-contain ${size === "thumb" ? "p-1.5" : "p-6"}`}
         />
       ) : (
         <span className={`drop-shadow-md ${large ? "text-8xl" : size === "thumb" ? "text-5xl" : "text-6xl"}`}>{productEmoji(p)}</span>
