@@ -5,13 +5,10 @@
  * bg-page, bg-surface, text-ink, text-muted, bg-brand, text-brand, bg-accent,
  * border-line, rounded-card and rounded-btn.
  *
- * The whole look comes from the logo: each theme below takes its colours,
- * corner shapes and fonts from one logo. <html data-theme="..."> picks one.
+ * The whole look comes from the logo (src/components/Logo.tsx): pine green like a
+ * calm real shop, tangerine for "the match", the tag's soft corners, Bricolage + DM Sans.
  */
-
-/* Pine & Tangerine: the gift-tag logo. Calm green like a real shop, orange for "the match". */
-:root,
-[data-theme="pine"] {
+:root {
   --page: #f6f3ec;
   --surface: #ffffff;
   --surface-2: #eee9dd;
@@ -33,56 +30,6 @@
   --font-body: var(--font-dmsans), system-ui, sans-serif;
   --display-weight: 800;
   --display-tracking: -0.02em;
-}
-
-/* Berry & Butter: the bow-heart logo. Warm and personal, like a gift boutique. */
-[data-theme="berry"] {
-  --page: #fff8f3;
-  --surface: #ffffff;
-  --surface-2: #fbede5;
-  --ink: #2a1520;
-  --muted: #7a5f69;
-  --line: #f0ddd4;
-  --brand: #a3214f;
-  --brand-hover: #861a40;
-  --brand-ink: #ffffff;
-  --brand-soft: #fce8ef;
-  --accent: #f2b33d;
-  --accent-ink: #3a2500;
-  --accent-soft: #fff5dd;
-  --success: #2f7a4a;
-  --success-soft: #ebf6ee;
-  --r-card: 22px;
-  --r-btn: 999px;
-  --display-font: var(--font-fraunces), Georgia, serif;
-  --font-body: var(--font-manrope), system-ui, sans-serif;
-  --display-weight: 700;
-  --display-tracking: -0.01em;
-}
-
-/* Cobalt & Sun: the box logo. Bold and direct, like a big web shop. */
-[data-theme="cobalt"] {
-  --page: #f2f4f8;
-  --surface: #ffffff;
-  --surface-2: #e6eaf2;
-  --ink: #111a2e;
-  --muted: #586179;
-  --line: #d9dee8;
-  --brand: #1d3fd1;
-  --brand-hover: #1733ab;
-  --brand-ink: #ffffff;
-  --brand-soft: #e6ebfc;
-  --accent: #ffc233;
-  --accent-ink: #111a2e;
-  --accent-soft: #fff6dc;
-  --success: #12804a;
-  --success-soft: #e7f6ee;
-  --r-card: 8px;
-  --r-btn: 6px;
-  --display-font: var(--font-archivo), system-ui, sans-serif;
-  --font-body: var(--font-archivo), system-ui, sans-serif;
-  --display-weight: 800;
-  --display-tracking: -0.015em;
 }
 
 @theme inline {
@@ -126,14 +73,3 @@ h2 {
   font-weight: var(--display-weight);
 }
 
-/* Show only the logo that belongs to the active theme. */
-.logo-pine,
-.logo-berry,
-.logo-cobalt {
-  display: none;
-}
-[data-theme="pine"] .logo-pine,
-[data-theme="berry"] .logo-berry,
-[data-theme="cobalt"] .logo-cobalt {
-  display: flex;
-}
