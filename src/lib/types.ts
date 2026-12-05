@@ -47,6 +47,21 @@ export const ProductSchema = z.object({
   shipsTo: z.array(z.string().length(2)),
   /** ISO country codes where the shop has physical stores, so it can be bought in person. */
   inStoreCountries: z.array(z.string().length(2)).default([]),
+  /**
+   * Real customer review score, only when a live store feed supplies it
+   * (e.g. bol.com's Catalog API ratings). The hand-made catalog has none,
+   * and we never estimate or invent one.
+   */
+  rating: z
+    .object({
+      /** Average stars, 0 to 5. */
+      stars: z.number().min(0).max(5),
+      /** How many reviews the average is based on. */
+      count: z.number().int().min(0),
+      /** Where the score comes from, e.g. "bol.com". */
+      source: z.string().min(1),
+    })
+    .nullish(),
   /** Whether the item is clothing (needs sizes). */
   isClothing: z.boolean(),
 });

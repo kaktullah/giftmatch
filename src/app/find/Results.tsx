@@ -8,18 +8,9 @@ import { SiteHeader } from "@/components/ui";
 import { buyOptions } from "@/lib/filters";
 import { findStoreUrl } from "@/lib/stores";
 import type { ApiResult } from "./Wizard";
-import { CATEGORY_EMOJI, CATEGORY_LABELS, TAG_EMOJI, CATEGORY_TINT, OCCASION_ICONS, OCCASION_LABELS, RELATIONSHIP_LABELS } from "./labels";
-
-function sendFeedback(requestId: string | null, productId: string, type: "click" | "more_like_this" | "not_this") {
-  if (!requestId) return;
-  // keepalive lets the request finish even when the user leaves for the shop.
-  fetch("/api/feedback", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ requestId, productId, type }),
-    keepalive: true,
-  }).catch(() => {});
-}
+import { CATEGORY_LABELS, OCCASION_ICONS, OCCASION_LABELS, RELATIONSHIP_LABELS } from "./labels";
+import { Price, ProductImage, sendFeedback } from "./productBits";
+import { CompareSheet } from "./Compare";
 
 /** Rough arrival date from the store's usual delivery time. */
 function expectedArrival(deliveryDays: number): string {
@@ -29,70 +20,12 @@ function expectedArrival(deliveryDays: number): string {
   return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
 }
 
-function formatPrice(eur: number): { whole: string; cents: string } {
-  const [whole, cents] = eur.toFixed(2).split(".");
-  return { whole, cents };
-}
-
-function Price({ p, large, className = "" }: { p: Product; large?: boolean; className?: string }) {
-  const price = formatPrice(p.priceEur);
-  return (
-    <div className={`flex items-baseline gap-2 ${className}`}>
-      <span className={`font-extrabold tracking-tight ${large ? "text-3xl" : "text-2xl"}`}>
-        {p.priceIsApproximate && <span className="mr-0.5 text-base font-semibold text-muted">≈</span>}€{price.whole}
-        <sup className="text-xs font-bold">{price.cents === "00" ? "" : `,${price.cents}`}</sup>
-      </span>
-      <span className="text-sm text-muted">at {p.store}</span>
-    </div>
-  );
-}
-
-/** Picture for a product without a photo: a specific icon from its tags, else its category icon. */
-function productEmoji(p: Product): string {
-  for (const t of p.tags) if (TAG_EMOJI[t]) return TAG_EMOJI[t];
-  return CATEGORY_EMOJI[p.category] ?? "🎁";
-}
-
-function ProductImage({ rec, size }: { rec: Recommendation; size: "large" | "card" | "thumb" }) {
-  const p = rec.product;
-  const large = size === "large";
-  const [broken, setBroken] = useState(false);
-  const photo = p.imageUrl && !broken ? p.imageUrl : null;
-  const box = {
-    large: "aspect-[4/3] md:aspect-auto md:h-full md:min-h-80",
-    card: "hidden aspect-[4/3] sm:flex",
-    thumb: "h-24 w-24 shrink-0 rounded-btn border border-line sm:hidden",
-  }[size];
-  return (
-    <div
-      className={`relative flex items-center justify-center overflow-hidden ${
-        photo ? "bg-white" : `bg-gradient-to-br ${CATEGORY_TINT[p.category] ?? "from-neutral-100 to-neutral-200"}`
-      } ${box}`}
-      aria-hidden
-    >
-      {photo ? (
-        // Shown straight from the shop's own image server; we never copy the photo.
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
-          src={photo}
-          alt=""
-          loading="lazy"
-          referrerPolicy="no-referrer"
-          onError={() => setBroken(true)}
-          className={`absolute inset-0 h-full w-full object-contain ${size === "thumb" ? "p-1.5" : "p-6"}`}
-        />
-      ) : (
-        <span className={`drop-shadow-md ${large ? "text-8xl" : size === "thumb" ? "text-5xl" : "text-6xl"}`}>{productEmoji(p)}</span>
-      )}
-    </div>
-  );
-}
-
 function ProductCard({
   rec,
   requestId,
   onMore,
   onNot,
+  onCompare,
   disabled,
   badge,
   large,
@@ -103,6 +36,7 @@ function ProductCard({
   requestId: string | null;
   onMore: () => void;
   onNot: () => void;
+  onCompare: () => void;
   disabled: boolean;
   badge?: { text: string; className: string };
   large?: boolean;
@@ -119,10 +53,10 @@ function ProductCard({
           {badge.text}
         </span>
       )}
-      <ProductImage rec={rec} size={large ? "large" : "card"} />
+      <ProductImage p={p} size={large ? "large" : "card"} />
       <div className="flex flex-1 flex-col gap-3 p-4">
         <div className="flex gap-3">
-          {!large && <ProductImage rec={rec} size="thumb" />}
+          {!large && <ProductImage p={p} size="thumb" />}
           <div className="flex min-w-0 flex-col gap-1">
             <span className="text-xs font-medium uppercase tracking-wide text-muted">
               {CATEGORY_LABELS[p.category] ?? p.category} · {p.brand}
@@ -192,6 +126,13 @@ function ProductCard({
               👎 Not this
             </button>
           </div>
+          <button
+            type="button"
+            onClick={onCompare}
+            className="text-center text-sm font-medium text-brand underline underline-offset-4 hover:text-brand-hover"
+          >
+            ⚖️ Compare with similar products
+          </button>
         </div>
       </div>
     </article>
@@ -215,8 +156,12 @@ export function Results({
 }) {
   const [liked, setLiked] = useState<string[]>([]);
   const [disliked, setDisliked] = useState<string[]>([]);
+  // The product whose same-kind alternatives are shown; opens when the user likes something.
+  const [comparing, setComparing] = useState<Product | null>(null);
 
-  const more = (id: string) => {
+  const more = (p: Product) => {
+    const id = p.id;
+    setComparing(p);
     sendFeedback(result.requestId, id, "more_like_this");
     const next = [...new Set([...liked, id])];
     setLiked(next);
@@ -243,8 +188,9 @@ export function Results({
       rec={rec}
       requestId={result.requestId}
       disabled={loading}
-      onMore={() => more(rec.product.id)}
+      onMore={() => more(rec.product)}
       onNot={() => not(rec.product.id)}
+      onCompare={() => setComparing(rec.product)}
       how={how(rec)}
       {...extra}
     />
@@ -332,6 +278,15 @@ export function Results({
           </div>
         )}
       </main>
+      {comparing && (
+        <CompareSheet
+          product={comparing}
+          country={intake.country}
+          budgetMaxEur={intake.budgetMaxEur}
+          requestId={result.requestId}
+          onClose={() => setComparing(null)}
+        />
+      )}
     </div>
   );
 }
