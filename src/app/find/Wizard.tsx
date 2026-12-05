@@ -360,7 +360,7 @@ export function Wizard({ initialRelationship }: { initialRelationship?: Intake["
           )}
         </section>
 
-        {error && <p role="alert" className="rounded-btn bg-red-50 p-3 text-sm font-medium text-red-700 dark:bg-red-950 dark:text-red-300">{error}</p>}
+        {error && <p role="alert" className="rounded-btn bg-red-50 p-3 text-sm font-medium text-red-700">{error}</p>}
       </main>
 
       <footer className="sticky bottom-0 border-t border-line bg-surface/95 backdrop-blur">
