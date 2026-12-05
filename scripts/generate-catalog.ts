@@ -20,6 +20,11 @@ const lines = readFileSync(join(root, "data/catalog-source.txt"), "utf8")
   .map((l) => l.trim())
   .filter((l) => l && !l.startsWith("#"));
 
+// Product photos, keyed by exact product title. These are the shop's own image
+// URLs (bol.com / Decathlon CDN), shown directly from the shop, never copied
+// into this repo. Products without a match show an illustration instead.
+const images: Record<string, string> = JSON.parse(readFileSync(join(root, "data/product-images.json"), "utf8"));
+
 const seen = new Set<string>();
 const products: Product[] = lines.map((line, i) => {
   const parts = line.split("|").map((s) => s.trim());
@@ -41,7 +46,7 @@ const products: Product[] = lines.map((line, i) => {
     store,
     provider: "catalog",
     url: info.searchUrl(encodeURIComponent(title)),
-    imageUrl: null,
+    imageUrl: images[title] ?? null,
     inStock: true,
     deliveryDays: info.deliveryDays,
     shipsTo: info.shipsTo,
@@ -51,4 +56,6 @@ const products: Product[] = lines.map((line, i) => {
 });
 
 writeFileSync(join(root, "data/catalog.json"), JSON.stringify(products, null, 2) + "\n");
-console.log(`Wrote ${products.length} products to data/catalog.json`);
+const unused = Object.keys(images).filter((t) => !products.some((p) => p.title === t));
+if (unused.length) throw new Error(`product-images.json has titles not in the catalog: ${unused.join(", ")}`);
+console.log(`Wrote ${products.length} products to data/catalog.json (${products.filter((p) => p.imageUrl).length} with photos)`);

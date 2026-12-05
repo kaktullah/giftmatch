@@ -1,8 +1,9 @@
 "use client";
 
-import Link from "next/link";
+import { Logo } from "./Logo";
 import type { ReactNode } from "react";
 
+export { Logo };
 export { inputClass, primaryButton, secondaryButton } from "./styles";
 
 export function Chip({ selected, onClick, children }: { selected: boolean; onClick: () => void; children: ReactNode }) {
@@ -11,7 +12,7 @@ export function Chip({ selected, onClick, children }: { selected: boolean; onCli
       type="button"
       onClick={onClick}
       aria-pressed={selected}
-      className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition ${
+      className={`inline-flex items-center gap-1.5 rounded-btn border px-4 py-2 text-sm font-medium transition ${
         selected
           ? "border-brand bg-brand-soft text-brand"
           : "border-line bg-surface text-ink hover:border-muted"
@@ -40,7 +41,7 @@ export function OptionCard({
       type="button"
       onClick={onClick}
       aria-pressed={selected}
-      className={`flex flex-col items-center gap-1.5 rounded-2xl border-2 px-2 py-3 text-center text-sm font-medium transition ${
+      className={`flex flex-col items-center gap-1.5 rounded-card border-2 px-2 py-3 text-center text-sm font-medium transition ${
         selected ? "border-brand bg-brand-soft text-brand" : "border-line bg-surface hover:border-muted"
       }`}
     >
@@ -72,7 +73,7 @@ export function StyleSlider({
   onChange: (v: number) => void;
 }) {
   return (
-    <div className="flex flex-col gap-1 rounded-2xl border border-line bg-surface p-4">
+    <div className="flex flex-col gap-1 rounded-card border border-line bg-surface p-4">
       <input
         type="range"
         min={0}
@@ -88,17 +89,6 @@ export function StyleSlider({
         <span>{right}</span>
       </div>
     </div>
-  );
-}
-
-export function Logo() {
-  return (
-    <Link href="/" className="flex items-center gap-2 text-lg font-bold tracking-tight">
-      <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand text-base text-brand-ink" aria-hidden>
-        🎁
-      </span>
-      GiftMatch
-    </Link>
   );
 }
 
