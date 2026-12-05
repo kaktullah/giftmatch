@@ -89,3 +89,26 @@ No settings are needed: without `ANTHROPIC_API_KEY` it runs in demo mode, and wi
 `DATABASE_URL` it simply skips logging (SQLite files don't persist on Vercel; use a hosted
 database such as Turso or Postgres later). To turn on the AI, add `ANTHROPIC_API_KEY` under
 **Project → Settings → Environment Variables** and redeploy.
+
+## Protection against abuse
+
+Every AI search costs a little money, so `/api/recommend` is guarded (code in `src/lib/guard/`):
+
+| Check | What happens |
+| --- | --- |
+| Request from another website, or body over 16 KB | Refused (403 / 413) |
+| Vercel BotID (free basic check, invisible to people) says "bot" | Refused (403) |
+| More than 20 searches from one visitor in 10 minutes | "Please wait a few minutes" (429) |
+| More than 12 AI searches per hour / 30 per day from one visitor | That visitor gets the free rule-based results |
+| Site-wide: 300 AI searches or €3 of AI cost in one day (UTC) | Everyone gets rule-based results until tomorrow |
+
+Visitors are counted by a hash of their IP address; raw IPs are never stored. All numbers can
+be changed with the `LIMIT_*` variables in `.env.example`, no code change needed.
+
+**Shared counters on Vercel:** Vercel runs several servers, and each keeps its own counts in
+memory. For exact limits, open the project on Vercel → **Storage** (or **Marketplace**) →
+**Upstash for Redis** → free plan → connect it to the project, then redeploy. That adds
+`KV_REST_API_URL` and `KV_REST_API_TOKEN` automatically.
+
+**Backstop:** also set a monthly spend limit in the Claude Console (Settings → Limits) so the
+API key itself can never cost more than you chose.

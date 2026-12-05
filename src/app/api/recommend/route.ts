@@ -8,6 +8,10 @@ import { aiRecommend } from "@/lib/ai/pipeline";
 import { AnthropicLlm, type Usage } from "@/lib/ai/llm";
 import { costEur } from "@/lib/ai/cost";
 import { prisma } from "@/lib/db";
+import { getCounterStore } from "@/lib/guard/store";
+import { decideSearch, limitsFromEnv, recordAiCost, visitorId } from "@/lib/guard/limits";
+import { isCrossSite, readJsonLimited } from "@/lib/guard/request";
+import { isLikelyBot } from "@/lib/guard/botcheck";
 
 const BodySchema = z.object({
   intake: IntakeSchema,
@@ -18,10 +22,28 @@ const BodySchema = z.object({
 
 export async function POST(req: Request) {
   const started = Date.now();
-  const parsed = BodySchema.safeParse(await req.json().catch(() => null));
+  // 1. Cheap request checks before doing any work.
+  if (isCrossSite(req)) return NextResponse.json({ error: "forbidden" }, { status: 403 });
+  const body = await readJsonLimited(req);
+  if (body === "too_large") return NextResponse.json({ error: "too_large" }, { status: 413 });
+  const parsed = BodySchema.safeParse(body);
   if (!parsed.success) {
     return NextResponse.json({ error: "invalid_input", issues: parsed.error.issues }, { status: 400 });
   }
+  if (await isLikelyBot()) return NextResponse.json({ error: "bot_detected" }, { status: 403 });
+
+  // 2. Rate limits and the daily AI budget. Over a visitor or daily limit the
+  //    search still works, but with the free rule-based (demo) matching.
+  const store = getCounterStore();
+  const decision = await decideSearch(store, visitorId(req.headers), !isDemoMode(), limitsFromEnv());
+  if (decision.action === "block") {
+    return NextResponse.json(
+      { error: "too_many_searches", retryAfterSec: decision.retryAfterSec },
+      { status: 429, headers: { "Retry-After": String(decision.retryAfterSec) } },
+    );
+  }
+  const limitedReason = decision.action === "demo" && decision.reason !== "no_api_key" ? decision.reason : null;
+  if (limitedReason) console.info(`[recommend] AI skipped: ${limitedReason}`);
 
   const profile = buildProfile(parsed.data.intake);
   const provider = getProductProvider();
@@ -32,7 +54,8 @@ export async function POST(req: Request) {
   let promptVersion = "demo-v1";
   let error: string | null = null;
   let result;
-  if (isDemoMode()) {
+  if (decision.action !== "ai") {
+    if (limitedReason) mode = "demo-limited";
     result = await demoRecommend(profile, provider, feedback);
   } else {
     try {
@@ -55,6 +78,7 @@ export async function POST(req: Request) {
   const inputTokens = usage.reduce((s, u) => s + u.inputTokens, 0);
   const outputTokens = usage.reduce((s, u) => s + u.outputTokens, 0);
   const cost = costEur(usage);
+  if (cost > 0) await recordAiCost(store, cost);
   if (usage.length) console.info(`[recommend] tokens in=${inputTokens} out=${outputTokens} cost=€${cost.toFixed(4)}`);
 
   // Anonymised logging. A logging failure must never break the user's results.
@@ -91,5 +115,5 @@ export async function POST(req: Request) {
     console.warn("[recommend] logging failed", err);
   }
 
-  return NextResponse.json({ requestId, mode, items: result.items, wildcard: result.wildcard, filteredOut: result.filteredOut });
+  return NextResponse.json({ requestId, mode, limited: limitedReason !== null, items: result.items, wildcard: result.wildcard, filteredOut: result.filteredOut });
 }

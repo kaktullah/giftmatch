@@ -202,12 +202,14 @@ export function Results({
   result,
   intake,
   loading,
+  error,
   onFeedback,
   onRestart,
 }: {
   result: ApiResult;
   intake: Intake;
   loading: boolean;
+  error?: string | null;
   onFeedback: (f: { liked: string[]; disliked: string[] }) => void;
   onRestart: () => void;
 }) {
@@ -272,9 +274,18 @@ export function Results({
             <span className="rounded-btn border border-line bg-surface px-3 py-1">📅 needed by {neededBy}</span>
           </div>
           <p className="text-xs text-muted">
-            {result.mode === "ai" ? "" : "Demo mode: ideas are matched by simple rules, without AI. "}
+            {result.mode === "ai"
+              ? ""
+              : result.limited
+                ? "Our AI is taking a short break, so these ideas are matched by simple rules. "
+                : "Demo mode: ideas are matched by simple rules, without AI. "}
             Prices are approximate, check the price at the store.
           </p>
+          {error && (
+            <p role="alert" className="rounded-btn border border-line bg-surface px-3 py-2 text-sm font-semibold">
+              {error}
+            </p>
+          )}
         </div>
 
         {!top ? (

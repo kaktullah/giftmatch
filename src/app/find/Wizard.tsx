@@ -62,7 +62,7 @@ const STEP_COPY: Record<(typeof STEPS)[number], { title: string; sub: string }> 
   Avoid: { title: "Anything to avoid?", sub: "Skip things they already have or don't want." },
 };
 
-export type ApiResult = RecommendResult & { requestId: string | null; mode: string };
+export type ApiResult = RecommendResult & { requestId: string | null; mode: string; limited?: boolean };
 
 export function Wizard({ initialRelationship }: { initialRelationship?: Intake["relationship"] }) {
   const [step, setStep] = useState(0);
@@ -120,6 +120,12 @@ export function Wizard({ initialRelationship }: { initialRelationship?: Intake["
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ intake: input, feedback }),
       });
+      if (res.status === 429) {
+        const { retryAfterSec } = (await res.json().catch(() => ({}))) as { retryAfterSec?: number };
+        const minutes = Math.max(1, Math.ceil((retryAfterSec ?? 600) / 60));
+        setError(`You've searched a lot in a short time. Please wait about ${minutes} minute${minutes === 1 ? "" : "s"} and try again.`);
+        return;
+      }
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setResult((await res.json()) as ApiResult);
     } catch {
@@ -148,6 +154,7 @@ export function Wizard({ initialRelationship }: { initialRelationship?: Intake["
         result={result}
         intake={intake}
         loading={loading}
+        error={error}
         onFeedback={(feedback) => fetchResults(intake, feedback)}
         onRestart={() => {
           setResult(null);
