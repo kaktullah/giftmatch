@@ -22,12 +22,16 @@ const FEATURED_CATEGORIES = [
 export default function Home() {
   const products = new CatalogProvider().all();
   const stores = [...new Set(products.map((p) => p.store))];
+  // One real product photo per category tile (the first product in it that has one).
+  const categoryPhoto: Record<string, string | undefined> = Object.fromEntries(
+    FEATURED_CATEGORIES.map((c) => [c, products.find((p) => p.category === c && p.imageUrl)?.imageUrl ?? undefined]),
+  );
 
   return (
     <>
       <SiteHeader
         right={
-          <Link href="/find" className="rounded-full bg-brand px-4 py-2 text-sm font-semibold text-brand-ink hover:bg-brand-hover">
+          <Link href="/find" className="rounded-btn bg-brand px-4 py-2 text-sm font-semibold text-brand-ink hover:bg-brand-hover">
             Find a gift
           </Link>
         }
@@ -37,11 +41,11 @@ export default function Home() {
         {/* Hero: the one thing that matters most */}
         <section className="mx-auto grid max-w-5xl items-center gap-8 px-4 pb-10 pt-8 md:grid-cols-2 md:pt-16">
           <div className="flex flex-col gap-5">
-            <span className="w-fit rounded-full bg-brand-soft px-3 py-1 text-sm font-semibold text-brand">
+            <span className="w-fit rounded-btn bg-accent-soft px-3 py-1 text-sm font-semibold text-accent-ink">
               Free · No sign-up · 2 minutes
             </span>
             <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
-              Find a gift they&apos;ll <span className="text-brand">actually love.</span>
+              Find a gift they&apos;ll <span className="text-brand underline decoration-accent decoration-4 underline-offset-8">actually love.</span>
             </h1>
             <p className="text-lg text-muted">
               Answer a few quick questions about the person. We pick real gifts you can buy today, within your budget, each
@@ -59,7 +63,7 @@ export default function Home() {
               <strong className="text-ink">{products.length}+</strong> real products from {stores.slice(0, 4).join(", ")} and more
             </p>
           </div>
-          <HeroArt />
+          <HeroArt products={products} />
         </section>
 
         {/* Who is it for */}
@@ -74,7 +78,7 @@ export default function Home() {
                 <Link
                   key={r}
                   href={`/find?for=${r}`}
-                  className="flex flex-col items-center gap-2 rounded-2xl border border-line bg-page px-1 py-4 text-center text-xs font-semibold transition hover:-translate-y-0.5 hover:border-brand hover:shadow-md sm:text-sm"
+                  className="flex flex-col items-center gap-2 rounded-card border border-line bg-page px-1 py-4 text-center text-xs font-semibold transition hover:-translate-y-0.5 hover:border-brand hover:shadow-md sm:text-sm"
                 >
                   <span className="text-3xl sm:text-4xl" aria-hidden>{RELATIONSHIP_ICONS[r]}</span>
                   {RELATIONSHIP_LABELS[r]}
@@ -89,12 +93,9 @@ export default function Home() {
           <h2 className="text-2xl font-bold tracking-tight md:text-3xl">How it works</h2>
           <ol className="grid gap-4 md:grid-cols-3">
             {STEPS.map((s, i) => (
-              <li key={s.title} className="flex gap-4 rounded-2xl border border-line bg-surface p-5 md:flex-col">
-                <span className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-brand-soft text-3xl" aria-hidden>
-                  {s.icon}
-                  <span className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-brand text-xs font-bold text-brand-ink">
-                    {i + 1}
-                  </span>
+              <li key={s.title} className="flex gap-4 rounded-card border border-line bg-surface p-5 md:flex-col">
+                <span className="font-display flex h-14 w-14 shrink-0 items-center justify-center rounded-card bg-accent-soft text-3xl font-extrabold text-brand" aria-hidden>
+                  {i + 1}
                 </span>
                 <div className="flex flex-col gap-1">
                   <h3 className="font-bold">{s.title}</h3>
@@ -113,10 +114,15 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-3 gap-3 sm:grid-cols-4 md:grid-cols-6">
             {FEATURED_CATEGORIES.map((c) => (
-              <div key={c} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface">
-                <div className={`flex aspect-[4/3] items-center justify-center bg-gradient-to-br text-4xl ${CATEGORY_TINT[c]}`} aria-hidden>
-                  {CATEGORY_EMOJI[c]}
-                </div>
+              <div key={c} className="flex flex-col overflow-hidden rounded-card border border-line bg-surface">
+                {categoryPhoto[c] ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={categoryPhoto[c]} alt="" referrerPolicy="no-referrer" className="aspect-[4/3] w-full bg-white object-contain p-2" />
+                ) : (
+                  <div className={`flex aspect-[4/3] items-center justify-center bg-gradient-to-br text-4xl ${CATEGORY_TINT[c]}`} aria-hidden>
+                    {CATEGORY_EMOJI[c]}
+                  </div>
+                )}
                 <span className="px-2 py-2 text-center text-xs font-semibold sm:text-sm">{CATEGORY_LABELS[c]}</span>
               </div>
             ))}
@@ -144,11 +150,10 @@ export default function Home() {
 
         {/* Final call to action */}
         <section className="mx-auto max-w-5xl px-4 py-12">
-          <div className="flex flex-col items-center gap-4 rounded-3xl bg-brand px-6 py-10 text-center text-brand-ink">
-            <span className="text-5xl" aria-hidden>🎁</span>
+          <div className="flex flex-col items-center gap-4 rounded-card bg-brand px-6 py-10 text-center text-brand-ink">
             <h2 className="text-2xl font-extrabold tracking-tight md:text-3xl">Ready to find the perfect gift?</h2>
             <p className="max-w-md opacity-90">It&apos;s free and takes about two minutes. No account needed.</p>
-            <Link href="/find" className="rounded-full bg-surface px-8 py-4 text-lg font-bold text-ink shadow-md hover:opacity-90">
+            <Link href="/find" className="rounded-btn bg-surface px-8 py-4 text-lg font-bold text-ink shadow-md hover:opacity-90">
               Start now →
             </Link>
           </div>
