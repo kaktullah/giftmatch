@@ -222,7 +222,9 @@ export function Results({
           <p className="text-xs text-muted">
             {result.mode === "ai"
               ? ""
-              : result.limited
+              : result.captchaFailed
+                ? "We couldn't confirm you're human, so these ideas are matched by simple rules. Search again for AI picks. "
+                : result.limited
                 ? "Our AI is taking a short break, so these ideas are matched by simple rules. "
                 : "Demo mode: ideas are matched by simple rules, without AI. "}
             Prices are approximate, check the price at the store.
