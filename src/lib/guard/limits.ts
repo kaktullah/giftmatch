@@ -33,16 +33,22 @@ export function limitsFromEnv(): Limits {
   };
 }
 
+/** The visitor's IP address as Vercel reports it. Never stored. */
+export function clientIp(headers: Headers): string | undefined {
+  return (
+    headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() ||
+    headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    headers.get("x-real-ip")?.trim() ||
+    undefined
+  );
+}
+
 /**
  * Anonymous visitor id: a hash of the IP address, so raw IPs are never stored.
  * On Vercel the first x-forwarded-for entry is set by Vercel itself and can't be spoofed.
  */
 export function visitorId(headers: Headers): string {
-  const ip =
-    headers.get("x-vercel-forwarded-for")?.split(",")[0]?.trim() ||
-    headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-    headers.get("x-real-ip")?.trim() ||
-    "unknown";
+  const ip = clientIp(headers) ?? "unknown";
   const salt = process.env.VISITOR_SALT ?? "giftmatch";
   return createHash("sha256").update(`${salt}:${ip}`).digest("hex").slice(0, 24);
 }

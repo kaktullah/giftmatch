@@ -9,7 +9,8 @@ import { AnthropicLlm, type Usage } from "@/lib/ai/llm";
 import { costEur } from "@/lib/ai/cost";
 import { prisma } from "@/lib/db";
 import { getCounterStore } from "@/lib/guard/store";
-import { decideSearch, limitsFromEnv, recordAiCost, visitorId } from "@/lib/guard/limits";
+import { clientIp, decideSearch, limitsFromEnv, recordAiCost, visitorId } from "@/lib/guard/limits";
+import { MAX_TOKEN_LENGTH, verifyCaptcha } from "@/lib/guard/turnstile";
 import { isCrossSite, readJsonLimited } from "@/lib/guard/request";
 import { isLikelyBot } from "@/lib/guard/botcheck";
 
@@ -18,6 +19,8 @@ const BodySchema = z.object({
   feedback: z
     .object({ liked: z.array(z.string()).max(50), disliked: z.array(z.string()).max(200) })
     .default({ liked: [], disliked: [] }),
+  /** One-time Cloudflare Turnstile token from the browser (see src/lib/guard/turnstile.ts). */
+  captchaToken: z.string().max(MAX_TOKEN_LENGTH).optional(),
 });
 
 export async function POST(req: Request) {
@@ -32,17 +35,27 @@ export async function POST(req: Request) {
   }
   if (await isLikelyBot()) return NextResponse.json({ error: "bot_detected" }, { status: 403 });
 
-  // 2. Rate limits and the daily AI budget. Over a visitor or daily limit the
+  // 2. Captcha (Cloudflare Turnstile), checked before any AI call. Without a
+  //    valid token the search still works, but only with the free matching.
+  const wantsAi = !isDemoMode();
+  const captcha = wantsAi ? await verifyCaptcha(parsed.data.captchaToken, clientIp(req.headers)) : "disabled";
+  const captchaFailed = captcha === "failed";
+
+  // 3. Rate limits and the daily AI budget. Over a visitor or daily limit the
   //    search still works, but with the free rule-based (demo) matching.
   const store = getCounterStore();
-  const decision = await decideSearch(store, visitorId(req.headers), !isDemoMode(), limitsFromEnv());
+  const decision = await decideSearch(store, visitorId(req.headers), wantsAi && !captchaFailed, limitsFromEnv());
   if (decision.action === "block") {
     return NextResponse.json(
       { error: "too_many_searches", retryAfterSec: decision.retryAfterSec },
       { status: 429, headers: { "Retry-After": String(decision.retryAfterSec) } },
     );
   }
-  const limitedReason = decision.action === "demo" && decision.reason !== "no_api_key" ? decision.reason : null;
+  const limitedReason = captchaFailed
+    ? "captcha_failed"
+    : decision.action === "demo" && decision.reason !== "no_api_key"
+      ? decision.reason
+      : null;
   if (limitedReason) console.info(`[recommend] AI skipped: ${limitedReason}`);
 
   const profile = buildProfile(parsed.data.intake);
@@ -115,5 +128,5 @@ export async function POST(req: Request) {
     console.warn("[recommend] logging failed", err);
   }
 
-  return NextResponse.json({ requestId, mode, limited: limitedReason !== null, items: result.items, wildcard: result.wildcard, filteredOut: result.filteredOut });
+  return NextResponse.json({ requestId, mode, limited: limitedReason !== null, captchaFailed, items: result.items, wildcard: result.wildcard, filteredOut: result.filteredOut });
 }

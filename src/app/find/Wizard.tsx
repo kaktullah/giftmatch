@@ -24,6 +24,7 @@ import {
   RELATIONSHIP_LABELS,
 } from "./labels";
 import { Results } from "./Results";
+import { useTurnstile } from "./useTurnstile";
 
 type Draft = Omit<Intake, "relationship" | "ageRange" | "occasion"> & {
   relationship?: Intake["relationship"];
@@ -62,9 +63,27 @@ const STEP_COPY: Record<(typeof STEPS)[number], { title: string; sub: string }> 
   Avoid: { title: "Anything to avoid?", sub: "Skip things they already have or don't want." },
 };
 
-export type ApiResult = RecommendResult & { requestId: string | null; mode: string; limited?: boolean };
+export type ApiResult = RecommendResult & { requestId: string | null; mode: string; limited?: boolean; captchaFailed?: boolean };
 
 export function Wizard({ initialRelationship }: { initialRelationship?: Intake["relationship"] }) {
+  // The human check lives outside the steps/results switch so it stays loaded
+  // between searches. It is invisible unless Cloudflare asks for a tick.
+  const { containerRef, getToken } = useTurnstile();
+  return (
+    <>
+      <WizardSteps initialRelationship={initialRelationship} getToken={getToken} />
+      <div ref={containerRef} className="fixed bottom-20 left-1/2 z-50 w-full max-w-xs -translate-x-1/2 empty:hidden" />
+    </>
+  );
+}
+
+function WizardSteps({
+  initialRelationship,
+  getToken,
+}: {
+  initialRelationship?: Intake["relationship"];
+  getToken: () => Promise<string | null>;
+}) {
   const [step, setStep] = useState(0);
   const [draft, setDraft] = useState<Draft>({ ...initialDraft, relationship: initialRelationship });
   const [avoidInput, setAvoidInput] = useState("");
@@ -115,10 +134,11 @@ export function Wizard({ initialRelationship }: { initialRelationship?: Intake["
     setLoading(true);
     setError(null);
     try {
+      const captchaToken = (await getToken()) ?? undefined;
       const res = await fetch("/api/recommend", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ intake: input, feedback }),
+        body: JSON.stringify({ intake: input, feedback, captchaToken }),
       });
       if (res.status === 429) {
         const { retryAfterSec } = (await res.json().catch(() => ({}))) as { retryAfterSec?: number };
